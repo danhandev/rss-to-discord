@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37201",
-      "https://news.hada.io/topic?id=37202",
-      "https://news.hada.io/topic?id=37204",
-      "https://news.hada.io/topic?id=37206",
-      "https://news.hada.io/topic?id=37207",
       "https://news.hada.io/topic?id=37221",
       "https://news.hada.io/topic?id=37222",
       "https://news.hada.io/topic?id=37223",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38006",
       "https://news.hada.io/topic?id=38007",
       "https://news.hada.io/topic?id=38008",
-      "https://news.hada.io/topic?id=38009"
+      "https://news.hada.io/topic?id=38009",
+      "https://news.hada.io/topic?id=38020",
+      "https://news.hada.io/topic?id=38021",
+      "https://news.hada.io/topic?id=38022",
+      "https://news.hada.io/topic?id=38023",
+      "https://news.hada.io/topic?id=38024"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50504718",
-      "https://news.ycombinator.com/item?id=50505271",
-      "https://news.ycombinator.com/item?id=50506180",
-      "https://news.ycombinator.com/item?id=50506719",
-      "https://news.ycombinator.com/item?id=50507303",
       "https://news.ycombinator.com/item?id=50506894",
       "https://news.ycombinator.com/item?id=50507553",
       "https://news.ycombinator.com/item?id=50509023",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50676723",
       "https://news.ycombinator.com/item?id=50676752",
       "https://news.ycombinator.com/item?id=50677091",
-      "https://news.ycombinator.com/item?id=50678901"
+      "https://news.ycombinator.com/item?id=50678901",
+      "https://news.ycombinator.com/item?id=50678273",
+      "https://news.ycombinator.com/item?id=50679708",
+      "https://news.ycombinator.com/item?id=50680175",
+      "https://news.ycombinator.com/item?id=50681509",
+      "https://news.ycombinator.com/item?id=50681616"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1531,7 +1531,6 @@
       "https://tech.socar.kr/dev/2026/07/27/parking-brain-1"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE9IaERNWXBTMUhFLURreU5xVEtfLTl6b0p4NmRFNnJqU2xwUno3U29renBWcWxZZ2F4TXdkUkJuUUhVTG13VkZiVURyUk45cHg0MmdGQXhjTDZOdw",
       "CBMiWkFVX3lxTE5NY1d2aEhqb3VHeUd3MnhzX2YzZWs3NjBtNzJDYUw1bnNwNDJTZHRpOUdSNVBpQk9OVXBRbU1HcEp6TXlpSk5VZXFoN0o2NlNhX2xqN0pBQktodw",
       "CBMiWkFVX3lxTFAtMUtFbS1YUldKUlVjWERuTldtdlBFQkRlLW5kMHZHQ0RxVnZtSmZnSnFLdkQzLURlV2t4T2dZbVpEY1VmRlc1Z3VvZEF1YzUtNVBLSGVWa19KZw",
       "CBMiWkFVX3lxTE45R25CYVNidnlDU0JNbnBSMWdEdlozbDZvU0VFMkFaaGFWTXplaGNyMVBSYXA1anRnN2ZlM1ZDTGdIWm5vc1B6bF90NmJyMk9RQk9wOEp4Z25JUQ",
@@ -1730,7 +1729,8 @@
       "CBMiWkFVX3lxTE55TTFvYzkwRnExQW95Rzh2QVNZUmNabDhnSHRWb2pFenlWWHliMi1feVZMUHVYWmpITFhWVU5VOWVaUzdHeFhIOGRsZ1oydEM0aS01blJsTWlVZw",
       "CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc",
       "CBMiV0FVX3lxTE5qRF9Qem5GSzR0WU54YzlTd1p5YkduV3ZDaGZZOTh1NTZ5aXo2WWd0bGpCeDJYMUZvdzhfbHFBUC01amptTklvYnBEbTVIQ3ZlaWY1T0VhZw",
-      "CBMiWkFVX3lxTE1ERjNkQzNoY1lDQ3psT1hwMnZjTzI2b0pUSGtUd3lfejRsSTRFcVdqMUE2aVdUSjFrNmoyU2c0ZHRuTW1WcXJyNk9hNjFQb3c2am1yVFZBdDlCUQ"
+      "CBMiWkFVX3lxTE1ERjNkQzNoY1lDQ3psT1hwMnZjTzI2b0pUSGtUd3lfejRsSTRFcVdqMUE2aVdUSjFrNmoyU2c0ZHRuTW1WcXJyNk9hNjFQb3c2am1yVFZBdDlCUQ",
+      "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw"
     ]
   },
   "pending": {
@@ -3731,6 +3731,12 @@
         "source": "요즘IT",
         "title": "중소·중견 AX는 만든 사람이 떠난 뒤에 시작된다 (위시켓 AIDP FDE)",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ERjNkQzNoY1lDQ3psT1hwMnZjTzI2b0pUSGtUd3lfejRsSTRFcVdqMUE2aVdUSjFrNmoyU2c0ZHRuTW1WcXJyNk9hNjFQb3c2am1yVFZBdDlCUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI가 읽는 디자인 시스템에 필요한 것",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw?oc=5",
         "summary": ""
       }
     ],
