@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37328",
-      "https://news.hada.io/topic?id=37332",
-      "https://news.hada.io/topic?id=37333",
-      "https://news.hada.io/topic?id=37336",
-      "https://news.hada.io/topic?id=37337",
       "https://news.hada.io/topic?id=37347",
       "https://news.hada.io/topic?id=37349",
       "https://news.hada.io/topic?id=37352",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38094",
       "https://news.hada.io/topic?id=38107",
       "https://news.hada.io/topic?id=38108",
-      "https://news.hada.io/topic?id=38109"
+      "https://news.hada.io/topic?id=38109",
+      "https://news.hada.io/topic?id=38136",
+      "https://news.hada.io/topic?id=38137",
+      "https://news.hada.io/topic?id=38138",
+      "https://news.hada.io/topic?id=38139",
+      "https://news.hada.io/topic?id=38140"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50521045",
-      "https://news.ycombinator.com/item?id=50522563",
-      "https://news.ycombinator.com/item?id=50522980",
-      "https://news.ycombinator.com/item?id=50523601",
-      "https://news.ycombinator.com/item?id=50524165",
       "https://news.ycombinator.com/item?id=50523025",
       "https://news.ycombinator.com/item?id=50523291",
       "https://news.ycombinator.com/item?id=50523459",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50693649",
       "https://news.ycombinator.com/item?id=50693701",
       "https://news.ycombinator.com/item?id=50694304",
-      "https://news.ycombinator.com/item?id=50695539"
+      "https://news.ycombinator.com/item?id=50695539",
+      "https://news.ycombinator.com/item?id=50698903",
+      "https://news.ycombinator.com/item?id=50699057",
+      "https://news.ycombinator.com/item?id=50699217",
+      "https://news.ycombinator.com/item?id=50699391",
+      "https://news.ycombinator.com/item?id=50701050"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -843,7 +843,8 @@
       "https://medium.com/p/545dfd2cfc4f",
       "https://medium.com/p/6fceb1d2a5f7",
       "https://medium.com/p/6cac42009e9a",
-      "https://medium.com/p/16b483ca404b"
+      "https://medium.com/p/16b483ca404b",
+      "https://medium.com/p/042a562b9938"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -1535,7 +1536,6 @@
       "https://tech.socar.kr/dev/2026/07/27/parking-brain-1"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9Cc3NqMl9JeHZRSUQ0azczRGUzWjhZSVZ5MTV3SGZSQXBkemRxYmdoRVBzZFJkN3pMdW9uRU9Ibm5ja2J5S05YX011TEp4Y1kzSmtkZ2xLWEFma1pabkVaQ3FqWko4THRCbmxTUjFrcjJqTW0zZ2c",
       "CBMidkFVX3lxTE5iN1UwZDNiNk1rcEExYnRrOGZXUDlYdUlFa1Zra1VxUUNpOWtjX0hZUkZXNEwweVo3YU40dlFYcUJZM1VkbWllcGFvV1BSd25kTnMyX19kdGdLVGtUbl9WNlZsOGZIZ0tiU0xnLWlHTm5jUEZiQmc",
       "CBMidkFVX3lxTE1MaWdVMC1FcmlqRHFfbGYwQWJUX29XNVBTT3czTG1LdTRZU21Hd1A1NHpXMXEtZm1qWXJLajBWaXZvY2N3M0ZHNmhxMTliOUF2T0hacFBEenl4QWV3SkdQZmNBRGl1MDlXSlJQQmx2Rmszc01HX3c",
       "CBMidkFVX3lxTE5WMnp5bUJVWkdITk5QdmtvdnJCWTdnN1NiNFNQMVFkV2VFU014WEVLcTV3a2JEWjJURXQtU1lyUjhyS0cxbDB3X3dkc1VRMFNHRVp1cFd1cXRoYkVxUm5MOG9CNUtjalZBenNsYXYxWC1GbXZMNFE",
@@ -1734,11 +1734,25 @@
       "CBMiWkFVX3lxTE9SYnFSM3dQRjdVaTJ3NTVyQkFOUnppeWlRbTF6WVRGSUxDSFIwTXpMMDQ4ejZGSTdXcGRBYnlTalZGMWgtWnNSQUFKUWI1WWZpMjFtVE1UVTA5UQ",
       "CBMiWkFVX3lxTE5Xa3FyUFk5T3psT2pIR0ZVR1lBeEFiU1lBZGtscFJiRTV6NW9YMkVzdEh0WUJLSWhHREp0Vk5aTmh6RExfQW5hQnVCZDR6T25NWDFsVHhxYnNfZw",
       "CBMiWkFVX3lxTE5TeEhPQ21sS3VDYXZSQ1VsbGxaMWdSZjVYbDFtSVdjamJKaHRTdDh1Z0QtWUtJbHFseno5NVAydl9GQU1CdmRyRlh3cldqWUpQSEc4cW9lYm5PQQ",
-      "CBMiWkFVX3lxTFBILWxIMjBuMHlPaVRWWHhXR1otRllHQmQ1UlA1QkRzRFhucUdvUXh1UTFCMW1KSHI5cVA5VHNHVmhzdWZXRjVSTTVfUHoxMlIxRDBvRm9nbzdCQQ"
+      "CBMiWkFVX3lxTFBILWxIMjBuMHlPaVRWWHhXR1otRllHQmQ1UlA1QkRzRFhucUdvUXh1UTFCMW1KSHI5cVA5VHNHVmhzdWZXRjVSTTVfUHoxMlIxRDBvRm9nbzdCQQ",
+      "CBMiWkFVX3lxTE9GYkNzWXVXdVVMYXZHTE85bnRYRlJRM05ySmNMMXZ6NFdERllWWGZmWHA0NUYxNkh5Nzk1eHZ6T0pHb2VnNnkxU1VXWEtDQTNXMDloQlE2bmtSZw"
     ]
   },
   "pending": {
-    "weekly-tech": [],
+    "weekly-tech": [
+      {
+        "source": "당근",
+        "title": "Slipper: 에이전트로 모바일 앱을 디버깅하고 테스트하기",
+        "link": "https://medium.com/daangn/slipper-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%A1%9C-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%95%B1%EC%9D%84-%EB%94%94%EB%B2%84%EA%B9%85%ED%95%98%EA%B3%A0-%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%95%98%EA%B8%B0-042a562b9938?source=rss----4505f82a2dbd---4",
+        "summary": "안녕하세요. 당근 모바일실 Luke( @HyeonseokGo )입니다. 모바일실은 당근 앱을 만드는 개발자와 PM, 디자이너를 위해 앱 빌드와 배포, 테스트 자동화 같은 개발 환경을 제공해요. 이 글에서는 에이전트가 당근 앱을 기기에서 확인하고 디버깅할 수 있도록 도와주는 도구인 Slipper를 소개하고, 로컬 테스트가 어떻게 달라졌는지 이야기해 보려고 해요. 로컬 테스트의 병목 요즘은 Claude Code 같은 에이전트로 코드를 작성하는 일이 많아져서 웬만한 수정은 몇 분이면 끝나요. 그런데…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "개발자에게 물어봤습니다: 1 함께 일하고 싶은 개발자",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GYkNzWXVXdVVMYXZHTE85bnRYRlJRM05ySmNMMXZ6NFdERllWWGZmWHA0NUYxNkh5Nzk1eHZ6T0pHb2VnNnkxU1VXWEtDQTNXMDloQlE2bmtSZw?oc=5",
+        "summary": ""
+      }
+    ],
     "weekly-finance": []
   }
 }
