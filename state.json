@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37275",
-      "https://news.hada.io/topic?id=37278",
-      "https://news.hada.io/topic?id=37279",
-      "https://news.hada.io/topic?id=37282",
-      "https://news.hada.io/topic?id=37285",
       "https://news.hada.io/topic?id=37301",
       "https://news.hada.io/topic?id=37302",
       "https://news.hada.io/topic?id=37303",
@@ -200,7 +195,12 @@
       "https://news.hada.io/topic?id=38081",
       "https://news.hada.io/topic?id=38082",
       "https://news.hada.io/topic?id=38083",
-      "https://news.hada.io/topic?id=38084"
+      "https://news.hada.io/topic?id=38084",
+      "https://news.hada.io/topic?id=38099",
+      "https://news.hada.io/topic?id=38101",
+      "https://news.hada.io/topic?id=38103",
+      "https://news.hada.io/topic?id=38104",
+      "https://news.hada.io/topic?id=38106"
     ],
     "https://hnrss.org/frontpage?points=100": [
       "https://news.ycombinator.com/item?id=50512441",
@@ -816,7 +816,8 @@
       "https://techblog.lycorp.co.jp/ko/flava-mcp-hub-ai-infrastructure",
       "https://techblog.lycorp.co.jp/ko/line-premium-call-recording",
       "https://techblog.lycorp.co.jp/ko/defcon-ctf-2026-finals",
-      "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security"
+      "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security",
+      "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn"
     ],
     "https://medium.com/feed/daangn": [
       "https://medium.com/p/0bc268f819c7",
@@ -840,7 +841,9 @@
       "https://medium.com/p/cbe1a46a9e71",
       "https://medium.com/p/0a8f39c3b70b",
       "https://medium.com/p/545dfd2cfc4f",
-      "https://medium.com/p/6fceb1d2a5f7"
+      "https://medium.com/p/6fceb1d2a5f7",
+      "https://medium.com/p/6cac42009e9a",
+      "https://medium.com/p/16b483ca404b"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -4399,6 +4402,24 @@
         "title": "적성따라 직군 바꾸기: MS 서지영 AI&데이터 스페셜리스트",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyS1AxUlNyMUZCUW8xVXFuQXkwdDVuR1NFeVpCaTNwd2E2c3dLUGlpZDJGQzNhSXJsLS1wa0JMWWdIV01VZEJxNlVYb0xfVVlFSzRza0hMYVd5QQ?oc=5",
         "summary": ""
+      },
+      {
+        "source": "LINE",
+        "title": "수동 모니터링을 줄이는 유사 텍스트 필터: MinHash 기반 검색부터 k-NN 분류까지",
+        "link": "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+        "summary": "들어가며안녕하세요. LINE Plus에서 ML 엔지니어로 일하는 박희웅입니다. 저희 팀은 콘텐츠의 유해성을 판단하기 위해 다양한 AI/ML 모델을 개발하고 콘텐츠 모더레이션 시스템..."
+      },
+      {
+        "source": "당근",
+        "title": "당근의 웹 사용자 행동 로그 수집: KarrotAnalytics Web SDK 개발기",
+        "link": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-%EC%9B%B9-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-karrotanalytics-web-sdk-%EA%B0%9C%EB%B0%9C%EA%B8%B0-6cac42009e9a?source=rss----4505f82a2dbd---4",
+        "summary": "안녕하세요. 당근 데이터가치화팀의 Software Engineer, Frontend로 일하고 있는 미카(Mika.kang)예요. 지난 글 당근의 사용자 행동 로그 관리 플랫폼: 이벤트센터 개발기 에서는 당근의 사용자 행동 로그를 어떤 규칙으로 정리하고, 이벤트센터라는 도구로 어떻게 관리하게 됐는지 소개했어요. 이번 글은 그 두 번째 이야기예요. 앱에서 쓰던 사용자 행동 로그 체계를 웹으로 넓히고, 그 과정에서 만든 웹 로그 수집 SDK를 소개하려고 해요. 배경 당근은 오랫동안 앱 중심…"
+      },
+      {
+        "source": "당근",
+        "title": "Collecting Web Behavior Logs at Karrot: Building the KarrotAnalytics Web SDK",
+        "link": "https://medium.com/daangn/collecting-web-behavior-logs-at-karrot-building-the-karrotanalytics-web-sdk-16b483ca404b?source=rss----4505f82a2dbd---4",
+        "summary": "Hi, I’m Mika (Mika.kang), a frontend engineer on Karrot’s Data team. In my last post, Karrot’s User Behavior Logging Platform: Building Event Center , I walked through the conventions we use to organize user behavior logs and how we manage them with an internal tool called Event…"
       }
     ],
     "weekly-finance": []
