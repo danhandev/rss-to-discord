@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37437",
-      "https://news.hada.io/topic?id=37438",
-      "https://news.hada.io/topic?id=37440",
-      "https://news.hada.io/topic?id=37441",
-      "https://news.hada.io/topic?id=37442",
       "https://news.hada.io/topic?id=37459",
       "https://news.hada.io/topic?id=37461",
       "https://news.hada.io/topic?id=37463",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38355",
       "https://news.hada.io/topic?id=38356",
       "https://news.hada.io/topic?id=38357",
-      "https://news.hada.io/topic?id=38358"
+      "https://news.hada.io/topic?id=38358",
+      "https://news.hada.io/topic?id=38369",
+      "https://news.hada.io/topic?id=38370",
+      "https://news.hada.io/topic?id=38371",
+      "https://news.hada.io/topic?id=38372",
+      "https://news.hada.io/topic?id=38373"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50547374",
-      "https://news.ycombinator.com/item?id=50547620",
-      "https://news.ycombinator.com/item?id=50548004",
-      "https://news.ycombinator.com/item?id=50548021",
-      "https://news.ycombinator.com/item?id=50548485",
       "https://news.ycombinator.com/item?id=50549493",
       "https://news.ycombinator.com/item?id=50550415",
       "https://news.ycombinator.com/item?id=50551046",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50754549",
       "https://news.ycombinator.com/item?id=50754860",
       "https://news.ycombinator.com/item?id=50755448",
-      "https://news.ycombinator.com/item?id=50756365"
+      "https://news.ycombinator.com/item?id=50756365",
+      "https://news.ycombinator.com/item?id=50759568",
+      "https://news.ycombinator.com/item?id=50759957",
+      "https://news.ycombinator.com/item?id=50760374",
+      "https://news.ycombinator.com/item?id=50760520",
+      "https://news.ycombinator.com/item?id=50761388"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1387,7 +1387,9 @@
       "CBMiTEFVX3lxTFBHb2ZtekN3cWtJT2xla0RxX0x6VTFyZmV4YTEtdHJyQjg5N3BoSE9YYnNNZE51cmlZa3AwcEM1cVk0Vk50VnkyUjltc3E",
       "CBMiTEFVX3lxTE10T1ViVEZDVVFyUjNMV1dJaDV4WUFCUUgzVXdlNTdHcXJjLVhZcGQya2taVFlWNVQ1Z1VaSTdXY1NxS181RFdLc09wRFE",
       "CBMiTEFVX3lxTE5kOGJSVEdSRkJfcjdVdDZuemRDUy0yM3RYdGdMUWZLd1dEZC1lUjFTNlYxQUhxcGFCM1Nya0Y2eHZ2MWdIa2UwSzd2LU0",
-      "CBMiTEFVX3lxTE9zektQNlBDdVh4NDFaMjV0cDJ4dVFxbVJoYzExUVVTeHFfNGlHUU5idkNhVFBTaGJSRF9hNzBZb09aT0RHTURQRHdpVjE"
+      "CBMiTEFVX3lxTE9zektQNlBDdVh4NDFaMjV0cDJ4dVFxbVJoYzExUVVTeHFfNGlHUU5idkNhVFBTaGJSRF9hNzBZb09aT0RHTURQRHdpVjE",
+      "CBMiTEFVX3lxTE01ZnI4cDFXcFdidGNLeHhZSmNaVEpEZzY0RkdFejNjY2F5aHU4bV9hd2hFcXN1eTEzVlMtalM0ZVRzS094bXUyTHoxb1A",
+      "CBMiTEFVX3lxTE9KS0oxWDVQa2lDSGRPR2xLWWg2enZqam9yTFh2Xy1PS2I3ZVQyR1ZnNHh5QnBpeVU0b01rWGFuekVSNk9mQk1id19wNnM"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1548,22 +1550,6 @@
       "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9HaFB2cDEwU2lVVVNIN05USkJiS25ueE9KQS1oWEU4bm9LWU5KT0FVNDEzUldLTnFQdXJWNXFieG84M2FueGZfMFpwQmJiSGNUeTg0U3J6bGxRa01vNXNFUjJuUS1Vd1RRUGg4cGxWNU85ZmFBSkE",
-      "CBMiWkFVX3lxTE9fSUppUkFvandZb2JOMnluS2gwSy0xR0t4eGoyRjY0Sm9vaDlKVjV0ZFl2djJVaGNtNmpwSUs4ODNmYTBwOVRfV1ltNXE0MUU3VUtPX0N6VVlJUQ",
-      "CBMidkFVX3lxTFBsYUlPYnNSUWxqYl9IWWh1R3VCVUtkakNNUHRwR0MyS3hyeDhFMHlYM0NDQkx0VjJUSlBKdE1CdTV2ZGZVTmJqOGVsMWM3NDRhY0RfSUJINUZVMlhVVHQ1R3VjeXRwSjdqNzh2WjBqVVZjekxxZWc",
-      "CBMidkFVX3lxTE8tN0dwUEJaS1laMXh5eWlMT3ZmOGQzZWRoZG9pZ0VnRjVFaTZlYjMzQUhWb0xTVkYyQnpudC1lZUNCejRiRnVXRHpPcTlkazlnNzJRXzh5NmpXRjNSQlNnT3REeXhjdzdrVHZkNDZFR2hPVElBWFE",
-      "CBMidkFVX3lxTE05NkNTbmZNVk11ek0ybDJjLVkyb3k5Y0lISmpKMGZWMGZuT19oakZ5bzc0Uy0tZVNsYzVnalpoM2s0aTZmN0szU0NCV3lPMV9Dc3FIbVhjbU9iY3hpRHREUHNDT19KbGJidnh1el9JYngzNXNGcHc",
-      "CBMidkFVX3lxTFA4ZnktMFpYbVVMNVBtam1oVE40aWRYT19zU2xEcTFqSlhiWXZvM213NzBpRlFZZnk5dEhjMU41ZUZ6ZGVOb2JWbllEQ25iUjJOck1SNnlqSGFCMXFySHpyZ3RWdk5wVXI1S1pzbjB3UVpTd0E3bWc",
-      "CBMidkFVX3lxTFBDZHNwYlY2YVdhdG5YOF9QVU1CWVZmM29UOHU2NXFyWWpvbjlISjB3Rm84ZlVhaEhLbU16Uk5obmdIeklHYUgyd3RpZmdGU0J6dWN4aElSLW5Vdi1WV0Nxb2VPWEsySGVzRi1TNjExbWc4Yk5OdHc",
-      "CBMidkFVX3lxTE1lTGZ4ekREcC1ESmt1YkM4eDVEVTREdnpmdUlMeGxYNENLYzZnc0M1THREazU3TjdZX054N0VQdEIxNjIzNnIwTXRyMnUtT3dWNk1xbFlTVUlXYkRkZ1ZoSkhjOTNGcUJ6VlVISzN2T2g4cGlrX1E",
-      "CBMidkFVX3lxTE9yRVZNS1dYYlpfYWtoYjY3RmZhQWVpaG5rVFFPeFQxSDNFRkUwVHltUmlzTnhYdmFZN3dqRWRSR2VHWUY5elYtS2luS0hsa3BSNGRhR01IWVpZOGZYVVpUUWhpNVE2azRxbzgtMzNvS1BralBzVXc",
-      "CBMidkFVX3lxTFBEWFN2Y2ZZLTZNOUQzYlNCTkFuT3lvdTRkemdMR2JPU1dNSjZfMUFtX3pDQkhqZmFEN1dnRnFENlNxd1JPbjdFbmVaYTZzVnBiZmN3UGI4aWd2TDFmYmpSbF9ISEtKOS1NeDA2QUVRQV9CNGxtZEE",
-      "CBMidkFVX3lxTE1hWF9VYlNzdF9nNGoycVRxeVFmUW5MVzJWdFVnUW14eS1FR1hMejVQbnlXOFNndlRwT2dpSmhvZGQ3SHBla1lHcHNUb01ETERBNWFDZ0MwQTZYR0NEZ2VuWGg5aGtnMDJxc3RPWm5WUlgtMU5yUVE",
-      "CBMidkFVX3lxTE5BS2hreWx0emMzNU5uYUdCRUQ1RTBBVTZFZUtOMEMwbkN3bmhmTVNQUG1tZGZuT1Q3c3FMSkRSWG5pVlZzWkd4UU5oMm5vQmxSaWlObXpMVGQ0YzlmVElrdFdibmtCdjUwV21HNXVrRm96cWg5VVE",
-      "CBMidkFVX3lxTE02REh3N2x1al9zTkNhTVEwTDAwZUlQUlJCc0pyYVdndXNzTUFSRU9MS2w2amd2cjNZMzUyWFlFLXI0TGlxVTU3dUpzdndMLUowOWNfVlZmRlNreGlsWGF0RU02T2o4bkw5OGp1dmctVFRmbEZ2alE",
-      "CBMidkFVX3lxTE00OVZiUUY1R3N1Z0hwRFdsc3NJZFJTQ2RCQlM5Z3dhS3pEbDd6M2d3Q09zV3h2Q3cyWVBUSFNJNFVfTG40elhZMFR3UjhVMFEzWmF4RzBEYnBVVklnbE9xWThBd3FxZFFhdW1UcGw0V0xjSXpIY3c",
-      "CBMiWkFVX3lxTE1hdU5McW11bWhIbmNzRUdyVkc5eEtrX2lnSFdjcTM0M3d4M1RJOGtyZm9hd3MxVDIwU2E3UHFkd2c2ZXd1d3pPa1Z4eWFrbXU3MGJXN213N2U4QQ",
-      "CBMidkFVX3lxTE9OM051UFhIZUNmUkZMeEVFaEdjQ09xQTVOU0tPUnFYNF8zZzFjaGVSMVppa09XQVEtdXlFdFlyM1hTTXJjOFlxOHVldGoxNXdTU3pkeEZidkhwdjBCcHYxekMwTEJMNEE2a1NvRDNlUkFtaE1LZ3c",
       "CBMidkFVX3lxTE5VVzVDeGdadzFhUHNBdmloMmlsTUNBb0tFWjcxaDBweENNNF9RZHlGd0ppbmdSanNNWHJwT3ZocmhQenR1MmpkM1dvTjhjV1EtNGlaLW1oSnl5ajdiY0N2QUhWU2ZCc256X0Q0aThqNU9KakxYSnc",
       "CBMidkFVX3lxTE1IaWpIRmdjOFBhNFM0aVZjSTFRdzA4ZVVIOVhzVGg5eEgySkotX3NKWG1OdjVfVlhjYWdCaC1TdU05NVdqa2dzUEw1LTg2VTBpMUY3NDRBa0lQaTFUUXJ0TW91Mms2bmRoLUxuNm5ZTHhZTk5oa2c",
       "CBMidkFVX3lxTE5kTkNUNDdzR29SSG5IRVI5M0JXN2ZmNTVsYU90eU1RMHFrd0NzWVBGeGJXN3gxU29ER09EdDEyeEtpN1NVZldwU043QkhuRHRoUnJpWktEMUc2dEk1VjBpWjd5MkstYTF3bXVodzR1Sy1LVGlVQlE",
@@ -1747,7 +1733,23 @@
       "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
       "CBMiWkFVX3lxTE80VmluTkpnSHZNbms2aENYbnVfYzdpSG1BXzJBc3dnSlYtbDZDNmYxYlloV09sZTlTckJCcXc1QTZMbGE5dmZoX3RzWVRVQzlFLXNLeWVIZ0pHUQ",
       "CBMiWkFVX3lxTE1yRDlmdS1JdmJCT2NjM21zOHl1RXd6dVhoLXgxV3hpLUFHOVV4UHBNN1M3U1AwRmhUbWlDUEJudlk3dEFCOC1uQzVsYmpVTzVRZEdldUlaSHd6QQ",
-      "CBMiWkFVX3lxTE1Vbm9tTjIzbGpRZmZJZlNmXzNZaGlDbnNHMUkyNUVnUXZ4MFJudm00cWNfaXVLQ21pRjU2ekR1SDdJRWpxdUREYm1UM2ZpcG9hV3VIUDRRRXIxQQ"
+      "CBMiWkFVX3lxTE1Vbm9tTjIzbGpRZmZJZlNmXzNZaGlDbnNHMUkyNUVnUXZ4MFJudm00cWNfaXVLQ21pRjU2ekR1SDdJRWpxdUREYm1UM2ZpcG9hV3VIUDRRRXIxQQ",
+      "CBMidkFVX3lxTFBtY1phVWl5RldmNVo1UTlDM2dvZzlRdzBPaXJpNE1pUTBYd2wzcTBEMFJJWlh6eUVPWXBWejFHRVVfYmNVM0l0VURMaWpFZjVwcm8ta0dtWGZxUHNoY3Rna3dNRUw0TTRJVHdOLWltdW9ibkxlNWc",
+      "CBMidkFVX3lxTE5nTDJfSWhpd3VKQzFkYzJCWXFWMjdjeUVKblUyZDVWRlZ6dFRyZkx2bWdBMjJtX21VRXZ4d09pZkJyTThXVkR1OUt3R3pkTEFzeWl5Yjhscm5vUVZRYlFYQjdCZHNpSE5zbXRRekQ0TzFXRE5fUkE",
+      "CBMidkFVX3lxTFA4TEl4SWRhblZyUFd1T2FUcnZiemdQSnM1YmlvYnJuWnRxMFoyNGp6RklpRHAyWXhJX0MxdUhWbXlwbnd6WHBZZVVtN3Z0RWN1WWEyUFJIREVaYlhseGNwaHF1TEVza2NMRFlKcm80Q0dCTHdRTlE",
+      "CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc",
+      "CBMidkFVX3lxTE5SSkltd3daZ2U5ZU9IYTBSaDlNdU9yZ3F0VWlEUTVCbnU5ZFg1ZGI2eENDLXY4ZXpVRnlEUWJZZkQyUllKS0tJYVF6NXViVHdHLTJmRzdwYWRETG1tNWIwRDAzbUJBSjFVM3hnY004LUV4VTBZYmc",
+      "CBMidkFVX3lxTE1YQjN3R0RCeFVvN2tDbFVCc0RmTEU3SGEwWVgxX2xld1liRENEM1FYcWZ4Nk1sUEkxWExReHloVG4tQUdpSlN6TklKcG9zTEFrbUxrbGxoRW80ZjhFdmxnVkFUVGp5bUg0QklrNWROclF1a0JYMmc",
+      "CBMidkFVX3lxTFBqLVNJUU9iT0JueHVONmJkNVZmbWxKX3NVdjZjVVFpM1p0ZmppZnFDZDh1bl94V2ZNeUMtRk5rcjBhOFNKV3BfbnBoelZfcExONzYtSUdYdmV6QWQ2SzNsSXVvR0RvVDZtS09kaHBqMEExbHpYdFE",
+      "CBMidkFVX3lxTE94NzhSLV9UYmFyRzFucmNyTFZuOENOdjlkV083azI4NlJEN2xTZTk3Rm1uV0REOEtqQjNieU9sLS1JblV2MTZaMEV1MW5jVl83N05jWlVUTlFKRjhmdks2aTlXN09PWUcxcTJiWlJ6UUhWUmZhUmc",
+      "CBMidkFVX3lxTE1DSjExcDlVUjFaSGFjYmZLU2xHcXdaU2M2WDNOX1ZHdno1SjJMQmtMeHRSYkRnQUROeDk5dVh2cUNUMHhuVkM2WHVkWjBFcGZUN0FZYW9zMXUwWnA3UzFrU2JkNS1JRFpmMFNYNktRNzhRb3VqNlE",
+      "CBMiWkFVX3lxTE5uSko5MUVGS0gyZ292OS1fQzFyaEQwNkVoM1kwdXc5dGREQzZBQUp1cDA0bW5yNk1qWlhtbllQQmozQ1Y3Y1A2c2FoM3h1WnppVGhZcHdpMEFpdw",
+      "CBMiWkFVX3lxTE1YQkFmRlp6TWUyS19fVjJkYlh4bWRVZnVhRzVmVjFLSVREUVNfa1Z1dy1EY0RsOF9wV3lhZ3hjblFQUHZ3RE1EUDhCREpPWXZTeXg1LV9ieWUxQQ",
+      "CBMiWkFVX3lxTE9uMzFWbVp5aHM4cEpiT054VzNnVlcxZE5fR08wNTVBRFBIQ3hVVklLVnhFOUNyeV8tbDVZV0NVOW9mVGJ0d1R2MW1Gdk1jOUEwUUFRbXZDUmt5dw",
+      "CBMiWkFVX3lxTFBYNzY4bmF5d2dQb2RvOVRQbHh2TWF0cVgtMmNMUnoyWUlKNnhoOEk2MlJUOGtXdGJDTDBlSmxsX2hCTlNKNDVmcWlBQTYzbHlycU5ta0pjTUl6UQ",
+      "CBMiWkFVX3lxTE5HQm1vaG9ob1RTV0hXRlhvNzlOcWpYbEk4aWsxUTlldVNyVnpEdTRreFkzcS1qOVE3NjNvQzJpenZXOUdoa2N4WENia3A0WTlCZUNqUVFBajRsQQ",
+      "CBMiWkFVX3lxTE9WdjFUSHRydzBEZUhjR2dBb0hjanhzam55THZQVEp4SVk2NmF6UFZJVFBSb3hYUGZXQjVsQTZsR1FPS1dxTU1xS25SZ2hMOEtjcDlVVDcwdUlSdw",
+      "CBMiWkFVX3lxTE5ZbnFOTmktYU1JUXdwUFBua3lTUkFSMEhNNHpibzVjU1hvMzVPSERaM01TaUFkUXJTSFNqWXM4SmMtM2ZybjBJS3FyR1ZCazNIOVIxWTFaTlR2dw"
     ]
   },
   "pending": {
@@ -2704,6 +2706,114 @@
         "source": "요즘IT",
         "title": "웹 개발자가 AI 에이전트와 처음 만든 VR 게임, 어디서 막혔나",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Vbm9tTjIzbGpRZmZJZlNmXzNZaGlDbnNHMUkyNUVnUXZ4MFJudm00cWNfaXVLQ21pRjU2ekR1SDdJRWpxdUREYm1UM2ZpcG9hV3VIUDRRRXIxQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "[공지] 우아한형제들 기술블로그 개인정보처리방침 일부 변경에 관한 안내",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01ZnI4cDFXcFdidGNLeHhZSmNaVEpEZzY0RkdFejNjY2F5aHU4bV9hd2hFcXN1eTEzVlMtalM0ZVRzS094bXUyTHoxb1A?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "날 부르지 마세요, 제가 먼저 봤어요: 에러 분석 AI 에이전트를 개발하며",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KS0oxWDVQa2lDSGRPR2xLWWg2enZqam9yTFh2Xy1PS2I3ZVQyR1ZnNHh5QnBpeVU0b01rWGFuekVSNk9mQk1id19wNnM?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "주인공이 늙엇다가 젊어짐? 등장인물 니름중 윤희가잇엇음 사엊같은거로 성공해서 ㅅㅅ하는거",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtY1phVWl5RldmNVo1UTlDM2dvZzlRdzBPaXJpNE1pUTBYd2wzcTBEMFJJWlh6eUVPWXBWejFHRVVfYmNVM0l0VURMaWpFZjVwcm8ta0dtWGZxUHNoY3Rna3dNRUw0TTRJVHdOLWltdW9ibkxlNWc?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "전기난로에 전자석이 사용 되낭?",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nTDJfSWhpd3VKQzFkYzJCWXFWMjdjeUVKblUyZDVWRlZ6dFRyZkx2bWdBMjJtX21VRXZ4d09pZkJyTThXVkR1OUt3R3pkTEFzeWl5Yjhscm5vUVZRYlFYQjdCZHNpSE5zbXRRekQ0TzFXRE5fUkE?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "쌍안경에 전자석이 사용 되나요?",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4TEl4SWRhblZyUFd1T2FUcnZiemdQSnM1YmlvYnJuWnRxMFoyNGp6RklpRHAyWXhJX0MxdUhWbXlwbnd6WHBZZVVtN3Z0RWN1WWEyUFJIREVaYlhseGNwaHF1TEVza2NMRFlKcm80Q0dCTHdRTlE?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "밍키넷주소 알려줘",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "제타 뚫는법",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SSkltd3daZ2U5ZU9IYTBSaDlNdU9yZ3F0VWlEUTVCbnU5ZFg1ZGI2eENDLXY4ZXpVRnlEUWJZZkQyUllKS0tJYVF6NXViVHdHLTJmRzdwYWRETG1tNWIwRDAzbUJBSjFVM3hnY004LUV4VTBZYmc?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "19금 그림 그리는 AI알려줘",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YQjN3R0RCeFVvN2tDbFVCc0RmTEU3SGEwWVgxX2xld1liRENEM1FYcWZ4Nk1sUEkxWExReHloVG4tQUdpSlN6TklKcG9zTEFrbUxrbGxoRW80ZjhFdmxnVkFUVGp5bUg0QklrNWROclF1a0JYMmc?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "전자석이 사용되는예2가지",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqLVNJUU9iT0JueHVONmJkNVZmbWxKX3NVdjZjVVFpM1p0ZmppZnFDZDh1bl94V2ZNeUMtRk5rcjBhOFNKV3BfbnBoelZfcExONzYtSUdYdmV6QWQ2SzNsSXVvR0RvVDZtS09kaHBqMEExbHpYdFE?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "아파서 열 나는거는",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94NzhSLV9UYmFyRzFucmNyTFZuOENOdjlkV083azI4NlJEN2xTZTk3Rm1uV0REOEtqQjNieU9sLS1JblV2MTZaMEV1MW5jVl83N05jWlVUTlFKRjhmdks2aTlXN09PWUcxcTJiWlJ6UUhWUmZhUmc?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "히토미 작품을 검색해서 찾을 수 있나요",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DSjExcDlVUjFaSGFjYmZLU2xHcXdaU2M2WDNOX1ZHdno1SjJMQmtMeHRSYkRnQUROeDk5dVh2cUNUMHhuVkM2WHVkWjBFcGZUN0FZYW9zMXUwWnA3UzFrU2JkNS1JRFpmMFNYNktRNzhRb3VqNlE?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "페이블, 앤트로픽 엔지니어가 알려주는 활용 가이드",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uSko5MUVGS0gyZ292OS1fQzFyaEQwNkVoM1kwdXc5dGREQzZBQUp1cDA0bW5yNk1qWlhtbllQQmozQ1Y3Y1A2c2FoM3h1WnppVGhZcHdpMEFpdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "데이터 엔지니어링 핵심 도구 ‘Apache Airflow’ 개념 정리",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQkFmRlp6TWUyS19fVjJkYlh4bWRVZnVhRzVmVjFLSVREUVNfa1Z1dy1EY0RsOF9wV3lhZ3hjblFQUHZ3RE1EUDhCREpPWXZTeXg1LV9ieWUxQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI와 200만 줄의 코드를 작성하며 깨달은 것들",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uMzFWbVp5aHM4cEpiT054VzNnVlcxZE5fR08wNTVBRFBIQ3hVVklLVnhFOUNyeV8tbDVZV0NVOW9mVGJ0d1R2MW1Gdk1jOUEwUUFRbXZDUmt5dw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "요즘 글로벌 빅테크는 왜 데이터 시각화 전문가를 채용할까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYNzY4bmF5d2dQb2RvOVRQbHh2TWF0cVgtMmNMUnoyWUlKNnhoOEk2MlJUOGtXdGJDTDBlSmxsX2hCTlNKNDVmcWlBQTYzbHlycU5ta0pjTUl6UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "커머스에서 ‘신뢰도’를 주기 위한 방법들",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HQm1vaG9ob1RTV0hXRlhvNzlOcWpYbEk4aWsxUTlldVNyVnpEdTRreFkzcS1qOVE3NjNvQzJpenZXOUdoa2N4WENia3A0WTlCZUNqUVFBajRsQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "구글 디자이너가 인공지능 시대에 대처하는 자세",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WdjFUSHRydzBEZUhjR2dBb0hjanhzam55THZQVEp4SVk2NmF6UFZJVFBSb3hYUGZXQjVsQTZsR1FPS1dxTU1xS25SZ2hMOEtjcDlVVDcwdUlSdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "\"AI 도입하고 싶다\" 한마디가 8억 견적서 되는 이유",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZbnFOTmktYU1JUXdwUFBua3lTUkFSMEhNNHpibzVjU1hvMzVPSERaM01TaUFkUXJTSFNqWXM4SmMtM2ZybjBJS3FyR1ZCazNIOVIxWTFaTlR2dw?oc=5",
         "summary": ""
       }
     ],
