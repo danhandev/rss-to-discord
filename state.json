@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37496",
-      "https://news.hada.io/topic?id=37497",
-      "https://news.hada.io/topic?id=37498",
-      "https://news.hada.io/topic?id=37499",
-      "https://news.hada.io/topic?id=37502",
       "https://news.hada.io/topic?id=37508",
       "https://news.hada.io/topic?id=37510",
       "https://news.hada.io/topic?id=37511",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38405",
       "https://news.hada.io/topic?id=38406",
       "https://news.hada.io/topic?id=38408",
-      "https://news.hada.io/topic?id=38409"
+      "https://news.hada.io/topic?id=38409",
+      "https://news.hada.io/topic?id=38425",
+      "https://news.hada.io/topic?id=38426",
+      "https://news.hada.io/topic?id=38427",
+      "https://news.hada.io/topic?id=38428",
+      "https://news.hada.io/topic?id=38429"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50561508",
-      "https://news.ycombinator.com/item?id=50562113",
-      "https://news.ycombinator.com/item?id=50562262",
-      "https://news.ycombinator.com/item?id=50562754",
-      "https://news.ycombinator.com/item?id=50563148",
       "https://news.ycombinator.com/item?id=50559179",
       "https://news.ycombinator.com/item?id=50559719",
       "https://news.ycombinator.com/item?id=50561515",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50769304",
       "https://news.ycombinator.com/item?id=50769342",
       "https://news.ycombinator.com/item?id=50770294",
-      "https://news.ycombinator.com/item?id=50770970"
+      "https://news.ycombinator.com/item?id=50770970",
+      "https://news.ycombinator.com/item?id=50773224",
+      "https://news.ycombinator.com/item?id=50773516",
+      "https://news.ycombinator.com/item?id=50773964",
+      "https://news.ycombinator.com/item?id=50774578",
+      "https://news.ycombinator.com/item?id=50775641"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1550,11 +1550,6 @@
       "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5nTXVVdGhPOWVjVDd1eEFSQ3lTSXY1a1Nub3lDTnFMd1MzSjJNMlY5WnZqcTFGLXhBNlhaUXBuWHU4OFRIV3MwaDlCWTRtc3VhcC1NZDBDQ1lXUQ",
-      "CBMiWkFVX3lxTE1wVXBrVDhwWW96Vlh5T3U3MXNoLV8tNUl1RjlfUWNhNHNGZzRDQkVic3o1NDE5eVRmVG5RUHVyWXh0aEtwRXJTWEk0V2xyeVM4Q3l1VGxUdHd3Zw",
-      "CBMiWkFVX3lxTFBVUUdKQlc4U3d2Z2xhMGo3eEZ3U0VBT2V1aVZlRlBFOHpTd25WbjltQ2RnTGx5RTNvd2p1aUNVejl3V2F3T3NuQXY5NzlsakJOdU04RkIzZFNpUQ",
-      "CBMiWkFVX3lxTFBwLVpseDdmY1NoaGoyeTFuOXlJeGtWRU4yanFmU3VZT0tFYzBaRDVPa0J4X1lfd3I4Y29NX1MxU0tFOTVnbG5OenQyeGFua3NIbTBaaWxHNVVCQQ",
-      "CBMiWkFVX3lxTE1UaWJJeDduYnhFNXZpd1BXUHRacHVXU3Ayc3BQenBBX2N1TlpndHdJRlhIMWFVeE83cmdQN3EwcWp5bExmVF9yeEZYSkxLU2tWU3ZqV2h3d3gxZw",
       "CBMiWkFVX3lxTE9QQXFUUDZSN25oUlpDR1ZzX0tzZUcxMDMzcnBXV0JPWFZvWDh2ZXRoR3gyVTJWRk5FcDJfTEZIVVh6eERPN09Ydk5wVjc2OUszRUppX2Q4SXpodw",
       "CBMiWkFVX3lxTE9fbW5oU0VpZ0FjWFVSR3NlQzJpdHg2OTAzMjNCMU9uVlBPYUNfNkhYQkRJaDk3bHRsaDFSXzVaSHl1SEdYTXJwaGtMR2xrc1V6MlptU3A1ZEVBdw",
       "CBMiWEFVX3lxTE1FbTZoQVNtcUFETjQ4M3NKY3JLZ3I4MlcxR1phbTlhbVRaQThIOEwxZm1pUzJUa0p6anJ4Q0xvWFczSkZsTGFENi1kbnVJWnFzOVU5QWtMTU4",
@@ -1749,7 +1744,12 @@
       "CBMiWkFVX3lxTE1kaHFnbWVzWFJDbW42RUcydlJJTF93eFNIbzRlOUNTcUJCX05KUWtibmstWnZjdGE4M3dGeVY2bUt5bGdWdjJqWWZYdzB1NVF0ak8xTkhoLXBaUQ",
       "CBMiWkFVX3lxTE5tUEV6cFdlajJ6UXVkVWpoQmEtcGZ5VFQxRkNXZ2lIbzJaQ09jOEdPVU9IUlczc3dwd1VDcGtBVzFZWVRSOUlKeWo5OGZ6UFlKSkdQZmJBd01QUQ",
       "CBMiWkFVX3lxTE01UG05aFdzUWwyZVNjYkZqRmdDTFJNUEVUaGlHN0dzVG03RHpzQVZRc0w1WmlPVGtULWlxd05FZWpaeGlhQ3BDcmhfUzlMTEZ2ZzIyaFN6Y0NpQQ",
-      "CBMiWkFVX3lxTE9SYnFSM3dQRjdVaTJ3NTVyQkFOUnppeWlRbTF6WVRGSUxDSFIwTXpMMDQ4ejZGSTdXcGRBYnlTalZGMWgtWnNSQUFKUWI1WWZpMjFtVE1UVTA5UQ"
+      "CBMiWkFVX3lxTE9SYnFSM3dQRjdVaTJ3NTVyQkFOUnppeWlRbTF6WVRGSUxDSFIwTXpMMDQ4ejZGSTdXcGRBYnlTalZGMWgtWnNSQUFKUWI1WWZpMjFtVE1UVTA5UQ",
+      "CBMiWkFVX3lxTFAzZGdmdm5GUGVZdnhxM3pEX1g5bDNkSTl5TkgwUVVXWjF0OEhWTmwzZENVWC1HVnNQNHJVWHZ3MkxmYm83Yjl0Z2dpRlFTZUNxalZfY0FSb0xxQQ",
+      "CBMiWkFVX3lxTE00YUl2bjJyakxkQ24xaHJtX0FVaDdpMEhPLW9DRVZpclFRWmhNVDZwQnN3bVJIQmFWTW5HVGs5dFdqdWs3VVpWTnV0cU9PYjk2amp5R2YwMU40UQ",
+      "CBMiWkFVX3lxTE9WendPOHN3NG5fRDNwMGdvZnpRamJWN2xDOG51Yi04NDFUNFRwc1A0cE9zV3FucG1QYU5CZVN4TlhTZUVQbE1iUzVKR1BmZXZFT1Bodk43VzFRZw",
+      "CBMiWkFVX3lxTFBXZEpXSmhiZlFtRmxPUjk0YzVLZWhzTC1qNzJPd0R5WERSeS1Eb3hXbklmaWlNTEFadHZ4OEt3MHlTam11NjdBUmhSejgzTnVIWkI2UGNla0ItUQ",
+      "CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ"
     ]
   },
   "pending": {
@@ -3258,6 +3258,36 @@
         "source": "요즘IT",
         "title": "프리랜서 하시게요? 그럼 기획을 잘 하셔야겠네요?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SYnFSM3dQRjdVaTJ3NTVyQkFOUnppeWlRbTF6WVRGSUxDSFIwTXpMMDQ4ejZGSTdXcGRBYnlTalZGMWgtWnNSQUFKUWI1WWZpMjFtVE1UVTA5UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "클로드 코드 길들이기: 6인의 실제 사례집 출시",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzZGdmdm5GUGVZdnhxM3pEX1g5bDNkSTl5TkgwUVVXWjF0OEhWTmwzZENVWC1HVnNQNHJVWHZ3MkxmYm83Yjl0Z2dpRlFTZUNxalZfY0FSb0xxQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "사이드 프로젝트 도전기: 1팀 결성부터 서비스 런칭까지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00YUl2bjJyakxkQ24xaHJtX0FVaDdpMEhPLW9DRVZpclFRWmhNVDZwQnN3bVJIQmFWTW5HVGs5dFdqdWs3VVpWTnV0cU9PYjk2amp5R2YwMU40UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "어떤 노코드 툴을 써야 하나요?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WendPOHN3NG5fRDNwMGdvZnpRamJWN2xDOG51Yi04NDFUNFRwc1A0cE9zV3FucG1QYU5CZVN4TlhTZUVQbE1iUzVKR1BmZXZFT1Bodk43VzFRZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "전방 배치 PM? 전방 배치 마케터? FDE의 진화",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXZEpXSmhiZlFtRmxPUjk0YzVLZWhzTC1qNzJPd0R5WERSeS1Eb3hXbklmaWlNTEFadHZ4OEt3MHlTam11NjdBUmhSejgzTnVIWkI2UGNla0ItUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ?oc=5",
         "summary": ""
       }
     ],
