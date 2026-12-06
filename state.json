@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37508",
-      "https://news.hada.io/topic?id=37510",
-      "https://news.hada.io/topic?id=37511",
-      "https://news.hada.io/topic?id=37512",
-      "https://news.hada.io/topic?id=37513",
       "https://news.hada.io/topic?id=37533",
       "https://news.hada.io/topic?id=37534",
       "https://news.hada.io/topic?id=37535",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38426",
       "https://news.hada.io/topic?id=38427",
       "https://news.hada.io/topic?id=38428",
-      "https://news.hada.io/topic?id=38429"
+      "https://news.hada.io/topic?id=38429",
+      "https://news.hada.io/topic?id=38435",
+      "https://news.hada.io/topic?id=38436",
+      "https://news.hada.io/topic?id=38437",
+      "https://news.hada.io/topic?id=38438",
+      "https://news.hada.io/topic?id=38440"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50559179",
-      "https://news.ycombinator.com/item?id=50559719",
-      "https://news.ycombinator.com/item?id=50561515",
-      "https://news.ycombinator.com/item?id=50563066",
-      "https://news.ycombinator.com/item?id=50564159",
       "https://news.ycombinator.com/item?id=50567209",
       "https://news.ycombinator.com/item?id=50568861",
       "https://news.ycombinator.com/item?id=50569226",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50773516",
       "https://news.ycombinator.com/item?id=50773964",
       "https://news.ycombinator.com/item?id=50774578",
-      "https://news.ycombinator.com/item?id=50775641"
+      "https://news.ycombinator.com/item?id=50775641",
+      "https://news.ycombinator.com/item?id=50777628",
+      "https://news.ycombinator.com/item?id=50777765",
+      "https://news.ycombinator.com/item?id=50777949",
+      "https://news.ycombinator.com/item?id=50778049",
+      "https://news.ycombinator.com/item?id=50778105"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1550,12 +1550,6 @@
       "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE9QQXFUUDZSN25oUlpDR1ZzX0tzZUcxMDMzcnBXV0JPWFZvWDh2ZXRoR3gyVTJWRk5FcDJfTEZIVVh6eERPN09Ydk5wVjc2OUszRUppX2Q4SXpodw",
-      "CBMiWkFVX3lxTE9fbW5oU0VpZ0FjWFVSR3NlQzJpdHg2OTAzMjNCMU9uVlBPYUNfNkhYQkRJaDk3bHRsaDFSXzVaSHl1SEdYTXJwaGtMR2xrc1V6MlptU3A1ZEVBdw",
-      "CBMiWEFVX3lxTE1FbTZoQVNtcUFETjQ4M3NKY3JLZ3I4MlcxR1phbTlhbVRaQThIOEwxZm1pUzJUa0p6anJ4Q0xvWFczSkZsTGFENi1kbnVJWnFzOVU5QWtMTU4",
-      "CBMiWkFVX3lxTE1nTkhEQ3k0R0syeXpVejFOX1dxWUE4SXpKaU4xdGNLS1N6SHdDNDctclBfUEtpaXhkbXBpVl83Q095dUViMjdtb2FzT1RqekstWDBGcFh3U3VYUQ",
-      "CBMiWkFVX3lxTE9RdnVacTBIUHlpQTF5dERtVDhiOFJxMkktMEJseGtEcjE1azhabmM2XzFmU1FaZV8ycUVCV211cWhjRmpLSVBzQi1ERF84b2VCT2ZFM1dmaUI4UQ",
-      "CBMidkFVX3lxTE9ZdmExejZJeHhIWkJkMjNPT3JVQmpVRXIySmpqZkVXX1JCV0EybEJRV1dXdjVzcUE5TmNiT3ViU1VnZnZSVDZqb1VYQmxhMEpLVW5PSFd1Q1NoemVfMWFlTklEblNGN2p0cW1GaVhmYjZtSjBDNUE",
       "CBMidkFVX3lxTE9DMmg1Vi0zOGowU05Xdm9McTZpRmhCbWZmOVd5UTZpQk9sbGZudFlwVVI3bTQzd1plZFNfaDNlNmZua0xHRGNMb25QcHotbXg4VEVvelJIektKTzRtLWZPQU11TWM1MmpCWmVSSTM1cUNLX1haOEE",
       "CBMidkFVX3lxTE5xQlgxdEJPcnZXRE9XQVlkZHI5Nm5tSXpadXl4dTFrYkNRZTZTM2hiVzFKYTltczZNc1lVWDkwenVGVDFsT3VFdVNkdnhsZ1p0QUR3YXhoVFp4SXN3OV82enMtbGRXZDZjSU1xNktyelpqX2VqbkE",
       "CBMidkFVX3lxTFAwNXJSenJBdlpzNTRmQmlGdEZ5ZXZueGpuWlFKYUdBTjZTQjV3MDk2MG5kODF2V0VZVVcxaEVNQ19oQkhsNEFNdFdLVWVZWDJqUjdiUmxkLWNBMTBpWmdHZDdvd0NWdXhmbW4zTHdKN0ViM2swYmc",
@@ -1749,7 +1743,13 @@
       "CBMiWkFVX3lxTE00YUl2bjJyakxkQ24xaHJtX0FVaDdpMEhPLW9DRVZpclFRWmhNVDZwQnN3bVJIQmFWTW5HVGs5dFdqdWs3VVpWTnV0cU9PYjk2amp5R2YwMU40UQ",
       "CBMiWkFVX3lxTE9WendPOHN3NG5fRDNwMGdvZnpRamJWN2xDOG51Yi04NDFUNFRwc1A0cE9zV3FucG1QYU5CZVN4TlhTZUVQbE1iUzVKR1BmZXZFT1Bodk43VzFRZw",
       "CBMiWkFVX3lxTFBXZEpXSmhiZlFtRmxPUjk0YzVLZWhzTC1qNzJPd0R5WERSeS1Eb3hXbklmaWlNTEFadHZ4OEt3MHlTam11NjdBUmhSejgzTnVIWkI2UGNla0ItUQ",
-      "CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ"
+      "CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ",
+      "CBMiWkFVX3lxTE1wVXBrVDhwWW96Vlh5T3U3MXNoLV8tNUl1RjlfUWNhNHNGZzRDQkVic3o1NDE5eVRmVG5RUHVyWXh0aEtwRXJTWEk0V2xyeVM4Q3l1VGxUdHd3Zw",
+      "CBMiWkFVX3lxTFBVUUdKQlc4U3d2Z2xhMGo3eEZ3U0VBT2V1aVZlRlBFOHpTd25WbjltQ2RnTGx5RTNvd2p1aUNVejl3V2F3T3NuQXY5NzlsakJOdU04RkIzZFNpUQ",
+      "CBMiWkFVX3lxTE9pS1otWndwTnpJZlhWNkVMdEFsMEJVQkkzSmVPWklCQXNsdU8wUEdiVkdZVWRDX2kyNWpMSWZwVGZzUFo5Z29pbHpoRGY5YlRoc1NESHdUMFhiUQ",
+      "CBMiWkFVX3lxTE1UaWJJeDduYnhFNXZpd1BXUHRacHVXU3Ayc3BQenBBX2N1TlpndHdJRlhIMWFVeE83cmdQN3EwcWp5bExmVF9yeEZYSkxLU2tWU3ZqV2h3d3gxZw",
+      "CBMiWkFVX3lxTE92eFUzREZaZkVsNmwyQ0V0OG5iMXBrZTVNTVgxNjdmWW56eUtvVFg1ODZIRTFGMXI4ZkktTlRjbzEwTFlvdTZCTzM3Z0l3Q2xEZ1VvNHd6VWdEZw",
+      "CBMiWEFVX3lxTE1pa2lIMVZvYTNOMlhneUdtMlFuNnVxNWFRbFhZQkpxLVFaTUFpazVDTFlGYkMydHdfSno5Ulg5Z1hLeWhDYkNhSUxBelhoU3FHanlUQTdUTi0"
     ]
   },
   "pending": {
@@ -3288,6 +3288,42 @@
         "source": "요즘IT",
         "title": "비개발자의 클로드 코드 앱 개발, 그때보다 쉬워진 4가지",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OdkM0U1JBLWpfZS1YeHdMSFI0Nm1nWEdFV0hsQ2h6ZjF3THlOTC1GRk1sbEQyWnh1Y2ZYc2RPSWplSXNxcmFwSEgySFFKVVZVV2Y0dEVuTDJ0QQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "10분 만에 Jev 이해하기",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wVXBrVDhwWW96Vlh5T3U3MXNoLV8tNUl1RjlfUWNhNHNGZzRDQkVic3o1NDE5eVRmVG5RUHVyWXh0aEtwRXJTWEk0V2xyeVM4Q3l1VGxUdHd3Zw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "사람마다 다른 썸네일이 나온다? GenUI의 빛과 어둠",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVUUdKQlc4U3d2Z2xhMGo3eEZ3U0VBT2V1aVZlRlBFOHpTd25WbjltQ2RnTGx5RTNvd2p1aUNVejl3V2F3T3NuQXY5NzlsakJOdU04RkIzZFNpUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI가 다 만드는데, 왜 자꾸 기획을 말할까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pS1otWndwTnpJZlhWNkVMdEFsMEJVQkkzSmVPWklCQXNsdU8wUEdiVkdZVWRDX2kyNWpMSWZwVGZzUFo5Z29pbHpoRGY5YlRoc1NESHdUMFhiUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "담당자 퇴사하면 업무 못 하는 회사를 위한 AX는?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UaWJJeDduYnhFNXZpd1BXUHRacHVXU3Ayc3BQenBBX2N1TlpndHdJRlhIMWFVeE83cmdQN3EwcWp5bExmVF9yeEZYSkxLU2tWU3ZqV2h3d3gxZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI로 코딩이 10배 빨라졌다면, 왜 조직의 속도는 그대로일까",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92eFUzREZaZkVsNmwyQ0V0OG5iMXBrZTVNTVgxNjdmWW56eUtvVFg1ODZIRTFGMXI4ZkktTlRjbzEwTFlvdTZCTzM3Z0l3Q2xEZ1VvNHd6VWdEZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "기획 용어 4부: 검색 기획/설계를 위한 기본 용어 알고 가기",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pa2lIMVZvYTNOMlhneUdtMlFuNnVxNWFRbFhZQkpxLVFaTUFpazVDTFlGYkMydHdfSno5Ulg5Z1hLeWhDYkNhSUxBelhoU3FHanlUQTdUTi0?oc=5",
         "summary": ""
       }
     ],
