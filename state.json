@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37593",
-      "https://news.hada.io/topic?id=37594",
-      "https://news.hada.io/topic?id=37595",
-      "https://news.hada.io/topic?id=37597",
-      "https://news.hada.io/topic?id=37598",
       "https://news.hada.io/topic?id=37600",
       "https://news.hada.io/topic?id=37602",
       "https://news.hada.io/topic?id=37603",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38522",
       "https://news.hada.io/topic?id=38523",
       "https://news.hada.io/topic?id=38525",
-      "https://news.hada.io/topic?id=38526"
+      "https://news.hada.io/topic?id=38526",
+      "https://news.hada.io/topic?id=38531",
+      "https://news.hada.io/topic?id=38532",
+      "https://news.hada.io/topic?id=38533",
+      "https://news.hada.io/topic?id=38534",
+      "https://news.hada.io/topic?id=38535"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50587859",
-      "https://news.ycombinator.com/item?id=50587875",
-      "https://news.ycombinator.com/item?id=50588916",
-      "https://news.ycombinator.com/item?id=50588982",
-      "https://news.ycombinator.com/item?id=50589618",
       "https://news.ycombinator.com/item?id=50579331",
       "https://news.ycombinator.com/item?id=50582069",
       "https://news.ycombinator.com/item?id=50587208",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50789142",
       "https://news.ycombinator.com/item?id=50790089",
       "https://news.ycombinator.com/item?id=50790598",
-      "https://news.ycombinator.com/item?id=50790743"
+      "https://news.ycombinator.com/item?id=50790743",
+      "https://news.ycombinator.com/item?id=50787397",
+      "https://news.ycombinator.com/item?id=50787943",
+      "https://news.ycombinator.com/item?id=50788025",
+      "https://news.ycombinator.com/item?id=50790538",
+      "https://news.ycombinator.com/item?id=50790663"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1550,7 +1550,6 @@
       "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE12NkxiQlpqTFhRa0FEakpJRi1zS3lXMXEtZXRQVFEycE5UYzJlSUdTTUlldXhOVThQNGNsVTVUWVdtbTltTVBOQmxYbW43SzlMY1A3cjgzYTJ2S1p5bVdlc3Vqd09BYkxLU2VDZDVnaEJKd2RkQ3c",
       "CBMidkFVX3lxTE1XR1diZGNyTkRrUTBBbXFHX2lwRDRhelUwb01MNkZjOXZqbGp5Z1NSallibUZQWnVzTm56RVFEb3VzeGtKS0RpTHNRTTlyRUt0bUFSSl9Lc2VnY01vNWVibkZscGhhbG55RXF0TUtZUm1XRUNYeUE",
       "CBMidkFVX3lxTE4wMVl5MVF4ejQ3ajdwLUxZS1dqR1pMM29NMkFQbnNYd3pBbFpBVGl2ell5em5paXhhb0J5UC1ETldzaWVPdjcyTFRtbmVlSFRySHk4cTYzaHY5aXFORVh3T2drUDRtOXlJd1NJZlVMb3RFVWxVaGc",
       "CBMidkFVX3lxTE82NGhHcjFJMTJZd3YxZGo5VHRFX2lxa3JGbUVFTU5oNS1GRmVncG5EaUlLLTB6azhUcUsxNTFXTnlqVEtGcHFBWXRYMXh0SXAwSDJGQnY4TUdHQnpmNGVTMVFqR2dBc3lWeDV4VzNnZXg4S3ZoQ0E",
@@ -1749,11 +1748,19 @@
       "CBMiWkFVX3lxTE8td3JQQno5Q2xZU09nc1Uzc1dZNjNkWnNFRVRBWWRCYTNXZ1JRQXJUV05aQTRkaHBRdUlQcWk2eUNyN01tU3gzU205Vmw4QVlUTXRIZlBkUGJDZw",
       "CBMiWkFVX3lxTE5NY1d2aEhqb3VHeUd3MnhzX2YzZWs3NjBtNzJDYUw1bnNwNDJTZHRpOUdSNVBpQk9OVXBRbU1HcEp6TXlpSk5VZXFoN0o2NlNhX2xqN0pBQktodw",
       "CBMiWkFVX3lxTFBmeGFxeEdwWFg5bWZTZXRfazREWGtEVXoxSTM5UWR6dmVNN3RvUW9COHNNYnFsUW4xaTZvdm5pNGxVU3AzZlFOLXFQd0hQY2pSUVFuM2JTenk1UQ",
-      "CBMiW0FVX3lxTE9oajlkN1hTb2ZDMWJPNHpOa0JNdHZiQkE5dTFlSVlFVHFiOGRKbjliMnhVNzJPUGdGY0FKWnJWZjBQM1pmUU5rQXlxVEJmUGVzZGRKS1B3NTEySGc"
+      "CBMiW0FVX3lxTE9oajlkN1hTb2ZDMWJPNHpOa0JNdHZiQkE5dTFlSVlFVHFiOGRKbjliMnhVNzJPUGdGY0FKWnJWZjBQM1pmUU5rQXlxVEJmUGVzZGRKS1B3NTEySGc",
+      "CBMiWkFVX3lxTE94M1hmN3RMWERpallGc2xWc1NPdFVPRXZseU1qTkw5Si1YTjhXZTdGbUI0NWRsR3Q3WTlTallUbWw4Rk1KeHZTblZ0RXhHZ1JuaHl1ZDF1b1U3QQ"
     ]
   },
   "pending": {
-    "weekly-tech": [],
+    "weekly-tech": [
+      {
+        "source": "요즘IT",
+        "title": "올리브영 장바구니에 상품 하나 담으면 벌어지는 일",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94M1hmN3RMWERpallGc2xWc1NPdFVPRXZseU1qTkw5Si1YTjhXZTdGbUI0NWRsR3Q3WTlTallUbWw4Rk1KeHZTblZ0RXhHZ1JuaHl1ZDF1b1U3QQ?oc=5",
+        "summary": ""
+      }
+    ],
     "weekly-finance": []
   }
 }
