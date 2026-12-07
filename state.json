@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37559",
-      "https://news.hada.io/topic?id=37560",
-      "https://news.hada.io/topic?id=37561",
-      "https://news.hada.io/topic?id=37563",
-      "https://news.hada.io/topic?id=37564",
       "https://news.hada.io/topic?id=37582",
       "https://news.hada.io/topic?id=37583",
       "https://news.hada.io/topic?id=37584",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38473",
       "https://news.hada.io/topic?id=38474",
       "https://news.hada.io/topic?id=38475",
-      "https://news.hada.io/topic?id=38476"
+      "https://news.hada.io/topic?id=38476",
+      "https://news.hada.io/topic?id=38502",
+      "https://news.hada.io/topic?id=38503",
+      "https://news.hada.io/topic?id=38505",
+      "https://news.hada.io/topic?id=38506",
+      "https://news.hada.io/topic?id=38507"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50579568",
-      "https://news.ycombinator.com/item?id=50581084",
-      "https://news.ycombinator.com/item?id=50581260",
-      "https://news.ycombinator.com/item?id=50581438",
-      "https://news.ycombinator.com/item?id=50583254",
       "https://news.ycombinator.com/item?id=50580536",
       "https://news.ycombinator.com/item?id=50581110",
       "https://news.ycombinator.com/item?id=50583274",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50783703",
       "https://news.ycombinator.com/item?id=50784182",
       "https://news.ycombinator.com/item?id=50784883",
-      "https://news.ycombinator.com/item?id=50785014"
+      "https://news.ycombinator.com/item?id=50785014",
+      "https://news.ycombinator.com/item?id=50784058",
+      "https://news.ycombinator.com/item?id=50785772",
+      "https://news.ycombinator.com/item?id=50787332",
+      "https://news.ycombinator.com/item?id=50788570",
+      "https://news.ycombinator.com/item?id=50788769"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1550,9 +1550,6 @@
       "https://tech.socar.kr/product/2026/11/16/sopick-pm-ai"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTFAtQkptbVp2OFVzUmpKcTRzaFNZQWhGSlpSYlEwTHh6eG9LN3hSVFRCT2dKVVhRUGtJTktPYUsxWi1JS216WHVPWlYxdVF6bU5zTWMtd2lpUHdVLTdrMXhlZHNCUWk2al9hZ2tjamFrZlB6dUd1Snc",
-      "CBMidkFVX3lxTE52Ri1maUlfMklXMVN0U01qcUhXNWVvYzJmWVZhemx3eE44cW92MHRBeld5b2hxZ3p1N3FjTmpHTVh1MmZZbmxJNjFDRG8xY1ZRMzJOOVl1eExUYTU5ekcxbFRWQmdyQktYRG52SEUtaWp5dDV3NkE",
-      "CBMidkFVX3lxTE9EZV8tcXVOSVhSZWFNZi1uOU13Y0NqZFY2R0dOVHRxWFktZlM4WnNHeEFlSFdPdGhTdGpwXzRfR2NHWWdCanpiaFF0WENoM0FmNjZZQUhPU1dPdndvWC1MMHFBdm5UUTVBUXlIbHRUYWI1OWFpWnc",
       "CBMidkFVX3lxTE9JdVduVW9mcUZnVUZJSlJ1T2ItVmN4bGgxM0dfSkpHYlFxcGdsV1JwNnFsMGZuUkk5SF9LZ25WS3FyOFpMT1g2VlBzbEJGT0lpY25vTS14SEFVR2ZJbWdnVU54LW9QN2EzbURFcFdpU01JY2xfVHc",
       "CBMidkFVX3lxTE12NkxiQlpqTFhRa0FEakpJRi1zS3lXMXEtZXRQVFEycE5UYzJlSUdTTUlldXhOVThQNGNsVTVUWVdtbTltTVBOQmxYbW43SzlMY1A3cjgzYTJ2S1p5bVdlc3Vqd09BYkxLU2VDZDVnaEJKd2RkQ3c",
       "CBMidkFVX3lxTE1XR1diZGNyTkRrUTBBbXFHX2lwRDRhelUwb01MNkZjOXZqbGp5Z1NSallibUZQWnVzTm56RVFEb3VzeGtKS0RpTHNRTTlyRUt0bUFSSl9Lc2VnY01vNWVibkZscGhhbG55RXF0TUtZUm1XRUNYeUE",
@@ -1749,7 +1746,10 @@
       "CBMiWkFVX3lxTE1nTkhEQ3k0R0syeXpVejFOX1dxWUE4SXpKaU4xdGNLS1N6SHdDNDctclBfUEtpaXhkbXBpVl83Q095dUViMjdtb2FzT1RqekstWDBGcFh3U3VYUQ",
       "CBMiWkFVX3lxTE9RdnVacTBIUHlpQTF5dERtVDhiOFJxMkktMEJseGtEcjE1azhabmM2XzFmU1FaZV8ycUVCV211cWhjRmpLSVBzQi1ERF84b2VCT2ZFM1dmaUI4UQ",
       "CBMiWkFVX3lxTE5wVmliMUJ2RGlGQ3dYWDZ0dldWWlQzZ2FVVHlUck1LU21jSTI4RmRjYm1qWXdpZ3VyY1A5NDg2Qm9WX1JmSlZpbGVQcnVHam9EYlJnZ2NmOEMwUQ",
-      "CBMiWkFVX3lxTFBhZVFGSlljb0ZQNlNhWTEzRFA0MVdWX0FLVUxGQ1NHNUZLU05wMU1LRmtBZFg5MUJaYVlTaUlrX2hENTVoOTlGMUNoRktHQUtudm1FOEFyWVRfZw"
+      "CBMiWkFVX3lxTFBhZVFGSlljb0ZQNlNhWTEzRFA0MVdWX0FLVUxGQ1NHNUZLU05wMU1LRmtBZFg5MUJaYVlTaUlrX2hENTVoOTlGMUNoRktHQUtudm1FOEFyWVRfZw",
+      "CBMiWkFVX3lxTE8td3JQQno5Q2xZU09nc1Uzc1dZNjNkWnNFRVRBWWRCYTNXZ1JRQXJUV05aQTRkaHBRdUlQcWk2eUNyN01tU3gzU205Vmw4QVlUTXRIZlBkUGJDZw",
+      "CBMiWkFVX3lxTE5NY1d2aEhqb3VHeUd3MnhzX2YzZWs3NjBtNzJDYUw1bnNwNDJTZHRpOUdSNVBpQk9OVXBRbU1HcEp6TXlpSk5VZXFoN0o2NlNhX2xqN0pBQktodw",
+      "CBMiWkFVX3lxTFBmeGFxeEdwWFg5bWZTZXRfazREWGtEVXoxSTM5UWR6dmVNN3RvUW9COHNNYnFsUW4xaTZvdm5pNGxVU3AzZlFOLXFQd0hQY2pSUVFuM2JTenk1UQ"
     ]
   },
   "pending": {
@@ -3360,6 +3360,24 @@
         "source": "요즘IT",
         "title": "UX 디자인과 정보구조 설계: 1 정보구조(IA)의 개념과 종류",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhZVFGSlljb0ZQNlNhWTEzRFA0MVdWX0FLVUxGQ1NHNUZLU05wMU1LRmtBZFg5MUJaYVlTaUlrX2hENTVoOTlGMUNoRktHQUtudm1FOEFyWVRfZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "충원이 거절되자 \"이거 한번 해보자\"로 시작한 자동화",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8td3JQQno5Q2xZU09nc1Uzc1dZNjNkWnNFRVRBWWRCYTNXZ1JRQXJUV05aQTRkaHBRdUlQcWk2eUNyN01tU3gzU205Vmw4QVlUTXRIZlBkUGJDZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "“솔직히 우리가 하는 것은 스크럼이 아닙니다!”",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NY1d2aEhqb3VHeUd3MnhzX2YzZWs3NjBtNzJDYUw1bnNwNDJTZHRpOUdSNVBpQk9OVXBRbU1HcEp6TXlpSk5VZXFoN0o2NlNhX2xqN0pBQktodw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "바이브 코딩을 만난 1년, 40대 비개발자에게 일어난 일들",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmeGFxeEdwWFg5bWZTZXRfazREWGtEVXoxSTM5UWR6dmVNN3RvUW9COHNNYnFsUW4xaTZvdm5pNGxVU3AzZlFOLXFQd0hQY2pSUVFuM2JTenk1UQ?oc=5",
         "summary": ""
       }
     ],
