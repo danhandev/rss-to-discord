@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37600",
-      "https://news.hada.io/topic?id=37602",
-      "https://news.hada.io/topic?id=37603",
-      "https://news.hada.io/topic?id=37604",
-      "https://news.hada.io/topic?id=37607",
       "https://news.hada.io/topic?id=37625",
       "https://news.hada.io/topic?id=37626",
       "https://news.hada.io/topic?id=37627",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38532",
       "https://news.hada.io/topic?id=38533",
       "https://news.hada.io/topic?id=38534",
-      "https://news.hada.io/topic?id=38535"
+      "https://news.hada.io/topic?id=38535",
+      "https://news.hada.io/topic?id=38557",
+      "https://news.hada.io/topic?id=38558",
+      "https://news.hada.io/topic?id=38559",
+      "https://news.hada.io/topic?id=38560",
+      "https://news.hada.io/topic?id=38562"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50579331",
-      "https://news.ycombinator.com/item?id=50582069",
-      "https://news.ycombinator.com/item?id=50587208",
-      "https://news.ycombinator.com/item?id=50590279",
-      "https://news.ycombinator.com/item?id=50591853",
       "https://news.ycombinator.com/item?id=50546587",
       "https://news.ycombinator.com/item?id=50583028",
       "https://news.ycombinator.com/item?id=50590441",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50787943",
       "https://news.ycombinator.com/item?id=50788025",
       "https://news.ycombinator.com/item?id=50790538",
-      "https://news.ycombinator.com/item?id=50790663"
+      "https://news.ycombinator.com/item?id=50790663",
+      "https://news.ycombinator.com/item?id=50797973",
+      "https://news.ycombinator.com/item?id=50798828",
+      "https://news.ycombinator.com/item?id=50799662",
+      "https://news.ycombinator.com/item?id=50800677",
+      "https://news.ycombinator.com/item?id=50800830"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -424,7 +424,8 @@
       "https://spring.io/blog/2026/11/18/this-week-in-spring-november-18th-2026",
       "https://spring.io/blog/2026/11/17/this-week-in-spring-november-17th-2026",
       "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
-      "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026"
+      "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+      "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026"
     ],
     "https://toss.tech/rss.xml": [
       "https://toss.tech/article/tues",
