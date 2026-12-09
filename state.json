@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37683",
-      "https://news.hada.io/topic?id=37684",
-      "https://news.hada.io/topic?id=37685",
-      "https://news.hada.io/topic?id=37686",
-      "https://news.hada.io/topic?id=37687",
       "https://news.hada.io/topic?id=37692",
       "https://news.hada.io/topic?id=37693",
       "https://news.hada.io/topic?id=37694",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38627",
       "https://news.hada.io/topic?id=38628",
       "https://news.hada.io/topic?id=38629",
-      "https://news.hada.io/topic?id=38631"
+      "https://news.hada.io/topic?id=38631",
+      "https://news.hada.io/topic?id=38667",
+      "https://news.hada.io/topic?id=38668",
+      "https://news.hada.io/topic?id=38669",
+      "https://news.hada.io/topic?id=38670",
+      "https://news.hada.io/topic?id=38672"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50599762",
-      "https://news.ycombinator.com/item?id=50600435",
-      "https://news.ycombinator.com/item?id=50600511",
-      "https://news.ycombinator.com/item?id=50600677",
-      "https://news.ycombinator.com/item?id=50601525",
       "https://news.ycombinator.com/item?id=50602843",
       "https://news.ycombinator.com/item?id=50602947",
       "https://news.ycombinator.com/item?id=50603589",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50811663",
       "https://news.ycombinator.com/item?id=50813095",
       "https://news.ycombinator.com/item?id=50813672",
-      "https://news.ycombinator.com/item?id=50814491"
+      "https://news.ycombinator.com/item?id=50814491",
+      "https://news.ycombinator.com/item?id=50812260",
+      "https://news.ycombinator.com/item?id=50814250",
+      "https://news.ycombinator.com/item?id=50818064",
+      "https://news.ycombinator.com/item?id=50818230",
+      "https://news.ycombinator.com/item?id=50818663"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -521,7 +521,8 @@
       "https://tech.kakao.com/posts/849",
       "https://tech.kakao.com/posts/848",
       "https://tech.kakao.com/posts/850",
-      "https://tech.kakao.com/posts/851"
+      "https://tech.kakao.com/posts/851",
+      "https://tech.kakao.com/posts/852"
     ],
     "https://tech.kakaopay.com/rss.xml": [],
     "https://blog.banksalad.com/rss.xml": [
@@ -758,7 +759,9 @@
       "https://d2.naver.com/helloworld/7426315",
       "https://d2.naver.com/news/4996935",
       "https://d2.naver.com/helloworld/9583491",
-      "https://d2.naver.com/helloworld/3643442"
+      "https://d2.naver.com/helloworld/3643442",
+      "https://d2.naver.com/helloworld/1793962",
+      "https://d2.naver.com/helloworld/0483461"
     ],
     "https://techblog.lycorp.co.jp/ko/feed/index.xml": [
       "https://techblog.lycorp.co.jp/ko/solving-slow-queries-optimizing-bitwise-operation-queries-with-functional-indexes",
@@ -1553,7 +1556,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTFBOU1NPZkdpTWtFaGZFeGJnYkc2Vmp2d3lfSHh4bHAtWXVwRE1vcENkSDFieGFDQ2ZzbmgtODAwajc2OVdmMkgtdXNLZXozRndsTGtxUlJmdENXOXVVdXgwb3loeFlrdk1oZDlyRmxZWklic3ZoSXc",
       "CBMiWkFVX3lxTFBwMUNUV0k4VzhobzJ0cDIxVVpJbk93RnhXcXd1LVl6YnptUzY0UFdoR3YxYXh0OW1RNGhpNzVmZk9VZjZFTjFlYkx1NGtGbFA1RFVVVDZiX3BLUQ",
       "CBMidkFVX3lxTE1nLThJYzU2NFRnVGFLenRXdDh6bUM1T3hHRXp0T0xJWk84ZHNCdXN1X3BMWFZSWVJrVnM3VkFQQ1BRaWlnVGVaWFNRdklwTEZMNDZkVm1fMGptNUxQUzFLeXVvMHlRWHVfLXRHS2Q0UDFDaVNnaXc",
       "CBMidkFVX3lxTFBlclVlREdpVFRvWG9VcHB0SXYtRHY1Q2x4SEp4RzVMaGNnY294MTVhU3g2RHlZWU9mZ1pkc0w2VUNTQTNGb2xTaV9mclNFZzVwWTdMQXV4YnBUVWJBZm1BY3phQTZISl9OWHBvM2NTWVZxRWNOblE",
@@ -1752,7 +1754,8 @@
       "CBMiWkFVX3lxTE84Umt1cG1kLXZic3FIM2lScnZnRWMzS0pEbmlzeXBTQjM0ZlhyR2RCTHhLbVE4czQ5cUZ1czBYQUo5UXE0Tm01MGZrRUxnVExQWVdsNmtfNDFoQQ",
       "CBMiWEFVX3lxTE1iOUV4LVZFdU9Md1hvUjMweEFYOVUxVzRtMi0wQzJCcnNFZzZNRm01R000OUxBaUtUWmhOU29rWkNraWpVRkxnOEFTOFdfTzN5U0hKN2pUVEE",
       "CBMiWkFVX3lxTE1mdHF6VkV4bGw0U05DaU16SXMxVHVtNGxwUUNWNWJOWHlhZWF5Sjk2VDVWbnJpWTctZEFRdmZPcDRmQ3hJODk5TjgydGlzc2FkZVhlTkg4enJLQQ",
-      "CBMiWkFVX3lxTE1tN2M4dVlxdHZiSXVfU0F5RHlLUHR5TkZ4UFk2aWxPdWNVMG5hVlZIRExYSlcyVVNMLVNkV2tKZ2tzaXVLVVFNb0hGR3g0QnN2UkxpNmFzTVJYUQ"
+      "CBMiWkFVX3lxTE1tN2M4dVlxdHZiSXVfU0F5RHlLUHR5TkZ4UFk2aWxPdWNVMG5hVlZIRExYSlcyVVNMLVNkV2tKZ2tzaXVLVVFNb0hGR3g0QnN2UkxpNmFzTVJYUQ",
+      "CBMiWkFVX3lxTE9hRHhXUWVHMXNnMDJveGk0RVFKMmRtbGRrM0lFdVdBdGFSdThUaENNYUpYRG9vbVpRMnYza2dpV2c1XzJPR0RRMlhaWHVGVWdKTjZRNFFIcXNvUQ"
     ]
   },
   "pending": {
@@ -1845,6 +1848,30 @@
         "source": "요즘IT",
         "title": "초보 AX 담당자가 AI보다 먼저 봐야 할 것",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tN2M4dVlxdHZiSXVfU0F5RHlLUHR5TkZ4UFk2aWxPdWNVMG5hVlZIRExYSlcyVVNMLVNkV2tKZ2tzaXVLVVFNb0hGR3g0QnN2UkxpNmFzTVJYUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "카카오",
+        "title": "if(kakao)26 기술 발표를 숏츠 자동화로 만들며 배운 AI 편집과 검토의 경계",
+        "link": "https://tech.kakao.com/posts/852",
+        "summary": "if(kakao)26의 기술 세션을 숏츠로 옮기는 과정에서, 구간을 고르고 화면을 만드는 기능에 검토와 수정, 원본 추적, 업로드 확인 절차를 덧붙였습니다. 이 글에서는 그 과정에서 드러난 문제와 설계가 달라진 이유를 소개합니다. 기술 발표의 1분에는 앞뒤 조건이 따라옵니다 컨퍼런스 발표에는 짧게 요약해서 소개하고 싶은 순간이 많습니다. 모델의 성능을 개선한 방법, 시스템을 바꾼 이유, 운영 중 발견한 예상 밖의 제약 같은 이야기입니다. 숏츠로 이런 질..."
+      },
+      {
+        "source": "NAVER D2",
+        "title": "한 몸에서 이웃으로: Cilium에서 분리해 eBPF 다시 만든 n3r Egress Gateway",
+        "link": "https://d2.naver.com/helloworld/1793962",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 네이버 컨테이너 플랫폼 n3r의 Egress Gateway는 원래 Cilium 포크 안에 들어 있었습니다. Cilium 버전을 올릴 때마다 수정한 코드의 diff를 전부 검토해야 했고, 장애가 나면 Cilium 문제인지 우리 코드 문제인지 가르기 어려웠으며, eBPF verifier의 instruction 한계 때문에 기능을 넣기도 힘들었습니다. 그래서…"
+      },
+      {
+        "source": "NAVER D2",
+        "title": "Kubernetes에서 HBase WAL 저장소 고르기",
+        "link": "https://d2.naver.com/helloworld/0483461",
+        "summary": "이 글은 HBase를 Kubernetes에서 실행하기 위해 WAL(Write-Ahead Log) 저장소가 갖춰야 할 네 가지 조건을 정리하고, 이 조건으로 HDFS(Hadoop Distributed File System)와 JuiceFS를 비교해 WAL을 어디에 저장할지 정한 과정을 다룹니다. 결론은 HFile을 JuiceFS에, WAL을 WAL 전용 소규모 HDFS에 저장하는 구성입니다. AIDA(Advanced Interface for Data & AI)는 네이버의 사내 통합 데이터…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "15살의 진로를 완전히 바꿔버린 바이브 코딩 경험기",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hRHhXUWVHMXNnMDJveGk0RVFKMmRtbGRrM0lFdVdBdGFSdThUaENNYUpYRG9vbVpRMnYza2dpV2c1XzJPR0RRMlhaWHVGVWdKTjZRNFFIcXNvUQ?oc=5",
         "summary": ""
       }
     ],
