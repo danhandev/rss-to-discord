@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37741",
-      "https://news.hada.io/topic?id=37742",
-      "https://news.hada.io/topic?id=37743",
-      "https://news.hada.io/topic?id=37744",
-      "https://news.hada.io/topic?id=37745",
       "https://news.hada.io/topic?id=37767",
       "https://news.hada.io/topic?id=37768",
       "https://news.hada.io/topic?id=37769",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38768",
       "https://news.hada.io/topic?id=38769",
       "https://news.hada.io/topic?id=38770",
-      "https://news.hada.io/topic?id=38772"
+      "https://news.hada.io/topic?id=38772",
+      "https://news.hada.io/topic?id=38814",
+      "https://news.hada.io/topic?id=38815",
+      "https://news.hada.io/topic?id=38816",
+      "https://news.hada.io/topic?id=38817",
+      "https://news.hada.io/topic?id=38818"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50603143",
-      "https://news.ycombinator.com/item?id=50604123",
-      "https://news.ycombinator.com/item?id=50606499",
-      "https://news.ycombinator.com/item?id=50607668",
-      "https://news.ycombinator.com/item?id=50609685",
       "https://news.ycombinator.com/item?id=50617499",
       "https://news.ycombinator.com/item?id=50619103",
       "https://news.ycombinator.com/item?id=50620102",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50843712",
       "https://news.ycombinator.com/item?id=50843876",
       "https://news.ycombinator.com/item?id=50844068",
-      "https://news.ycombinator.com/item?id=50844197"
+      "https://news.ycombinator.com/item?id=50844197",
+      "https://news.ycombinator.com/item?id=50852005",
+      "https://news.ycombinator.com/item?id=50852427",
+      "https://news.ycombinator.com/item?id=50852885",
+      "https://news.ycombinator.com/item?id=50853931",
+      "https://news.ycombinator.com/item?id=50854703"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -828,7 +828,8 @@
       "https://techblog.lycorp.co.jp/ko/line-premium-call-recording",
       "https://techblog.lycorp.co.jp/ko/defcon-ctf-2026-finals",
       "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security",
-      "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn"
+      "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
+      "https://techblog.lycorp.co.jp/ko/line-ai-evangelists"
     ],
     "https://medium.com/feed/daangn": [
       "https://medium.com/p/0bc268f819c7",
@@ -1397,7 +1398,8 @@
       "CBMiTEFVX3lxTE9zektQNlBDdVh4NDFaMjV0cDJ4dVFxbVJoYzExUVVTeHFfNGlHUU5idkNhVFBTaGJSRF9hNzBZb09aT0RHTURQRHdpVjE",
       "CBMiTEFVX3lxTE01ZnI4cDFXcFdidGNLeHhZSmNaVEpEZzY0RkdFejNjY2F5aHU4bV9hd2hFcXN1eTEzVlMtalM0ZVRzS094bXUyTHoxb1A",
       "CBMiTEFVX3lxTE9KS0oxWDVQa2lDSGRPR2xLWWg2enZqam9yTFh2Xy1PS2I3ZVQyR1ZnNHh5QnBpeVU0b01rWGFuekVSNk9mQk1id19wNnM",
-      "CBMiTEFVX3lxTE0xWTJJS0xVczNZYkstelhXV2EyZUtwbGJzeXFNUmZIbVhTcC1BWG0tUy1sUnJpWE4wLWY5RUFEQVJtQ0s2X1Zud09Wano"
+      "CBMiTEFVX3lxTE0xWTJJS0xVczNZYkstelhXV2EyZUtwbGJzeXFNUmZIbVhTcC1BWG0tUy1sUnJpWE4wLWY5RUFEQVJtQ0s2X1Zud09Wano",
+      "CBMiTEFVX3lxTFBjNTVHWU1Vb1F2RHQ1RDJNMWMtZjZnak5WUC1Mb1dVZFBqQmFGSkx6RTViWmNCdkZoeUU5TzR1b1g5X2FyQVVnMkNvd3E"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1559,9 +1561,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE1vWUJfMl9UMGNIZmtBTS1QX2tjM1JBU2gtSTVKU2J0TXZTckJ1Tlh6ODB4bGI3RlVKSFRtVzJUT1ZxTGpVc3JCVkNlMkFKeVdjRnJ3Q3REbHFjWnVCUkdzSFFnZFl1dEFkdkNKRE1hdGp1OEV3OFE",
-      "CBMidkFVX3lxTE9MdDJPRTZBUjdaNWYxUzVreU5EQkI3OFVNNFV2LW9iSGsyclhwX1F1Nk55QlBBRW1hdURxMHBCcHozdG1GcmdoLUJTakc3QjU2OWdnUXNKaUxqdXBFY0EyVDByc3Z5dmlBSmgyR2phMVFEamdqdlE",
-      "CBMidkFVX3lxTFBLSm5MNFc0dFNvdVpRWW9OY2VNWm9SYWtoLTM3UXlsOVJNU3EzMUlYdXdYZHBDYTM4dXRUV2JrSXkzTlZseW9kdUZLS1MtSWJBTERRLUFRQ3FseHo3WW1NSkhVOExDNHplbWlpRmxTM3ZMTDJVY0E",
       "CBMiWkFVX3lxTE93U0VxdXAzYk8xS3REWnhhNEtjVU9weXNSYkxlWmgxT01TOFVwbjI1YUJRMEFHQ3dfdFctTTdqemh3MG14Q0VlUXBVMEtkUzMwMmc3VmZJYVFvZw",
       "CBMiWkFVX3lxTE5kb0dWbHo1aVdYSEN4cERENjVka0o5cDdxcW1zaF9EZWRpMlc1eFpMY2VBdnZSZlQtSUd0OURscFZyaFE0bWd3VmJjWnBnZk1LWUNtNElBQm04dw",
       "CBMiWkFVX3lxTE5ybk1va2NSWC13cWRxWVB3ZE1sblFKWTV3WkZIWEI1MWRzY1RQN0VHaWxNNVE4ZWExVWZIaE9EN3NPYTkwc1hxSHp5WkdvVkVqY0stdjVwYlltUQ",
@@ -1758,7 +1757,10 @@
       "CBMiWkFVX3lxTE05VWVKMXdzQzhUOFJJY1JLcGk5OVZ2NVB3djZXVi1QaHluRFh0cTJ5RVZON3JtVTZ6ZndqMW1wWG1Gd1hjcm5aaEJHZUNTaG03clIzSjRTMTRQdw",
       "CBMiWkFVX3lxTE40X3hrVXNhRFBlcjhwY0VhUUlLcnV6N05ibHNoVV9wcWJ2b0EzSFlaNTFYTHNDUHplTWFvNlJJeTJRdzV0M1VvTlBGSVJOakVGUFo4Y0JhaXF1dw",
       "CBMiWkFVX3lxTE4zVWxGanVYbkIyV2ZUQXoyRFVCSGpOOFdFNGlqSHVzYkxjczRnWUhraXROeDAtOExOYXNlRkhWN3cyZlNNWXFkQjZfYlBSNG9jT1NDYi1fWUtNUQ",
-      "CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ"
+      "CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ",
+      "CBMiWkFVX3lxTE1lTnN0TjdscXRMVzhxVlVMQzRPN2I1d1Y0b2sxRkZYSkJnbk5BTFYteUdweFZFT1QzbW43bzFMRFVZU2pNZ2E1OWVXeWNSclA0RXBWRVBkZEwydw",
+      "CBMiWkFVX3lxTFA0cmhqbklkbWFjd05sQkFaWnp6ZWc0eWJhejVLWXhEeDRDWmVLcDVCbzFKalBCd09VTDc0VlhTQ3RxZklBUzFXNzBISUZsa1RvdFVXTUloUE1rdw",
+      "CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw"
     ]
   },
   "pending": {
@@ -1941,6 +1943,36 @@
         "source": "요즘IT",
         "title": "AI 시대의 시지프스: 멈추지 못하는 완벽주의자를 위한 안내서",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "멈추지 않는 도시를 만드는 기술, WOOWACON 2026",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjNTVHWU1Vb1F2RHQ1RDJNMWMtZjZnak5WUC1Mb1dVZFBqQmFGSkx6RTViWmNCdkZoeUU5TzR1b1g5X2FyQVVnMkNvd3E?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "LINE",
+        "title": "동료들의 AI 활용 문턱을 낮추는 사람들: LINE AI Evangelist를 만나다",
+        "link": "https://techblog.lycorp.co.jp/ko/line-ai-evangelists",
+        "summary": "들어가며LINE Plus의 AI 전환(AI Transformation, 이하 AX)은 회의실이나 발표 자료 속 이야기로 그치지 않습니다. 개발자들이 매일 작성하는 코드와 Slack..."
+      },
+      {
+        "source": "요즘IT",
+        "title": "자동 예약 작업 98개, 오류 복구까지 클로드 코드에 맡겨봤습니다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lTnN0TjdscXRMVzhxVlVMQzRPN2I1d1Y0b2sxRkZYSkJnbk5BTFYteUdweFZFT1QzbW43bzFMRFVZU2pNZ2E1OWVXeWNSclA0RXBWRVBkZEwydw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "인스타그램에 자꾸 보이는 뮤즈, 메타의 AI 비서는 뭘 해줄까",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0cmhqbklkbWFjd05sQkFaWnp6ZWc0eWJhejVLWXhEeDRDWmVLcDVCbzFKalBCd09VTDc0VlhTQ3RxZklBUzFXNzBISUZsa1RvdFVXTUloUE1rdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
         "summary": ""
       }
     ],
