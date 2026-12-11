@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37708",
-      "https://news.hada.io/topic?id=37710",
-      "https://news.hada.io/topic?id=37712",
-      "https://news.hada.io/topic?id=37713",
-      "https://news.hada.io/topic?id=37714",
       "https://news.hada.io/topic?id=37741",
       "https://news.hada.io/topic?id=37742",
       "https://news.hada.io/topic?id=37743",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38712",
       "https://news.hada.io/topic?id=38713",
       "https://news.hada.io/topic?id=38714",
-      "https://news.hada.io/topic?id=38715"
+      "https://news.hada.io/topic?id=38715",
+      "https://news.hada.io/topic?id=38767",
+      "https://news.hada.io/topic?id=38768",
+      "https://news.hada.io/topic?id=38769",
+      "https://news.hada.io/topic?id=38770",
+      "https://news.hada.io/topic?id=38772"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50603465",
-      "https://news.ycombinator.com/item?id=50604472",
-      "https://news.ycombinator.com/item?id=50604988",
-      "https://news.ycombinator.com/item?id=50606192",
-      "https://news.ycombinator.com/item?id=50607261",
       "https://news.ycombinator.com/item?id=50603143",
       "https://news.ycombinator.com/item?id=50604123",
       "https://news.ycombinator.com/item?id=50606499",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50831621",
       "https://news.ycombinator.com/item?id=50831834",
       "https://news.ycombinator.com/item?id=50831882",
-      "https://news.ycombinator.com/item?id=50832741"
+      "https://news.ycombinator.com/item?id=50832741",
+      "https://news.ycombinator.com/item?id=50843521",
+      "https://news.ycombinator.com/item?id=50843712",
+      "https://news.ycombinator.com/item?id=50843876",
+      "https://news.ycombinator.com/item?id=50844068",
+      "https://news.ycombinator.com/item?id=50844197"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -523,7 +523,8 @@
       "https://tech.kakao.com/posts/848",
       "https://tech.kakao.com/posts/850",
       "https://tech.kakao.com/posts/851",
-      "https://tech.kakao.com/posts/852"
+      "https://tech.kakao.com/posts/852",
+      "https://tech.kakao.com/posts/853"
     ],
     "https://tech.kakaopay.com/rss.xml": [],
     "https://blog.banksalad.com/rss.xml": [
@@ -1558,7 +1559,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTFAtVG4yUjBnTVgwUTdXbXJycVd5WkoyOWY1TkZxWHZiMzVqbW14b0Z2am1mNGNUSDV3bHJzYVptdUNEYTZuQ3BqZ0lhcFpGY3NVRDNVQjVWR3p6S2JBUmt1dkw5MFVtZkM2aE1yZ2pJQXFZSTlTN1E",
       "CBMidkFVX3lxTE1vWUJfMl9UMGNIZmtBTS1QX2tjM1JBU2gtSTVKU2J0TXZTckJ1Tlh6ODB4bGI3RlVKSFRtVzJUT1ZxTGpVc3JCVkNlMkFKeVdjRnJ3Q3REbHFjWnVCUkdzSFFnZFl1dEFkdkNKRE1hdGp1OEV3OFE",
       "CBMidkFVX3lxTE9MdDJPRTZBUjdaNWYxUzVreU5EQkI3OFVNNFV2LW9iSGsyclhwX1F1Nk55QlBBRW1hdURxMHBCcHozdG1GcmdoLUJTakc3QjU2OWdnUXNKaUxqdXBFY0EyVDByc3Z5dmlBSmgyR2phMVFEamdqdlE",
       "CBMidkFVX3lxTFBLSm5MNFc0dFNvdVpRWW9OY2VNWm9SYWtoLTM3UXlsOVJNU3EzMUlYdXdYZHBDYTM4dXRUV2JrSXkzTlZseW9kdUZLS1MtSWJBTERRLUFRQ3FseHo3WW1NSkhVOExDNHplbWlpRmxTM3ZMTDJVY0E",
@@ -1757,7 +1757,8 @@
       "CBMiWkFVX3lxTFAtd1ZpZnVmLXlfbDV3M0JSY01LSGNFUUxMZmh3LWFhWnlnNFB4SkZCSldlWXlmZDNtS2tIYXI0MVV1TXVVcFpsVGZqSjc4TXo5M1psc0J5RWxidw",
       "CBMiWkFVX3lxTE05VWVKMXdzQzhUOFJJY1JLcGk5OVZ2NVB3djZXVi1QaHluRFh0cTJ5RVZON3JtVTZ6ZndqMW1wWG1Gd1hjcm5aaEJHZUNTaG03clIzSjRTMTRQdw",
       "CBMiWkFVX3lxTE40X3hrVXNhRFBlcjhwY0VhUUlLcnV6N05ibHNoVV9wcWJ2b0EzSFlaNTFYTHNDUHplTWFvNlJJeTJRdzV0M1VvTlBGSVJOakVGUFo4Y0JhaXF1dw",
-      "CBMiWkFVX3lxTE4zVWxGanVYbkIyV2ZUQXoyRFVCSGpOOFdFNGlqSHVzYkxjczRnWUhraXROeDAtOExOYXNlRkhWN3cyZlNNWXFkQjZfYlBSNG9jT1NDYi1fWUtNUQ"
+      "CBMiWkFVX3lxTE4zVWxGanVYbkIyV2ZUQXoyRFVCSGpOOFdFNGlqSHVzYkxjczRnWUhraXROeDAtOExOYXNlRkhWN3cyZlNNWXFkQjZfYlBSNG9jT1NDYi1fWUtNUQ",
+      "CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ"
     ]
   },
   "pending": {
@@ -1928,6 +1929,18 @@
         "source": "요즘IT",
         "title": "클로드 코드로 토스 미니앱을 혼자 출시하며 놓친 4가지",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zVWxGanVYbkIyV2ZUQXoyRFVCSGpOOFdFNGlqSHVzYkxjczRnWUhraXROeDAtOExOYXNlRkhWN3cyZlNNWXFkQjZfYlBSNG9jT1NDYi1fWUtNUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "카카오",
+        "title": "자체 멀티모달 기술을 하나로, 온디바이스 옴니모달 AI 모델 Kanana-2-o-1.3b 개발기",
+        "link": "https://tech.kakao.com/posts/853",
+        "summary": "안녕하세요. 카카오 Multimodal Model Training팀에서 옴니모달 AI 모델 ‘Kanana-o’ 를 연구·개발하는 Edwin(강우영), James(이재명), Jayden(부종철), Brook(박범희), Daniel(김영준)입니다. Kanana-o는 텍스트뿐 아니라 이미지와 음성을 함께 이해하고, 음성으로도 답할 수 있는 카카오의 자체 옴니모달 AI 모델입니다. 저희는 2025년 5월 옴니모달 AI 모델 개발기를 국내 최초로 공개한 데 이..."
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI 시대의 시지프스: 멈추지 못하는 완벽주의자를 위한 안내서",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ?oc=5",
         "summary": ""
       }
     ],
