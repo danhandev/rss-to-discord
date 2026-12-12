@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37767",
-      "https://news.hada.io/topic?id=37768",
-      "https://news.hada.io/topic?id=37769",
-      "https://news.hada.io/topic?id=37770",
-      "https://news.hada.io/topic?id=37771",
       "https://news.hada.io/topic?id=37791",
       "https://news.hada.io/topic?id=37792",
       "https://news.hada.io/topic?id=37793",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38815",
       "https://news.hada.io/topic?id=38816",
       "https://news.hada.io/topic?id=38817",
-      "https://news.hada.io/topic?id=38818"
+      "https://news.hada.io/topic?id=38818",
+      "https://news.hada.io/topic?id=38842",
+      "https://news.hada.io/topic?id=38843",
+      "https://news.hada.io/topic?id=38844",
+      "https://news.hada.io/topic?id=38845",
+      "https://news.hada.io/topic?id=38846"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50617499",
-      "https://news.ycombinator.com/item?id=50619103",
-      "https://news.ycombinator.com/item?id=50620102",
-      "https://news.ycombinator.com/item?id=50620349",
-      "https://news.ycombinator.com/item?id=50620822",
       "https://news.ycombinator.com/item?id=50620721",
       "https://news.ycombinator.com/item?id=50622774",
       "https://news.ycombinator.com/item?id=50623515",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50852427",
       "https://news.ycombinator.com/item?id=50852885",
       "https://news.ycombinator.com/item?id=50853931",
-      "https://news.ycombinator.com/item?id=50854703"
+      "https://news.ycombinator.com/item?id=50854703",
+      "https://news.ycombinator.com/item?id=50859662",
+      "https://news.ycombinator.com/item?id=50860362",
+      "https://news.ycombinator.com/item?id=50860580",
+      "https://news.ycombinator.com/item?id=50860741",
+      "https://news.ycombinator.com/item?id=50861500"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1561,12 +1561,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE93U0VxdXAzYk8xS3REWnhhNEtjVU9weXNSYkxlWmgxT01TOFVwbjI1YUJRMEFHQ3dfdFctTTdqemh3MG14Q0VlUXBVMEtkUzMwMmc3VmZJYVFvZw",
-      "CBMiWkFVX3lxTE5kb0dWbHo1aVdYSEN4cERENjVka0o5cDdxcW1zaF9EZWRpMlc1eFpMY2VBdnZSZlQtSUd0OURscFZyaFE0bWd3VmJjWnBnZk1LWUNtNElBQm04dw",
-      "CBMiWkFVX3lxTE5ybk1va2NSWC13cWRxWVB3ZE1sblFKWTV3WkZIWEI1MWRzY1RQN0VHaWxNNVE4ZWExVWZIaE9EN3NPYTkwc1hxSHp5WkdvVkVqY0stdjVwYlltUQ",
-      "CBMiWkFVX3lxTE5WRTZUNy1GNWRWNlpkR0oydkhXQ1NhMFFaVFFnLVl0WldnYVh0Q1lLbUs1Q2IzUmtKSlo1RXBtYWYzWlQ4Nno4TEdZeGVKSDNpdElBT0F4dm05dw",
-      "CBMiWkFVX3lxTE5xMTRyUWZVTm1vUTd3NTlEd1VvenAxVXdIdjRlaC1RNTBiUmRmdVVvZ2N2M0N4VHRsZ0JIemFLbkJ2Rk1tSWpfOUdFcnRvdDVsd3FRUG5rSVI0dw",
-      "CBMiWkFVX3lxTE42R2g4MHQ1Y21wX01GLWtPQkh2SkJWZjdSdlJvTTJrTzQ1T2NvN3dCbFpscFFDaFRhM1pWYndxd2pjVDZjOEVQbDNXQTJ2bGp1WjJpc0NLSlgzUQ",
       "CBMiWkFVX3lxTE5OMFZRYnJyZGpYR3B4OGNoaTlxTjFJa25sbVMxTmtvSFgwUzlvaGJHa1VMXy1selBZZGpsLVpFR0h4Z3JEOThZc25pUmhNcDNzaUpNZXJkcHRKQQ",
       "CBMiWkFVX3lxTE5NOU5rRWswdGYyWHo0R2xfMTZwbHRIY2xuaWNVdkFjMzR6bUhQbFl2c0E1NFk3ZklSQ0JNZVBIYTlVMVBya2taMnhfTGVtWGJ0ZDNtcG9kWGNtZw",
       "CBMiWkFVX3lxTE1tLWVGd2pSbWtZWE4wSGd6clRSTTNoSS1xYTNNOUhRWTZiZ3ZtWWlGRXFTY2RRT29fbDNIOGZnTWxyRTNYQWRaSG5Eakl0bVV3SmVaUG5sTTluQQ",
@@ -1760,7 +1754,13 @@
       "CBMiWkFVX3lxTE5rVWdjTUpVZlhfQWpOTVNNWFNxTGEyU2FlbGc1ZFB2VXZUbHh1Q3Q5cTBzdDNFQ0Mxc1N4WWY5WTdzNGJYT1ZyTUtSTl9sT2tkM0c3d0RSWEVSUQ",
       "CBMiWkFVX3lxTE1lTnN0TjdscXRMVzhxVlVMQzRPN2I1d1Y0b2sxRkZYSkJnbk5BTFYteUdweFZFT1QzbW43bzFMRFVZU2pNZ2E1OWVXeWNSclA0RXBWRVBkZEwydw",
       "CBMiWkFVX3lxTFA0cmhqbklkbWFjd05sQkFaWnp6ZWc0eWJhejVLWXhEeDRDWmVLcDVCbzFKalBCd09VTDc0VlhTQ3RxZklBUzFXNzBISUZsa1RvdFVXTUloUE1rdw",
-      "CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw"
+      "CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw",
+      "CBMiWkFVX3lxTE9JbXc5dkZxclZTYk1MNEFUSW5hbG9aajBPeVVaS0JqT0dDZUh2M0RPeGtBVWsxNGJhUmdSUGpIbzNHazlNS3VfVllHX2RjVDlHV0l3Rl8tWUgyZw",
+      "CBMiWkFVX3lxTFByYXU2Q05sdlgwY200emJvcUtiNDBKVjVUaEZSYUQwNWREQ1pJaXlKcUVYSjBpOHEtbU5xWG11VkRKSHAtT28wNDllN21saU4yN0s1Wkh4RVo5UQ",
+      "CBMiWkFVX3lxTFBmaGRpb1Ezcmp6X1JsLWIzQmlUUi16T2Njb0dLLUJsLVNJOGhVRFlKMXYzYmNGUzZxQWl3YzNTd3pVemdrcm5xNnBaczdwVWZaZ3IzeU1OY0pYQQ",
+      "CBMiWkFVX3lxTE1SSkMyUlIzS2Z5NW1kS3dwT2h5UW03SDBfdVpNV3NSQlNBR1lxNTdpWm9BbFR5bDZjdzdkZ2lrNFRtQmlxZUliTVpaN2p1R1hYakNuakRGRTB3QQ",
+      "CBMiWkFVX3lxTE1PdEtPUFdNWjBtYUhTTEVPTXJEcE9HbzN6R3JnOFgtMWNBanhBMGVsOF9NQnZxT2c4TlpmVnJ5Z2JLMG1vbGZzTEJUOUNON1Z6WFhJNUZqbmU4dw",
+      "CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ"
     ]
   },
   "pending": {
@@ -1973,6 +1973,42 @@
         "source": "요즘IT",
         "title": "코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vMzItQXQyeDVxU0ZXX3YtMGpxbFJnTWdNQ3lHaUR1b1ctSjhTMVlFcTBvbkZJS21uNEI5NTJVWDZ5VGNTV1dmbEgwcy1ISmpjWGtlMVZSLTJzdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "IT 기업의 수익 모델과 트렌드",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbXc5dkZxclZTYk1MNEFUSW5hbG9aajBPeVVaS0JqT0dDZUh2M0RPeGtBVWsxNGJhUmdSUGpIbzNHazlNS3VfVllHX2RjVDlHV0l3Rl8tWUgyZw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "7년 차 PM이 알려주는 취업 뽀개기: 인턴 편 (2)",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByYXU2Q05sdlgwY200emJvcUtiNDBKVjVUaEZSYUQwNWREQ1pJaXlKcUVYSjBpOHEtbU5xWG11VkRKSHAtT28wNDllN21saU4yN0s1Wkh4RVo5UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "2인 팀이 AI로 만든 서비스, 유료 사용자 1,600명까지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmaGRpb1Ezcmp6X1JsLWIzQmlUUi16T2Njb0dLLUJsLVNJOGhVRFlKMXYzYmNGUzZxQWl3YzNTd3pVemdrcm5xNnBaczdwVWZaZ3IzeU1OY0pYQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "FDE의 성과는 무엇으로 평가받나? (국내 FDE 현황 조사 2026 ②)",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSkMyUlIzS2Z5NW1kS3dwT2h5UW03SDBfdVpNV3NSQlNBR1lxNTdpWm9BbFR5bDZjdzdkZ2lrNFRtQmlxZUliTVpaN2p1R1hYakNuakRGRTB3QQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "코딩 세션 대신 봇 8개에게 일을 맡겨 보니",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PdEtPUFdNWjBtYUhTTEVPTXJEcE9HbzN6R3JnOFgtMWNBanhBMGVsOF9NQnZxT2c4TlpmVnJ5Z2JLMG1vbGZzTEJUOUNON1Z6WFhJNUZqbmU4dw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "고객 의뢰부터 발표까지, FDE·AX 해커톤에서는 무엇을 얻을까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ?oc=5",
         "summary": ""
       }
     ],
