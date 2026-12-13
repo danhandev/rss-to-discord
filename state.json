@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37791",
-      "https://news.hada.io/topic?id=37792",
-      "https://news.hada.io/topic?id=37793",
-      "https://news.hada.io/topic?id=37794",
-      "https://news.hada.io/topic?id=37795",
       "https://news.hada.io/topic?id=37812",
       "https://news.hada.io/topic?id=37813",
       "https://news.hada.io/topic?id=37814",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38843",
       "https://news.hada.io/topic?id=38844",
       "https://news.hada.io/topic?id=38845",
-      "https://news.hada.io/topic?id=38846"
+      "https://news.hada.io/topic?id=38846",
+      "https://news.hada.io/topic?id=38877",
+      "https://news.hada.io/topic?id=38878",
+      "https://news.hada.io/topic?id=38879",
+      "https://news.hada.io/topic?id=38880",
+      "https://news.hada.io/topic?id=38881"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50620721",
-      "https://news.ycombinator.com/item?id=50622774",
-      "https://news.ycombinator.com/item?id=50623515",
-      "https://news.ycombinator.com/item?id=50624061",
-      "https://news.ycombinator.com/item?id=50624497",
       "https://news.ycombinator.com/item?id=50630594",
       "https://news.ycombinator.com/item?id=50630809",
       "https://news.ycombinator.com/item?id=50631157",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50860362",
       "https://news.ycombinator.com/item?id=50860580",
       "https://news.ycombinator.com/item?id=50860741",
-      "https://news.ycombinator.com/item?id=50861500"
+      "https://news.ycombinator.com/item?id=50861500",
+      "https://news.ycombinator.com/item?id=50867581",
+      "https://news.ycombinator.com/item?id=50867684",
+      "https://news.ycombinator.com/item?id=50867875",
+      "https://news.ycombinator.com/item?id=50870018",
+      "https://news.ycombinator.com/item?id=50870672"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1561,7 +1561,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5OMFZRYnJyZGpYR3B4OGNoaTlxTjFJa25sbVMxTmtvSFgwUzlvaGJHa1VMXy1selBZZGpsLVpFR0h4Z3JEOThZc25pUmhNcDNzaUpNZXJkcHRKQQ",
       "CBMiWkFVX3lxTE5NOU5rRWswdGYyWHo0R2xfMTZwbHRIY2xuaWNVdkFjMzR6bUhQbFl2c0E1NFk3ZklSQ0JNZVBIYTlVMVBya2taMnhfTGVtWGJ0ZDNtcG9kWGNtZw",
       "CBMiWkFVX3lxTE1tLWVGd2pSbWtZWE4wSGd6clRSTTNoSS1xYTNNOUhRWTZiZ3ZtWWlGRXFTY2RRT29fbDNIOGZnTWxyRTNYQWRaSG5Eakl0bVV3SmVaUG5sTTluQQ",
       "CBMiWkFVX3lxTE14ZkFnUVo2aUpldnd0ajQwTEtqZFVJTHRlWUhsZEhSQkgtUGxVeU5nRGRaTm1JOWxVeUNQcEJxM2h4MTlONFh5QUVjekRfNHNOQU5sbEJScGJtZw",
@@ -1760,7 +1759,8 @@
       "CBMiWkFVX3lxTFBmaGRpb1Ezcmp6X1JsLWIzQmlUUi16T2Njb0dLLUJsLVNJOGhVRFlKMXYzYmNGUzZxQWl3YzNTd3pVemdrcm5xNnBaczdwVWZaZ3IzeU1OY0pYQQ",
       "CBMiWkFVX3lxTE1SSkMyUlIzS2Z5NW1kS3dwT2h5UW03SDBfdVpNV3NSQlNBR1lxNTdpWm9BbFR5bDZjdzdkZ2lrNFRtQmlxZUliTVpaN2p1R1hYakNuakRGRTB3QQ",
       "CBMiWkFVX3lxTE1PdEtPUFdNWjBtYUhTTEVPTXJEcE9HbzN6R3JnOFgtMWNBanhBMGVsOF9NQnZxT2c4TlpmVnJ5Z2JLMG1vbGZzTEJUOUNON1Z6WFhJNUZqbmU4dw",
-      "CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ"
+      "CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ",
+      "CBMiWkFVX3lxTE51TS1vOTNDVFctLTM4VFRBakN0d1NqeFhMaWdTOE10dndQVjgxRElxQ1JOcDlYU2RPR21NOWFGX2VGbEdieDF0aXFDVVV1SGNYTVY2WEVKb0sxUQ"
     ]
   },
   "pending": {
@@ -2009,6 +2009,12 @@
         "source": "요즘IT",
         "title": "고객 의뢰부터 발표까지, FDE·AX 해커톤에서는 무엇을 얻을까?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "클로드 MCP vs 직접 만든 에이전트, AI 영상 제작 비교",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51TS1vOTNDVFctLTM4VFRBakN0d1NqeFhMaWdTOE10dndQVjgxRElxQ1JOcDlYU2RPR21NOWFGX2VGbEdieDF0aXFDVVV1SGNYTVY2WEVKb0sxUQ?oc=5",
         "summary": ""
       }
     ],
