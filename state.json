@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37842",
-      "https://news.hada.io/topic?id=37843",
-      "https://news.hada.io/topic?id=37844",
-      "https://news.hada.io/topic?id=37845",
-      "https://news.hada.io/topic?id=37846",
       "https://news.hada.io/topic?id=37867",
       "https://news.hada.io/topic?id=37868",
       "https://news.hada.io/topic?id=37870",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38909",
       "https://news.hada.io/topic?id=38910",
       "https://news.hada.io/topic?id=38911",
-      "https://news.hada.io/topic?id=38912"
+      "https://news.hada.io/topic?id=38912",
+      "https://news.hada.io/topic?id=38966",
+      "https://news.hada.io/topic?id=38967",
+      "https://news.hada.io/topic?id=38968",
+      "https://news.hada.io/topic?id=38969",
+      "https://news.hada.io/topic?id=38970"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50637686",
-      "https://news.ycombinator.com/item?id=50637874",
-      "https://news.ycombinator.com/item?id=50638032",
-      "https://news.ycombinator.com/item?id=50638320",
-      "https://news.ycombinator.com/item?id=50638647",
       "https://news.ycombinator.com/item?id=50642086",
       "https://news.ycombinator.com/item?id=50643065",
       "https://news.ycombinator.com/item?id=50643129",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50872883",
       "https://news.ycombinator.com/item?id=50873078",
       "https://news.ycombinator.com/item?id=50874752",
-      "https://news.ycombinator.com/item?id=50875995"
+      "https://news.ycombinator.com/item?id=50875995",
+      "https://news.ycombinator.com/item?id=50880426",
+      "https://news.ycombinator.com/item?id=50881180",
+      "https://news.ycombinator.com/item?id=50882876",
+      "https://news.ycombinator.com/item?id=50883369",
+      "https://news.ycombinator.com/item?id=50883914"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -763,7 +763,8 @@
       "https://d2.naver.com/helloworld/9583491",
       "https://d2.naver.com/helloworld/3643442",
       "https://d2.naver.com/helloworld/1793962",
-      "https://d2.naver.com/helloworld/0483461"
+      "https://d2.naver.com/helloworld/0483461",
+      "https://d2.naver.com/helloworld/3951194"
     ],
     "https://techblog.lycorp.co.jp/ko/feed/index.xml": [
       "https://techblog.lycorp.co.jp/ko/solving-slow-queries-optimizing-bitwise-operation-queries-with-functional-indexes",
@@ -858,7 +859,9 @@
       "https://medium.com/p/16b483ca404b",
       "https://medium.com/p/042a562b9938",
       "https://medium.com/p/b134d4a80b01",
-      "https://medium.com/p/6270d4afe060"
+      "https://medium.com/p/6270d4afe060",
+      "https://medium.com/p/ca60c01af1f1",
+      "https://medium.com/p/31b360e38489"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -1562,7 +1565,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE1tLWVGd2pSbWtZWE4wSGd6clRSTTNoSS1xYTNNOUhRWTZiZ3ZtWWlGRXFTY2RRT29fbDNIOGZnTWxyRTNYQWRaSG5Eakl0bVV3SmVaUG5sTTluQQ",
       "CBMiWkFVX3lxTE14ZkFnUVo2aUpldnd0ajQwTEtqZFVJTHRlWUhsZEhSQkgtUGxVeU5nRGRaTm1JOWxVeUNQcEJxM2h4MTlONFh5QUVjekRfNHNOQU5sbEJScGJtZw",
       "CBMiWkFVX3lxTFBwTGFBRVFfcG1hajBDZTBza01wMkc4LUtNMFpsYndDRGRFbXZqMkpBTkVpb0dtRW5FMHBjQi1LTFlUMjY5RFY4aG5DbHBPaHhDazJQSmhrYU1hZw",
       "CBMiWkFVX3lxTFAyMHF3SGJxMGFkWWk0dzlBWmtOUzVaSFlOLUU1QW5DVU1EODY1cU01a0JZM3pTRnh0bFNnWmZZaExId20zaFdtX2lOWG9DaG1TZ1c1X2IxaUFJZw",
@@ -1761,7 +1763,8 @@
       "CBMiWkFVX3lxTE1PdEtPUFdNWjBtYUhTTEVPTXJEcE9HbzN6R3JnOFgtMWNBanhBMGVsOF9NQnZxT2c4TlpmVnJ5Z2JLMG1vbGZzTEJUOUNON1Z6WFhJNUZqbmU4dw",
       "CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ",
       "CBMiWkFVX3lxTE51TS1vOTNDVFctLTM4VFRBakN0d1NqeFhMaWdTOE10dndQVjgxRElxQ1JOcDlYU2RPR21NOWFGX2VGbEdieDF0aXFDVVV1SGNYTVY2WEVKb0sxUQ",
-      "CBMiWkFVX3lxTFBhX0lyX3ZDU2VhTEMyb0pYWi14YnNXNmZYV3VFU1VLQ1pfdTg1Z2lzbFZ5b2R1ZzFSbVAxdmlIZ1pycTBTZXlWLVFsTnJ5a3hERmtCMWtuNWxPUQ"
+      "CBMiWkFVX3lxTFBhX0lyX3ZDU2VhTEMyb0pYWi14YnNXNmZYV3VFU1VLQ1pfdTg1Z2lzbFZ5b2R1ZzFSbVAxdmlIZ1pycTBTZXlWLVFsTnJ5a3hERmtCMWtuNWxPUQ",
+      "CBMidkFVX3lxTFBGZFd1dDZ5MUtXeXFUREM2NGRmdFd0V0RESFBJNDFNNUlaY0xQS18wTk43Mk9GTlhLREFXcXk2NmtHakktbEtYc3VGQzNGMEY3THRhVmNjdnV4VExPTmpiQ2xvc3NkWTIyM01FRDdGZjZNQkJ6Q0E"
     ]
   },
   "pending": {
@@ -2028,6 +2031,30 @@
         "source": "요즘IT",
         "title": "하룻밤에 사라진 2조 원, 거래소가 당신의 코인을 지배하는 방식",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhX0lyX3ZDU2VhTEMyb0pYWi14YnNXNmZYV3VFU1VLQ1pfdTg1Z2lzbFZ5b2R1ZzFSbVAxdmlIZ1pycTBTZXlWLVFsTnJ5a3hERmtCMWtuNWxPUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "NAVER D2",
+        "title": "실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅",
+        "link": "https://d2.naver.com/helloworld/3951194",
+        "summary": "네이버 사내 기술 교류 행사인 NAVER Engineering Day 10th 에서 발표되었던 세션을 공개합니다. ​ ​ 발표 내용 실사에 가까운 ai 인물을 만들고 이를 이용해서 긴 영상을 만드는데 필요한 프롬프트 작성 방법을 공유합니다. ​ 발표 대상 AI로 이미지·영상을 만드는 데 관심 있는 분 MCP와 시각적 프롬프팅 활용법이 궁금한 분 ​ 목차 서문 실사 같은 AI 사진 MCP Registry 시각적인 프롬프팅 광고 이미지 영상 만들기 kpop 댄스 쇼츠 ​ ​ ​ ◎ NAVER…"
+      },
+      {
+        "source": "당근",
+        "title": "당근의 Inbound Traffic 안정성 향상기: HAProxy → NLB → Istio Ingress Gateway 구간의 타임아웃 트러블슈팅",
+        "link": "https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1?source=rss----4505f82a2dbd---4",
+        "summary": "안녕하세요, 저는 당근 SRE팀 클라우드파트에서 일하고 있는 Yany(최용환)입니다. 저는 당근의 클라우드 인프라 전반을 관리하고 있고, 특히 당근 및 당근페이의 트래픽 경로가 안정적으로 동작하도록 운영하고 있어요. 최근 HAProxy와 Istio Ingress Gateway 사이 구간에서 두 가지 타임아웃 이슈를 겪었어요. 이 글에서는 각 타임아웃을 어떻게 추적했는지, 그리고 그중 하나가 NLB 설정 때문이었다는 걸 어떻게 알아냈는지 정리했어요. 1. 당근의 inbound traffic 경로…"
+      },
+      {
+        "source": "당근",
+        "title": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy →…",
+        "link": "https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4",
+        "summary": "Improving the Reliability of Karrot’s Inbound Traffic: Troubleshooting Timeouts Across HAProxy → NLB → Istio Ingress Gateway Hi, I’m Yany (Yonghwan Choi), an SRE at Karrot. I manage our cloud infrastructure, with a particular focus on keeping the traffic paths for Karrot and…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://yozm.wishket.com/magazine/questions/share/TMhJgr8365bYqcmd/&ved=2ahUKEwjM1efnp9CYAxVJUPUHHeu6GUMQxfoOegYIAggHECo&opi=89978449&cd&psig=AOvVaw1FJuFKM72DHb7",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGZFd1dDZ5MUtXeXFUREM2NGRmdFd0V0RESFBJNDFNNUlaY0xQS18wTk43Mk9GTlhLREFXcXk2NmtHakktbEtYc3VGQzNGMEY3THRhVmNjdnV4VExPTmpiQ2xvc3NkWTIyM01FRDdGZjZNQkJ6Q0E?oc=5",
         "summary": ""
       }
     ],
