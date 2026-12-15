@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37891",
-      "https://news.hada.io/topic?id=37893",
-      "https://news.hada.io/topic?id=37894",
-      "https://news.hada.io/topic?id=37896",
-      "https://news.hada.io/topic?id=37897",
       "https://news.hada.io/topic?id=37919",
       "https://news.hada.io/topic?id=37920",
       "https://news.hada.io/topic?id=37921",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=38972",
       "https://news.hada.io/topic?id=38973",
       "https://news.hada.io/topic?id=38974",
-      "https://news.hada.io/topic?id=38975"
+      "https://news.hada.io/topic?id=38975",
+      "https://news.hada.io/topic?id=39020",
+      "https://news.hada.io/topic?id=39021",
+      "https://news.hada.io/topic?id=39022",
+      "https://news.hada.io/topic?id=39023",
+      "https://news.hada.io/topic?id=39024"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50647158",
-      "https://news.ycombinator.com/item?id=50647181",
-      "https://news.ycombinator.com/item?id=50647673",
-      "https://news.ycombinator.com/item?id=50648050",
-      "https://news.ycombinator.com/item?id=50648823",
       "https://news.ycombinator.com/item?id=50650892",
       "https://news.ycombinator.com/item?id=50651117",
       "https://news.ycombinator.com/item?id=50651719",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50883376",
       "https://news.ycombinator.com/item?id=50888073",
       "https://news.ycombinator.com/item?id=50888574",
-      "https://news.ycombinator.com/item?id=50889013"
+      "https://news.ycombinator.com/item?id=50889013",
+      "https://news.ycombinator.com/item?id=50895210",
+      "https://news.ycombinator.com/item?id=50895419",
+      "https://news.ycombinator.com/item?id=50896804",
+      "https://news.ycombinator.com/item?id=50897197",
+      "https://news.ycombinator.com/item?id=50899404"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -489,7 +489,8 @@
       "https://toss.tech/article/multi-task-learning-in-finance",
       "https://toss.tech/article/loan_review",
       "https://toss.tech/article/terms",
-      "https://toss.tech/article/challenge2026"
+      "https://toss.tech/article/challenge2026",
+      "https://toss.tech/article/nfs-open-close-timeout"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -1565,8 +1566,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE14ZkFnUVo2aUpldnd0ajQwTEtqZFVJTHRlWUhsZEhSQkgtUGxVeU5nRGRaTm1JOWxVeUNQcEJxM2h4MTlONFh5QUVjekRfNHNOQU5sbEJScGJtZw",
-      "CBMiWkFVX3lxTFBwTGFBRVFfcG1hajBDZTBza01wMkc4LUtNMFpsYndDRGRFbXZqMkpBTkVpb0dtRW5FMHBjQi1LTFlUMjY5RFY4aG5DbHBPaHhDazJQSmhrYU1hZw",
       "CBMiWkFVX3lxTFAyMHF3SGJxMGFkWWk0dzlBWmtOUzVaSFlOLUU1QW5DVU1EODY1cU01a0JZM3pTRnh0bFNnWmZZaExId20zaFdtX2lOWG9DaG1TZ1c1X2IxaUFJZw",
       "CBMiWkFVX3lxTFBUYm1RN0pEemF6N0l6cTdkdjRLU002RnF5VTFDbVJrWVRkQk5LeWIzTnd4cGhPbDk1OGk0Ujl4Y255U3oyZmhvMHR2cXJRMHQ0WnhTaUd5akNtQQ",
       "CBMiWkFVX3lxTE04SkdWSEFTUTJvUEE0THRrbUZQcVJlZ3BSdk1PTFR6TzdfMUR5UmdkM1RBZTRrMzFOZktaZVlPaElscVJ0Z2hCQVBMVmswejdmRjMxWjZFSmVjdw",
@@ -1764,11 +1763,32 @@
       "CBMiWkFVX3lxTE9BMk1Hbmpvek1IdF9iTXZuRDR2eDZONXU0dGR4a2YzNEFlUEQ2MFRRM25zTktCRGdKMjVkNHBMcWROQWtDWkFtOEtYODU0bGFGSlIwS3pQMXZnQQ",
       "CBMiWkFVX3lxTE51TS1vOTNDVFctLTM4VFRBakN0d1NqeFhMaWdTOE10dndQVjgxRElxQ1JOcDlYU2RPR21NOWFGX2VGbEdieDF0aXFDVVV1SGNYTVY2WEVKb0sxUQ",
       "CBMiWkFVX3lxTFBhX0lyX3ZDU2VhTEMyb0pYWi14YnNXNmZYV3VFU1VLQ1pfdTg1Z2lzbFZ5b2R1ZzFSbVAxdmlIZ1pycTBTZXlWLVFsTnJ5a3hERmtCMWtuNWxPUQ",
-      "CBMidkFVX3lxTFBGZFd1dDZ5MUtXeXFUREM2NGRmdFd0V0RESFBJNDFNNUlaY0xQS18wTk43Mk9GTlhLREFXcXk2NmtHakktbEtYc3VGQzNGMEY3THRhVmNjdnV4VExPTmpiQ2xvc3NkWTIyM01FRDdGZjZNQkJ6Q0E"
+      "CBMidkFVX3lxTFBGZFd1dDZ5MUtXeXFUREM2NGRmdFd0V0RESFBJNDFNNUlaY0xQS18wTk43Mk9GTlhLREFXcXk2NmtHakktbEtYc3VGQzNGMEY3THRhVmNjdnV4VExPTmpiQ2xvc3NkWTIyM01FRDdGZjZNQkJ6Q0E",
+      "CBMiWkFVX3lxTE45R25CYVNidnlDU0JNbnBSMWdEdlozbDZvU0VFMkFaaGFWTXplaGNyMVBSYXA1anRnN2ZlM1ZDTGdIWm5vc1B6bF90NmJyMk9RQk9wOEp4Z25JUQ",
+      "CBMiWkFVX3lxTE40ZEU0dFhCRDFrYmlMeUhUallOV3ktWE1OS0tXa3dNdVZpWUF3Qm5DajhWMGVnd3FZM1ZfMDFIZ2lWWi1HU3BFRnVYUE5TanRwYTQ2SXYySHRtUQ"
     ]
   },
   "pending": {
-    "weekly-tech": [],
+    "weekly-tech": [
+      {
+        "source": "토스테크",
+        "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
+        "link": "https://toss.tech/article/nfs-open-close-timeout",
+        "summary": "리눅스 커널과 NAS가 파일의 '열림'을 서로 다르게 기억하는 순간을 찾아내고, 락 하나로 타임아웃을 0건으로 만든 과정을 공유합니다."
+      },
+      {
+        "source": "요즘IT",
+        "title": "웹 접근성 명암비 기준, 꼭 지켜야 할까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45R25CYVNidnlDU0JNbnBSMWdEdlozbDZvU0VFMkFaaGFWTXplaGNyMVBSYXA1anRnN2ZlM1ZDTGdIWm5vc1B6bF90NmJyMk9RQk9wOEp4Z25JUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI로 쓴 글이 재미 없는 이유(책 4권으로 내 문체를 가르쳐보기)",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ZEU0dFhCRDFrYmlMeUhUallOV3ktWE1OS0tXa3dNdVZpWUF3Qm5DajhWMGVnd3FZM1ZfMDFIZ2lWWi1HU3BFRnVYUE5TanRwYTQ2SXYySHRtUQ?oc=5",
+        "summary": ""
+      }
+    ],
     "weekly-finance": []
   }
 }
