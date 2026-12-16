@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37941",
-      "https://news.hada.io/topic?id=37942",
-      "https://news.hada.io/topic?id=37944",
-      "https://news.hada.io/topic?id=37945",
-      "https://news.hada.io/topic?id=37946",
       "https://news.hada.io/topic?id=37957",
       "https://news.hada.io/topic?id=37959",
       "https://news.hada.io/topic?id=37960",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39081",
       "https://news.hada.io/topic?id=39082",
       "https://news.hada.io/topic?id=39083",
-      "https://news.hada.io/topic?id=39085"
+      "https://news.hada.io/topic?id=39085",
+      "https://news.hada.io/topic?id=39104",
+      "https://news.hada.io/topic?id=39105",
+      "https://news.hada.io/topic?id=39106",
+      "https://news.hada.io/topic?id=39107",
+      "https://news.hada.io/topic?id=39112"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50657265",
-      "https://news.ycombinator.com/item?id=50657530",
-      "https://news.ycombinator.com/item?id=50657645",
-      "https://news.ycombinator.com/item?id=50658191",
-      "https://news.ycombinator.com/item?id=50659841",
       "https://news.ycombinator.com/item?id=50656036",
       "https://news.ycombinator.com/item?id=50658632",
       "https://news.ycombinator.com/item?id=50659640",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50910683",
       "https://news.ycombinator.com/item?id=50911482",
       "https://news.ycombinator.com/item?id=50912948",
-      "https://news.ycombinator.com/item?id=50913048"
+      "https://news.ycombinator.com/item?id=50913048",
+      "https://news.ycombinator.com/item?id=50914594",
+      "https://news.ycombinator.com/item?id=50915069",
+      "https://news.ycombinator.com/item?id=50916849",
+      "https://news.ycombinator.com/item?id=50917360",
+      "https://news.ycombinator.com/item?id=50917761"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -493,7 +493,8 @@
       "https://toss.tech/article/challenge2026",
       "https://toss.tech/article/nfs-open-close-timeout",
       "https://toss.tech/article/securities-llm-gateway",
-      "https://toss.tech/article/webrtc-video-verification"
+      "https://toss.tech/article/webrtc-video-verification",
+      "https://toss.tech/article/securities-ml-platform"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -1572,8 +1573,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5Dd3d1aG9xbFVUQVJqNzdkR2NINFlXRVNjcVFfZGJLZnlGaGREMm40QmdOTmxTcWQ0OVc2WG5IQWtVMWV5RGhLWlhmTThyWk9rYUsxeEZOOTNCdw",
-      "CBMiWkFVX3lxTE1ZS19xNW1CQUhhYjFpTWxSNFR1ZUdzdF9ISVdlbHdadEg3VVFfbzhmR0tDNUc4bkZ5akhxOXZ4TldGMlFPTEVyVV9RakZtWVpMcWhVeXZWZ1lHdw",
       "CBMiWkFVX3lxTFBFbl94MTBrQ1Y1SGVrRTRvSW94X04yQ0IxcjN3NWl6aGI2VUJDN3V5cDZiZXF6S042eFBGSlpWdWNLZUlicllMMGl0LWc5Ukl5Y0h5Y0dUQXlUZw",
       "CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ",
       "CBMiWkFVX3lxTE9INjJaYkMyZGJ2VlZDV295Sm1JM2RoQ09wN0QzcE1ROTBfQWFSZ2VOdFlQanhrT1NlTWdSUkZ2WGZEUG5UVUxWSFlJc0hsVjNLYUF4N3phVEl3Zw",
@@ -1771,7 +1770,9 @@
       "CBMiWkFVX3lxTE40ZEU0dFhCRDFrYmlMeUhUallOV3ktWE1OS0tXa3dNdVZpWUF3Qm5DajhWMGVnd3FZM1ZfMDFIZ2lWWi1HU3BFRnVYUE5TanRwYTQ2SXYySHRtUQ",
       "CBMiWkFVX3lxTE14ZkFnUVo2aUpldnd0ajQwTEtqZFVJTHRlWUhsZEhSQkgtUGxVeU5nRGRaTm1JOWxVeUNQcEJxM2h4MTlONFh5QUVjekRfNHNOQU5sbEJScGJtZw",
       "CBMiWEFVX3lxTE1FbTZoQVNtcUFETjQ4M3NKY3JLZ3I4MlcxR1phbTlhbVRaQThIOEwxZm1pUzJUa0p6anJ4Q0xvWFczSkZsTGFENi1kbnVJWnFzOVU5QWtMTU4",
-      "CBMiWkFVX3lxTFA3amFxM2RCT2c5TUhmYkt3cmJ3YkdPX0VSN2JqMXdydTF2OXhlTWxBazJ5NDFtNWFRZlNfZzkzbHp3d1o4R3ZpdkdGbmZUSUJ2dzZqOTBFRklGQQ"
+      "CBMiWkFVX3lxTFA3amFxM2RCT2c5TUhmYkt3cmJ3YkdPX0VSN2JqMXdydTF2OXhlTWxBazJ5NDFtNWFRZlNfZzkzbHp3d1o4R3ZpdkdGbmZUSUJ2dzZqOTBFRklGQQ",
+      "CBMiWkFVX3lxTE1RRGxEUVZIblJCanRJVjFYRk9sN1d1U3lLQlVyX1VYT2pMU0dZejlFbjI3bjRfdi1HV3VEalVqWlRNN3NNR1I4azVJMmlUWkZiNllsbnlrSGNoQQ",
+      "CBMiWkFVX3lxTE1yQjdwY0hPcEQxSktCZ18ySGlSdG5GbkdDRG16S0dpbWJrcWZKZU5MdmE5WEc2X2owMDNOdFozX2Njdm1MWTZiNHdCU2JNMm1PVloteVRGVFdsZw"
     ]
   },
   "pending": {
@@ -1840,6 +1841,24 @@
         "source": "요즘IT",
         "title": "AI로 요구사항 비교해도 코드를 다시 여는 이유(일본 4년차 개발자)",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3amFxM2RCT2c5TUhmYkt3cmJ3YkdPX0VSN2JqMXdydTF2OXhlTWxBazJ5NDFtNWFRZlNfZzkzbHp3d1o4R3ZpdkdGbmZUSUJ2dzZqOTBFRklGQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "토스테크",
+        "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
+        "link": "https://toss.tech/article/securities-ml-platform",
+        "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다."
+      },
+      {
+        "source": "요즘IT",
+        "title": "하네스-루프 엔지니어링, PM은 어디까지 알아야 할까",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RRGxEUVZIblJCanRJVjFYRk9sN1d1U3lLQlVyX1VYT2pMU0dZejlFbjI3bjRfdi1HV3VEalVqWlRNN3NNR1I4azVJMmlUWkZiNllsbnlrSGNoQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yQjdwY0hPcEQxSktCZ18ySGlSdG5GbkdDRG16S0dpbWJrcWZKZU5MdmE5WEc2X2owMDNOdFozX2Njdm1MWTZiNHdCU2JNMm1PVloteVRGVFdsZw?oc=5",
         "summary": ""
       }
     ],
