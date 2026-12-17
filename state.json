@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=37990",
-      "https://news.hada.io/topic?id=37991",
-      "https://news.hada.io/topic?id=37993",
-      "https://news.hada.io/topic?id=37994",
-      "https://news.hada.io/topic?id=37995",
       "https://news.hada.io/topic?id=38005",
       "https://news.hada.io/topic?id=38006",
       "https://news.hada.io/topic?id=38007",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39148",
       "https://news.hada.io/topic?id=39149",
       "https://news.hada.io/topic?id=39150",
-      "https://news.hada.io/topic?id=39152"
+      "https://news.hada.io/topic?id=39152",
+      "https://news.hada.io/topic?id=39156",
+      "https://news.hada.io/topic?id=39157",
+      "https://news.hada.io/topic?id=39159",
+      "https://news.hada.io/topic?id=39160",
+      "https://news.hada.io/topic?id=39163"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50668145",
-      "https://news.ycombinator.com/item?id=50669765",
-      "https://news.ycombinator.com/item?id=50670757",
-      "https://news.ycombinator.com/item?id=50670855",
-      "https://news.ycombinator.com/item?id=50671301",
       "https://news.ycombinator.com/item?id=50672008",
       "https://news.ycombinator.com/item?id=50672521",
       "https://news.ycombinator.com/item?id=50672565",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50927560",
       "https://news.ycombinator.com/item?id=50927814",
       "https://news.ycombinator.com/item?id=50927980",
-      "https://news.ycombinator.com/item?id=50928210"
+      "https://news.ycombinator.com/item?id=50928210",
+      "https://news.ycombinator.com/item?id=50923985",
+      "https://news.ycombinator.com/item?id=50925121",
+      "https://news.ycombinator.com/item?id=50925648",
+      "https://news.ycombinator.com/item?id=50928992",
+      "https://news.ycombinator.com/item?id=50933107"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -494,7 +494,8 @@
       "https://toss.tech/article/nfs-open-close-timeout",
       "https://toss.tech/article/securities-llm-gateway",
       "https://toss.tech/article/webrtc-video-verification",
-      "https://toss.tech/article/securities-ml-platform"
+      "https://toss.tech/article/securities-ml-platform",
+      "https://toss.tech/article/paper-zero-1"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -531,7 +532,8 @@
       "https://tech.kakao.com/posts/852",
       "https://tech.kakao.com/posts/853",
       "https://tech.kakao.com/posts/854",
-      "https://tech.kakao.com/posts/855"
+      "https://tech.kakao.com/posts/855",
+      "https://tech.kakao.com/posts/856"
     ],
     "https://tech.kakaopay.com/rss.xml": [],
     "https://blog.banksalad.com/rss.xml": [
@@ -1573,9 +1575,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE5HWE9uSmd5ZE5MTjdpWklrRnkzUzJyNjhVc2QxQVMxdUY0XzdTeDBOYXgzbW5ENk1oTjJ2MFg3aXNjQmpFNGhHdkdBcDBJVlY4TmpuX240M2NjaWhhY2tNeWV0YUJFdFF5UjFzZ2R1T1NWajd6Y2c",
-      "CBMidkFVX3lxTE1vcHp3RGJqTU5wSDFld3JSbGhMT0VQQy1uTVVPQjY1LWdNazhFRU41djgzTWF2RWVYeG8yZDFMYWx4QjNyYjAzc1NFX0lFOFdIa2QtejVrZ1hjZkVjTmpmaTZFMmV1OTlGVGNTYTdhYXVwUHh0Q2c",
-      "CBMidkFVX3lxTE5pR2VwU1FiVVFQM2QxaFJBSDRFQURielNhWEY5WFk2NEQ4Umc5NWdhQXl2cGNQU3RPaUpHM0ZwS1lGd3BFY09TMEt2UGIyQW1ydVVKM0NaRmVPNEJCaVJmRWhNTURkTGZwU3JTLTRiMWFMZ2hPVWc",
       "CBMidkFVX3lxTE1xRlNuZWZPQlIwT0dSS1NEYkpmMEFxa3ZINF9QV19qUDRDTDNMdU5ZdlRISlB5VEpOaE1GLTJsLUpJOG5NM2lJamlPclFTZExwREFxX0xjZG5kU0dWOFRQYkZKWmV3amUyMVo5QTdHWC1RUzZSX2c",
       "CBMidkFVX3lxTE1Jcy14MzU4SHpNeEJ0VHpaUGdya0F3TEhFam8yTW9JNFRSMUQxTl9UR3FJdXI1R2RFVmlxT3NuZEVab2U2X2p1d3dLVFcwb05LWk9RYk84TUhvRkU1NHE5V2lvX1lXZUZZc2h3V2FHNktJa1Q2Zmc",
       "CBMidkFVX3lxTE9hTVRQVjhyNlY5Y3RsQ0YzcDhQZWZfRVhUVGZTcjlZMjY3V0RNVUdNRldEQ01fZDlqNzVwSkJrdGJ3UmtqT2V4cWdIM3gwSldvWG9WXy1sYlBOa0dudmlONmUzQ3o3TVFxekJHMFZFSzQxOUQtalE",
@@ -1772,7 +1771,10 @@
       "CBMiWkFVX3lxTE9UU0NWYVpMN05nT29XNWM3RFpOZEJWaUxEUnlDMk81cWNjMWw5bGR6dUk0all1Qm5wcmJ0RXllbUl5c25kSWlVaV9qMnhEeEVKb1pRNk9qNE84QQ",
       "CBMiWkFVX3lxTE5NWHBYcFdjYmN3dlBZTXBaVWFERTJwS2JCNlVDU1FBSlhPS2stRHRZcVBWaFJEVU9ZUzNHTTNna2Q2VVdmMzZaMnRUTkx6TEZQVmhaZzN2ampNdw",
       "CBMiWkFVX3lxTE02RUE5cWVJaVJWZHVxNTRuMkVLY1B5QjBaTkNJanZfRWVEZzdwVGpuZFdOSjA1SVQwdlJ2bGZqaGcyQk9sNUxFbDdIWlFCVE5ZWm1LVlZRejU0Zw",
-      "CBMiWkFVX3lxTE9PSzA4MW1nV0RSRjhPbDJYckR4UV9lWmVMSG9Xc29FVHo0RVhKeF8xOEFMRkRuQ1lGeXUxU2owaEJoZ245QzlIR09xc3JsUWUwZUw0VFFKY2Y4Zw"
+      "CBMiWkFVX3lxTE9PSzA4MW1nV0RSRjhPbDJYckR4UV9lWmVMSG9Xc29FVHo0RVhKeF8xOEFMRkRuQ1lGeXUxU2owaEJoZ245QzlIR09xc3JsUWUwZUw0VFFKY2Y4Zw",
+      "CBMiWkFVX3lxTE40RTFWY3ZKNWh2d29nbURhSWhaVDlaemljNGxkR1J3SVYyV2hxUlFBaEF0WmxiMmN6TGRLaTk0aVg2bWxpUGFweFJpVUVUZ0Rxd1FhVkR2aGVqQQ",
+      "CBMiWkFVX3lxTE5vRjFyTmhUR1RjOUlVVExzUlZKZ0FOeWY2cnl2SDFBVnJlLW5FYXJ4TVNrMmtvV1RMMXhHaXl4dEFTWVhjNHVvM0VSYU1HZTItUEFoRDNmbEVqUQ",
+      "CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw"
     ]
   },
   "pending": {
@@ -1961,6 +1963,36 @@
         "source": "요즘IT",
         "title": "AI가 코드 짜는 시대, 내가 Rust를 고른 이유",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSzA4MW1nV0RSRjhPbDJYckR4UV9lWmVMSG9Xc29FVHo0RVhKeF8xOEFMRkRuQ1lGeXUxU2owaEJoZ245QzlIR09xc3JsUWUwZUw0VFFKY2Y4Zw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "토스테크",
+        "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+        "link": "https://toss.tech/article/paper-zero-1",
+        "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요."
+      },
+      {
+        "source": "카카오",
+        "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
+        "link": "https://tech.kakao.com/posts/856",
+        "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡..."
+      },
+      {
+        "source": "요즘IT",
+        "title": "1인 사업자 AI 구독 66달러를 36달러로 줄인 기준",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RTFWY3ZKNWh2d29nbURhSWhaVDlaemljNGxkR1J3SVYyV2hxUlFBaEF0WmxiMmN6TGRLaTk0aVg2bWxpUGFweFJpVUVUZ0Rxd1FhVkR2aGVqQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRjFyTmhUR1RjOUlVVExzUlZKZ0FOeWY2cnl2SDFBVnJlLW5FYXJ4TVNrMmtvV1RMMXhHaXl4dEFTWVhjNHVvM0VSYU1HZTItUEFoRDNmbEVqUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw?oc=5",
         "summary": ""
       }
     ],
