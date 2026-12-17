@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38020",
-      "https://news.hada.io/topic?id=38021",
-      "https://news.hada.io/topic?id=38022",
-      "https://news.hada.io/topic?id=38023",
-      "https://news.hada.io/topic?id=38024",
       "https://news.hada.io/topic?id=38033",
       "https://news.hada.io/topic?id=38035",
       "https://news.hada.io/topic?id=38039",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39183",
       "https://news.hada.io/topic?id=39184",
       "https://news.hada.io/topic?id=39185",
-      "https://news.hada.io/topic?id=39186"
+      "https://news.hada.io/topic?id=39186",
+      "https://news.hada.io/topic?id=39189",
+      "https://news.hada.io/topic?id=39190",
+      "https://news.hada.io/topic?id=39191",
+      "https://news.hada.io/topic?id=39192",
+      "https://news.hada.io/topic?id=39193"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50676672",
-      "https://news.ycombinator.com/item?id=50676723",
-      "https://news.ycombinator.com/item?id=50676752",
-      "https://news.ycombinator.com/item?id=50677091",
-      "https://news.ycombinator.com/item?id=50678901",
       "https://news.ycombinator.com/item?id=50678273",
       "https://news.ycombinator.com/item?id=50679708",
       "https://news.ycombinator.com/item?id=50680175",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50937919",
       "https://news.ycombinator.com/item?id=50938286",
       "https://news.ycombinator.com/item?id=50938539",
-      "https://news.ycombinator.com/item?id=50938868"
+      "https://news.ycombinator.com/item?id=50938868",
+      "https://news.ycombinator.com/item?id=50937027",
+      "https://news.ycombinator.com/item?id=50938897",
+      "https://news.ycombinator.com/item?id=50939439",
+      "https://news.ycombinator.com/item?id=50940325",
+      "https://news.ycombinator.com/item?id=50942394"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1575,7 +1575,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE1Jcy14MzU4SHpNeEJ0VHpaUGdya0F3TEhFam8yTW9JNFRSMUQxTl9UR3FJdXI1R2RFVmlxT3NuZEVab2U2X2p1d3dLVFcwb05LWk9RYk84TUhvRkU1NHE5V2lvX1lXZUZZc2h3V2FHNktJa1Q2Zmc",
       "CBMidkFVX3lxTE9hTVRQVjhyNlY5Y3RsQ0YzcDhQZWZfRVhUVGZTcjlZMjY3V0RNVUdNRldEQ01fZDlqNzVwSkJrdGJ3UmtqT2V4cWdIM3gwSldvWG9WXy1sYlBOa0dudmlONmUzQ3o3TVFxekJHMFZFSzQxOUQtalE",
       "CBMidkFVX3lxTE9tV1A3N1YwSkxRRWpXVzhiRzVuQ21ibWRnOEhCUWxCc01lQzJ5THl6UHFKUFkxeEo2NDNRQ3M2dDJwYUJjZFpjeXhlN1h5N1drX1RRUlFQMTNMcVg2Zk1YWnRfSFliMEZMOXRXWE1uMmE1LW90Ync",
       "CBMidkFVX3lxTE9hNHR5Y0JYMUJEcUo2aGhnUHBEMFN3VkhsWmNmVUNnblM0UUh4ZDlPREFUSzM1dG5NWDBoVEpfaTRRbDBIbGM4Q2xkakctXzZLeEE0NGlpZjBQYU80aUN1WVpnV3d1Tk5GbE5ILTctWXlRMkVwQnc",
@@ -1774,7 +1773,8 @@
       "CBMiWkFVX3lxTE40RTFWY3ZKNWh2d29nbURhSWhaVDlaemljNGxkR1J3SVYyV2hxUlFBaEF0WmxiMmN6TGRLaTk0aVg2bWxpUGFweFJpVUVUZ0Rxd1FhVkR2aGVqQQ",
       "CBMiWkFVX3lxTE5vRjFyTmhUR1RjOUlVVExzUlZKZ0FOeWY2cnl2SDFBVnJlLW5FYXJ4TVNrMmtvV1RMMXhHaXl4dEFTWVhjNHVvM0VSYU1HZTItUEFoRDNmbEVqUQ",
       "CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw",
-      "CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ"
+      "CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ",
+      "CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw"
     ]
   },
   "pending": {
@@ -1999,6 +1999,12 @@
         "source": "요즘IT",
         "title": "IT 기획 이야기들",
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI 광고를 만들면서 직접 체험한 것들",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw?oc=5",
         "summary": ""
       }
     ],
