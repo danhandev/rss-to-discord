@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38080",
-      "https://news.hada.io/topic?id=38081",
-      "https://news.hada.io/topic?id=38082",
-      "https://news.hada.io/topic?id=38083",
-      "https://news.hada.io/topic?id=38084",
       "https://news.hada.io/topic?id=38099",
       "https://news.hada.io/topic?id=38101",
       "https://news.hada.io/topic?id=38103",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39217",
       "https://news.hada.io/topic?id=39218",
       "https://news.hada.io/topic?id=39219",
-      "https://news.hada.io/topic?id=39221"
+      "https://news.hada.io/topic?id=39221",
+      "https://news.hada.io/topic?id=39234",
+      "https://news.hada.io/topic?id=39237",
+      "https://news.hada.io/topic?id=39238",
+      "https://news.hada.io/topic?id=39239",
+      "https://news.hada.io/topic?id=39240"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50683972",
-      "https://news.ycombinator.com/item?id=50685643",
-      "https://news.ycombinator.com/item?id=50686093",
-      "https://news.ycombinator.com/item?id=50686688",
-      "https://news.ycombinator.com/item?id=50687973",
       "https://news.ycombinator.com/item?id=50689816",
       "https://news.ycombinator.com/item?id=50689903",
       "https://news.ycombinator.com/item?id=50690043",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50945279",
       "https://news.ycombinator.com/item?id=50947153",
       "https://news.ycombinator.com/item?id=50947359",
-      "https://news.ycombinator.com/item?id=50947421"
+      "https://news.ycombinator.com/item?id=50947421",
+      "https://news.ycombinator.com/item?id=50951237",
+      "https://news.ycombinator.com/item?id=50951711",
+      "https://news.ycombinator.com/item?id=50953208",
+      "https://news.ycombinator.com/item?id=50953345",
+      "https://news.ycombinator.com/item?id=50953587"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1580,7 +1580,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9hTVRQVjhyNlY5Y3RsQ0YzcDhQZWZfRVhUVGZTcjlZMjY3V0RNVUdNRldEQ01fZDlqNzVwSkJrdGJ3UmtqT2V4cWdIM3gwSldvWG9WXy1sYlBOa0dudmlONmUzQ3o3TVFxekJHMFZFSzQxOUQtalE",
       "CBMidkFVX3lxTE9tV1A3N1YwSkxRRWpXVzhiRzVuQ21ibWRnOEhCUWxCc01lQzJ5THl6UHFKUFkxeEo2NDNRQ3M2dDJwYUJjZFpjeXhlN1h5N1drX1RRUlFQMTNMcVg2Zk1YWnRfSFliMEZMOXRXWE1uMmE1LW90Ync",
       "CBMidkFVX3lxTE9hNHR5Y0JYMUJEcUo2aGhnUHBEMFN3VkhsWmNmVUNnblM0UUh4ZDlPREFUSzM1dG5NWDBoVEpfaTRRbDBIbGM4Q2xkakctXzZLeEE0NGlpZjBQYU80aUN1WVpnV3d1Tk5GbE5ILTctWXlRMkVwQnc",
       "CBMidkFVX3lxTE9LUHNlRlMwQVJhdHlnWUxJUnEtdUtrdUtmSnhjM295MDR6OVFaOHU2azJmNnIzNHZMdW1rTHloMWhXRmhKYUhTN3NzclB3U3ZtYWhyWVJyU3RBN0I2YzlHT2Y3T2xPQUt5a2pVWWI5QVpDLW02ZkE",
@@ -1779,7 +1778,8 @@
       "CBMiWkFVX3lxTE5vRjFyTmhUR1RjOUlVVExzUlZKZ0FOeWY2cnl2SDFBVnJlLW5FYXJ4TVNrMmtvV1RMMXhHaXl4dEFTWVhjNHVvM0VSYU1HZTItUEFoRDNmbEVqUQ",
       "CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw",
       "CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ",
-      "CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw"
+      "CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw",
+      "CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw"
     ]
   },
   "pending": {
@@ -2040,6 +2040,12 @@
         "source": "우아한형제들",
         "title": "배민 API GATEWAY – spring cloud zuul 적용기",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
         "summary": ""
       }
     ],
