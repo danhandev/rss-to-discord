@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38033",
-      "https://news.hada.io/topic?id=38035",
-      "https://news.hada.io/topic?id=38039",
-      "https://news.hada.io/topic?id=38044",
-      "https://news.hada.io/topic?id=38046",
       "https://news.hada.io/topic?id=38056",
       "https://news.hada.io/topic?id=38058",
       "https://news.hada.io/topic?id=38059",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39190",
       "https://news.hada.io/topic?id=39191",
       "https://news.hada.io/topic?id=39192",
-      "https://news.hada.io/topic?id=39193"
+      "https://news.hada.io/topic?id=39193",
+      "https://news.hada.io/topic?id=39196",
+      "https://news.hada.io/topic?id=39197",
+      "https://news.hada.io/topic?id=39198",
+      "https://news.hada.io/topic?id=39199",
+      "https://news.hada.io/topic?id=39200"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50678273",
-      "https://news.ycombinator.com/item?id=50679708",
-      "https://news.ycombinator.com/item?id=50680175",
-      "https://news.ycombinator.com/item?id=50681509",
-      "https://news.ycombinator.com/item?id=50681616",
       "https://news.ycombinator.com/item?id=50676199",
       "https://news.ycombinator.com/item?id=50676390",
       "https://news.ycombinator.com/item?id=50682381",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50938897",
       "https://news.ycombinator.com/item?id=50939439",
       "https://news.ycombinator.com/item?id=50940325",
-      "https://news.ycombinator.com/item?id=50942394"
+      "https://news.ycombinator.com/item?id=50942394",
+      "https://news.ycombinator.com/item?id=50936177",
+      "https://news.ycombinator.com/item?id=50936183",
+      "https://news.ycombinator.com/item?id=50936753",
+      "https://news.ycombinator.com/item?id=50940786",
+      "https://news.ycombinator.com/item?id=50942178"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -696,7 +696,9 @@
       "https://corp.banksalad.com/blog/culture/bfs-interview-1/",
       "https://corp.banksalad.com/blog/culture/bfs-ai-native-sales/",
       "https://corp.banksalad.com/blog/news/bs1504/",
-      "https://corp.banksalad.com/blog/culture/bfs-interview-2/"
+      "https://corp.banksalad.com/blog/culture/bfs-interview-2/",
+      "https://corp.banksalad.com/blog/news/bs1505/",
+      "https://corp.banksalad.com/blog/news/bs1506/"
     ],
     "https://d2.naver.com/d2.atom": [
       "https://d2.naver.com/helloworld/4372269",
@@ -2006,6 +2008,18 @@
         "title": "AI 광고를 만들면서 직접 체험한 것들",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw?oc=5",
         "summary": ""
+      },
+      {
+        "source": "뱅크샐러드",
+        "title": "뱅크샐러드, 대출 비교 서비스 고객에 우대금리 제공…고객 금융 부담 완화",
+        "link": "https://corp.banksalad.com/blog/news/bs1505/",
+        "summary": "-뱅크샐러드 제휴 금융사와 협업…고객에 우대금리 혜택 제공-연 기준 3524만 원 이자 절감…실질적인 부담 완화 뱅크샐러드가 대출 비교 서비스를 이용 고객에게 우대금리를 제공한다. 제휴 금융사와 협업을 통해 고객의 실질적인 이자 부담을 낮추는 데 기여하고 있다. 뱅크샐러드는 올해 12…"
+      },
+      {
+        "source": "뱅크샐러드",
+        "title": "뱅크샐러드, 마이데이터로 금융 혜택 찾아주는 ‘2026 머니리포트’ 공개",
+        "link": "https://corp.banksalad.com/blog/news/bs1506/",
+        "summary": "-올해 금융 생활을 돌아본다…마이데이터로 자산・부채・소비 등 흐름 한눈에 -올해 할 일 최대 3건 제시…총 65가지의 유형으로 금융 생활 분류 뱅크샐러드(대표 김태훈)가 올해를 돌아보면서 내 돈 관리를 끝낼 수 있는 ‘2026 머니리포트’를 18일 출시한다. 2026 머니리포트는 마이…"
       }
     ],
     "weekly-finance": []
