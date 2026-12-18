@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38056",
-      "https://news.hada.io/topic?id=38058",
-      "https://news.hada.io/topic?id=38059",
-      "https://news.hada.io/topic?id=38061",
-      "https://news.hada.io/topic?id=38062",
       "https://news.hada.io/topic?id=38080",
       "https://news.hada.io/topic?id=38081",
       "https://news.hada.io/topic?id=38082",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39197",
       "https://news.hada.io/topic?id=39198",
       "https://news.hada.io/topic?id=39199",
-      "https://news.hada.io/topic?id=39200"
+      "https://news.hada.io/topic?id=39200",
+      "https://news.hada.io/topic?id=39216",
+      "https://news.hada.io/topic?id=39217",
+      "https://news.hada.io/topic?id=39218",
+      "https://news.hada.io/topic?id=39219",
+      "https://news.hada.io/topic?id=39221"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50676199",
-      "https://news.ycombinator.com/item?id=50676390",
-      "https://news.ycombinator.com/item?id=50682381",
-      "https://news.ycombinator.com/item?id=50682659",
-      "https://news.ycombinator.com/item?id=50684400",
       "https://news.ycombinator.com/item?id=50683972",
       "https://news.ycombinator.com/item?id=50685643",
       "https://news.ycombinator.com/item?id=50686093",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50936183",
       "https://news.ycombinator.com/item?id=50936753",
       "https://news.ycombinator.com/item?id=50940786",
-      "https://news.ycombinator.com/item?id=50942178"
+      "https://news.ycombinator.com/item?id=50942178",
+      "https://news.ycombinator.com/item?id=50945268",
+      "https://news.ycombinator.com/item?id=50945279",
+      "https://news.ycombinator.com/item?id=50947153",
+      "https://news.ycombinator.com/item?id=50947359",
+      "https://news.ycombinator.com/item?id=50947421"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -495,7 +495,8 @@
       "https://toss.tech/article/securities-llm-gateway",
       "https://toss.tech/article/webrtc-video-verification",
       "https://toss.tech/article/securities-ml-platform",
-      "https://toss.tech/article/paper-zero-1"
+      "https://toss.tech/article/paper-zero-1",
+      "https://toss.tech/article/paper-zero-2"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -1415,7 +1416,9 @@
       "CBMiTEFVX3lxTE9KS0oxWDVQa2lDSGRPR2xLWWg2enZqam9yTFh2Xy1PS2I3ZVQyR1ZnNHh5QnBpeVU0b01rWGFuekVSNk9mQk1id19wNnM",
       "CBMiTEFVX3lxTE0xWTJJS0xVczNZYkstelhXV2EyZUtwbGJzeXFNUmZIbVhTcC1BWG0tUy1sUnJpWE4wLWY5RUFEQVJtQ0s2X1Zud09Wano",
       "CBMiTEFVX3lxTFBjNTVHWU1Vb1F2RHQ1RDJNMWMtZjZnak5WUC1Mb1dVZFBqQmFGSkx6RTViWmNCdkZoeUU5TzR1b1g5X2FyQVVnMkNvd3E",
-      "CBMiTEFVX3lxTE93TFEzemhsdmRrT0pGREtQMHBucFhPeWR1cTQzdzE0YktsZV80aGVaX3puVDRKNTF3SFFyWWlxenA4QTgyMEZ5bUI4bU4"
+      "CBMiTEFVX3lxTE93TFEzemhsdmRrT0pGREtQMHBucFhPeWR1cTQzdzE0YktsZV80aGVaX3puVDRKNTF3SFFyWWlxenA4QTgyMEZ5bUI4bU4",
+      "CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k",
+      "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -2020,6 +2023,24 @@
         "title": "뱅크샐러드, 마이데이터로 금융 혜택 찾아주는 ‘2026 머니리포트’ 공개",
         "link": "https://corp.banksalad.com/blog/news/bs1506/",
         "summary": "-올해 금융 생활을 돌아본다…마이데이터로 자산・부채・소비 등 흐름 한눈에 -올해 할 일 최대 3건 제시…총 65가지의 유형으로 금융 생활 분류 뱅크샐러드(대표 김태훈)가 올해를 돌아보면서 내 돈 관리를 끝낼 수 있는 ‘2026 머니리포트’를 18일 출시한다. 2026 머니리포트는 마이…"
+      },
+      {
+        "source": "토스테크",
+        "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
+        "link": "https://toss.tech/article/paper-zero-2",
+        "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요."
+      },
+      {
+        "source": "우아한형제들",
+        "title": "별점 뒤에 숨겨진 리뷰의 온도, LLM으로 한 끗 차이가 다른 추천 만들기",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "배민 API GATEWAY – spring cloud zuul 적용기",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA?oc=5",
+        "summary": ""
       }
     ],
     "weekly-finance": []
