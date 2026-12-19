@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38093",
-      "https://news.hada.io/topic?id=38094",
-      "https://news.hada.io/topic?id=38107",
-      "https://news.hada.io/topic?id=38108",
-      "https://news.hada.io/topic?id=38109",
       "https://news.hada.io/topic?id=38136",
       "https://news.hada.io/topic?id=38137",
       "https://news.hada.io/topic?id=38138",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39253",
       "https://news.hada.io/topic?id=39254",
       "https://news.hada.io/topic?id=39255",
-      "https://news.hada.io/topic?id=39256"
+      "https://news.hada.io/topic?id=39256",
+      "https://news.hada.io/topic?id=39260",
+      "https://news.hada.io/topic?id=39261",
+      "https://news.hada.io/topic?id=39262",
+      "https://news.hada.io/topic?id=39263",
+      "https://news.hada.io/topic?id=39264"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50693617",
-      "https://news.ycombinator.com/item?id=50693649",
-      "https://news.ycombinator.com/item?id=50693701",
-      "https://news.ycombinator.com/item?id=50694304",
-      "https://news.ycombinator.com/item?id=50695539",
       "https://news.ycombinator.com/item?id=50698903",
       "https://news.ycombinator.com/item?id=50699057",
       "https://news.ycombinator.com/item?id=50699217",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50954980",
       "https://news.ycombinator.com/item?id=50955002",
       "https://news.ycombinator.com/item?id=50955223",
-      "https://news.ycombinator.com/item?id=50955630"
+      "https://news.ycombinator.com/item?id=50955630",
+      "https://news.ycombinator.com/item?id=50957204",
+      "https://news.ycombinator.com/item?id=50957517",
+      "https://news.ycombinator.com/item?id=50957790",
+      "https://news.ycombinator.com/item?id=50957839",
+      "https://news.ycombinator.com/item?id=50958822"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1580,7 +1580,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9tV1A3N1YwSkxRRWpXVzhiRzVuQ21ibWRnOEhCUWxCc01lQzJ5THl6UHFKUFkxeEo2NDNRQ3M2dDJwYUJjZFpjeXhlN1h5N1drX1RRUlFQMTNMcVg2Zk1YWnRfSFliMEZMOXRXWE1uMmE1LW90Ync",
       "CBMidkFVX3lxTE9hNHR5Y0JYMUJEcUo2aGhnUHBEMFN3VkhsWmNmVUNnblM0UUh4ZDlPREFUSzM1dG5NWDBoVEpfaTRRbDBIbGM4Q2xkakctXzZLeEE0NGlpZjBQYU80aUN1WVpnV3d1Tk5GbE5ILTctWXlRMkVwQnc",
       "CBMidkFVX3lxTE9LUHNlRlMwQVJhdHlnWUxJUnEtdUtrdUtmSnhjM295MDR6OVFaOHU2azJmNnIzNHZMdW1rTHloMWhXRmhKYUhTN3NzclB3U3ZtYWhyWVJyU3RBN0I2YzlHT2Y3T2xPQUt5a2pVWWI5QVpDLW02ZkE",
       "CBMidkFVX3lxTE56U1U0c01YWl9kWnBXSkx5a01NaE56WnoxVDBONl9XdDgzc1cwdnFQSi1GNF9EU2Q0ek5SLTQ3cGJmR3dtNU44Zmo0cGxXWm41WTl0WndZaUdSU3pVZWdVZTBkSFZwQkVMbTNtbEZVcXJLeXVONGc",
@@ -1779,7 +1778,8 @@
       "CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw",
       "CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ",
       "CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw",
-      "CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw"
+      "CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw",
+      "CBMiXEFVX3lxTE1PRVczMnJlbXlIS1E5ekwxeFBTSEtMNDVVYkJEU0ctYTVGdFVqa05hYnU4aXVSTEI5eXdPUEZDM0VXVUlkVm10OURUNW9lb19KSjNRZ0M5dnUzQVk5"
     ]
   },
   "pending": {
@@ -2046,6 +2046,12 @@
         "source": "요즘IT",
         "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "디논 작가의 페이지",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PRVczMnJlbXlIS1E5ekwxeFBTSEtMNDVVYkJEU0ctYTVGdFVqa05hYnU4aXVSTEI5eXdPUEZDM0VXVUlkVm10OURUNW9lb19KSjNRZ0M5dnUzQVk5?oc=5",
         "summary": ""
       }
     ],
