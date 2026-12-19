@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38181",
-      "https://news.hada.io/topic?id=38182",
-      "https://news.hada.io/topic?id=38183",
-      "https://news.hada.io/topic?id=38184",
-      "https://news.hada.io/topic?id=38185",
       "https://news.hada.io/topic?id=38229",
       "https://news.hada.io/topic?id=38230",
       "https://news.hada.io/topic?id=38231",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39290",
       "https://news.hada.io/topic?id=39291",
       "https://news.hada.io/topic?id=39292",
-      "https://news.hada.io/topic?id=39294"
+      "https://news.hada.io/topic?id=39294",
+      "https://news.hada.io/topic?id=39297",
+      "https://news.hada.io/topic?id=39298",
+      "https://news.hada.io/topic?id=39299",
+      "https://news.hada.io/topic?id=39300",
+      "https://news.hada.io/topic?id=39301"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50707904",
-      "https://news.ycombinator.com/item?id=50708657",
-      "https://news.ycombinator.com/item?id=50709211",
-      "https://news.ycombinator.com/item?id=50709585",
-      "https://news.ycombinator.com/item?id=50710269",
       "https://news.ycombinator.com/item?id=50722317",
       "https://news.ycombinator.com/item?id=50723511",
       "https://news.ycombinator.com/item?id=50724017",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50957123",
       "https://news.ycombinator.com/item?id=50960211",
       "https://news.ycombinator.com/item?id=50960304",
-      "https://news.ycombinator.com/item?id=50960937"
+      "https://news.ycombinator.com/item?id=50960937",
+      "https://news.ycombinator.com/item?id=50951802",
+      "https://news.ycombinator.com/item?id=50956530",
+      "https://news.ycombinator.com/item?id=50961089",
+      "https://news.ycombinator.com/item?id=50961743",
+      "https://news.ycombinator.com/item?id=50962809"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1418,7 +1418,8 @@
       "CBMiTEFVX3lxTFBjNTVHWU1Vb1F2RHQ1RDJNMWMtZjZnak5WUC1Mb1dVZFBqQmFGSkx6RTViWmNCdkZoeUU5TzR1b1g5X2FyQVVnMkNvd3E",
       "CBMiTEFVX3lxTE93TFEzemhsdmRrT0pGREtQMHBucFhPeWR1cTQzdzE0YktsZV80aGVaX3puVDRKNTF3SFFyWWlxenA4QTgyMEZ5bUI4bU4",
       "CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k",
-      "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA"
+      "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA",
+      "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1580,10 +1581,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9LUHNlRlMwQVJhdHlnWUxJUnEtdUtrdUtmSnhjM295MDR6OVFaOHU2azJmNnIzNHZMdW1rTHloMWhXRmhKYUhTN3NzclB3U3ZtYWhyWVJyU3RBN0I2YzlHT2Y3T2xPQUt5a2pVWWI5QVpDLW02ZkE",
-      "CBMidkFVX3lxTE56U1U0c01YWl9kWnBXSkx5a01NaE56WnoxVDBONl9XdDgzc1cwdnFQSi1GNF9EU2Q0ek5SLTQ3cGJmR3dtNU44Zmo0cGxXWm41WTl0WndZaUdSU3pVZWdVZTBkSFZwQkVMbTNtbEZVcXJLeXVONGc",
-      "CBMidkFVX3lxTE9KR0ZrRXFvYm1pUmxfVjNqejhwdnRFNjU5NWNRcnA1RW5uRy0tbEZ4SzcyWEx5MlRtWHZOdDEtWGp2VXNGNVZmSndXVmJXbkVQVnFRQ1hKNGwwTTlIdUxqU2I3LUpPbF80YWJQVVRfVVlnSm5RSUE",
-      "CBMidkFVX3lxTFBQMFNtTlF3cWJBWXNNTlRVRnNYaUNBS1h3N1k0U01DelMyVjJaRUhaNkl5aTdZbVhtRV9pcHNoRm5RU3pTR2RPNURieUFMLXdmUkVzT3I0c1JDWTAyY0tIQnBaZGY3NXFoalhQTWdRYlNOZm5tb1E",
       "CBMidkFVX3lxTE9pdHdTN0Y3R0FSSFpjUE5nYlNZSUtlbGpWeWJXVUc4TG1ScloyOENCNlcxUmZhejJGMVFDeGs5Rm1INlhHdnpmU0FicGo4QzMyMzRveTZVN2NjdlU5b2l3YXliV2ZTdU93V01aak40UEIwR0p0eXc",
       "CBMiWkFVX3lxTE13Q0ZNaFBKNTFVZXVuU0k2UmdINjY1NUlIMW9Lc3ZxTDF4bHJNTkZjOWhob2xBa1ZFMG9sNkdtZkhCQWJneDhUUlhvbjB4LVRWNlVmaWU1RnhPQQ",
       "CBMiWkFVX3lxTE9jaG1LQndnVVhkOGFhNElsTGN4YWlhM3pxcms0UmQ3QXQxc0oxVVpEZXljX0xoaEMtOHVYUTQwZG11VmMtRmRZMHZTdExFLVBnMFI3cWNINEtWdw",
@@ -1779,7 +1776,11 @@
       "CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw",
       "CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw",
       "CBMiXEFVX3lxTE1PRVczMnJlbXlIS1E5ekwxeFBTSEtMNDVVYkJEU0ctYTVGdFVqa05hYnU4aXVSTEI5eXdPUEZDM0VXVUlkVm10OURUNW9lb19KSjNRZ0M5dnUzQVk5",
-      "CBMiWkFVX3lxTE5rRS10NWx4Ul9reGJHMzJnTE41UU8xc1pSSjVfYlg4SnhIcGllLU5RMXpQUUgtb2J0MkxDcTRJZ01pMHpPRXFPekRWWkZUa1hqWkVpSXVESFlRQQ"
+      "CBMiWkFVX3lxTE5rRS10NWx4Ul9reGJHMzJnTE41UU8xc1pSSjVfYlg4SnhIcGllLU5RMXpQUUgtb2J0MkxDcTRJZ01pMHpPRXFPekRWWkZUa1hqWkVpSXVESFlRQQ",
+      "CBMiWkFVX3lxTFA1elpGWkNuODdEdXhyNGllZlRPbm8zNDBTTEk0cThhaXZ3X1d6LWtMTXdYNEZTSWZ0elNRNWNBUUhzN2Y1b01qYkZSQ3JvZVBYWVdNT2hnTUlkQQ",
+      "CBMiWkFVX3lxTE0tbzZqR3U1RjRBV1lPd25hTl8yWkVjUzQtX0RJYS1sbWlWaU1kR2dQdDFuYTBsZmR2YU9QRzZiWTF1WVNUTjd2cWRyLU01UVZYV0E1Y25FQWx5Zw",
+      "CBMiWkFVX3lxTE5WVGZoVUkzVGFWRHAxQXRkeTgzYU9TOGM4eHg2UEpyWDY5VmJ4NVF5VDVvWXNYVmRUb3VqUHN0cEFKUzlMT3FXS1dHSGVyS2hjU1I2WTVTOGo5UQ",
+      "CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw"
     ]
   },
   "pending": {
@@ -2058,6 +2059,36 @@
         "source": "요즘IT",
         "title": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRS10NWx4Ul9reGJHMzJnTE41UU8xc1pSSjVfYlg4SnhIcGllLU5RMXpQUUgtb2J0MkxDcTRJZ01pMHpPRXFPekRWWkZUa1hqWkVpSXVESFlRQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "배달의민족 주문접수 채널에 Flutter를 도입하며 고민한 것",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "결제산업 완전분석: 3 당신이 카드를 긁으면 벌어지는 일들",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1elpGWkNuODdEdXhyNGllZlRPbm8zNDBTTEk0cThhaXZ3X1d6LWtMTXdYNEZTSWZ0elNRNWNBUUhzN2Y1b01qYkZSQ3JvZVBYWVdNT2hnTUlkQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "사용자 ‘리텐션’을 측정하는 5가지 지표",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbzZqR3U1RjRBV1lPd25hTl8yWkVjUzQtX0RJYS1sbWlWaU1kR2dQdDFuYTBsZmR2YU9QRzZiWTF1WVNUTjd2cWRyLU01UVZYV0E1Y25FQWx5Zw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVGZoVUkzVGFWRHAxQXRkeTgzYU9TOGM4eHg2UEpyWDY5VmJ4NVF5VDVvWXNYVmRUb3VqUHN0cEFKUzlMT3FXS1dHSGVyS2hjU1I2WTVTOGo5UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "보안 담당자가 SSO 밖 서비스 계정부터 챙겨야 하는 이유",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw?oc=5",
         "summary": ""
       }
     ],
