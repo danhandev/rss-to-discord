@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38369",
-      "https://news.hada.io/topic?id=38370",
-      "https://news.hada.io/topic?id=38371",
-      "https://news.hada.io/topic?id=38372",
-      "https://news.hada.io/topic?id=38373",
       "https://news.hada.io/topic?id=38390",
       "https://news.hada.io/topic?id=38391",
       "https://news.hada.io/topic?id=38392",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39332",
       "https://news.hada.io/topic?id=39333",
       "https://news.hada.io/topic?id=39334",
-      "https://news.hada.io/topic?id=39335"
+      "https://news.hada.io/topic?id=39335",
+      "https://news.hada.io/topic?id=39340",
+      "https://news.hada.io/topic?id=39341",
+      "https://news.hada.io/topic?id=39342",
+      "https://news.hada.io/topic?id=39344",
+      "https://news.hada.io/topic?id=39345"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50759568",
-      "https://news.ycombinator.com/item?id=50759957",
-      "https://news.ycombinator.com/item?id=50760374",
-      "https://news.ycombinator.com/item?id=50760520",
-      "https://news.ycombinator.com/item?id=50761388",
       "https://news.ycombinator.com/item?id=50764475",
       "https://news.ycombinator.com/item?id=50764602",
       "https://news.ycombinator.com/item?id=50764816",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50961166",
       "https://news.ycombinator.com/item?id=50965110",
       "https://news.ycombinator.com/item?id=50971112",
-      "https://news.ycombinator.com/item?id=50972693"
+      "https://news.ycombinator.com/item?id=50972693",
+      "https://news.ycombinator.com/item?id=50951469",
+      "https://news.ycombinator.com/item?id=50958165",
+      "https://news.ycombinator.com/item?id=50969462",
+      "https://news.ycombinator.com/item?id=50972208",
+      "https://news.ycombinator.com/item?id=50972876"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1419,7 +1419,8 @@
       "CBMiTEFVX3lxTE93TFEzemhsdmRrT0pGREtQMHBucFhPeWR1cTQzdzE0YktsZV80aGVaX3puVDRKNTF3SFFyWWlxenA4QTgyMEZ5bUI4bU4",
       "CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k",
       "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA",
-      "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ"
+      "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ",
+      "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -2089,6 +2090,12 @@
         "source": "요즘IT",
         "title": "보안 담당자가 SSO 밖 서비스 계정부터 챙겨야 하는 이유",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "잊을만 하면 돌아오는 정산 신병들",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw?oc=5",
         "summary": ""
       }
     ],
