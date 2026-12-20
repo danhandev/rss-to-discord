@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38403",
-      "https://news.hada.io/topic?id=38405",
-      "https://news.hada.io/topic?id=38406",
-      "https://news.hada.io/topic?id=38408",
-      "https://news.hada.io/topic?id=38409",
       "https://news.hada.io/topic?id=38425",
       "https://news.hada.io/topic?id=38426",
       "https://news.hada.io/topic?id=38427",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39356",
       "https://news.hada.io/topic?id=39357",
       "https://news.hada.io/topic?id=39358",
-      "https://news.hada.io/topic?id=39359"
+      "https://news.hada.io/topic?id=39359",
+      "https://news.hada.io/topic?id=39362",
+      "https://news.hada.io/topic?id=39363",
+      "https://news.hada.io/topic?id=39364",
+      "https://news.hada.io/topic?id=39365",
+      "https://news.hada.io/topic?id=39366"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50769052",
-      "https://news.ycombinator.com/item?id=50769304",
-      "https://news.ycombinator.com/item?id=50769342",
-      "https://news.ycombinator.com/item?id=50770294",
-      "https://news.ycombinator.com/item?id=50770970",
       "https://news.ycombinator.com/item?id=50773224",
       "https://news.ycombinator.com/item?id=50773516",
       "https://news.ycombinator.com/item?id=50773964",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50975131",
       "https://news.ycombinator.com/item?id=50975457",
       "https://news.ycombinator.com/item?id=50975635",
-      "https://news.ycombinator.com/item?id=50976255"
+      "https://news.ycombinator.com/item?id=50976255",
+      "https://news.ycombinator.com/item?id=50950997",
+      "https://news.ycombinator.com/item?id=50952276",
+      "https://news.ycombinator.com/item?id=50975293",
+      "https://news.ycombinator.com/item?id=50977627",
+      "https://news.ycombinator.com/item?id=50978627"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1582,7 +1582,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9pdHdTN0Y3R0FSSFpjUE5nYlNZSUtlbGpWeWJXVUc4TG1ScloyOENCNlcxUmZhejJGMVFDeGs5Rm1INlhHdnpmU0FicGo4QzMyMzRveTZVN2NjdlU5b2l3YXliV2ZTdU93V01aak40UEIwR0p0eXc",
       "CBMiWkFVX3lxTE13Q0ZNaFBKNTFVZXVuU0k2UmdINjY1NUlIMW9Lc3ZxTDF4bHJNTkZjOWhob2xBa1ZFMG9sNkdtZkhCQWJneDhUUlhvbjB4LVRWNlVmaWU1RnhPQQ",
       "CBMiWkFVX3lxTE9jaG1LQndnVVhkOGFhNElsTGN4YWlhM3pxcms0UmQ3QXQxc0oxVVpEZXljX0xoaEMtOHVYUTQwZG11VmMtRmRZMHZTdExFLVBnMFI3cWNINEtWdw",
       "CBMidkFVX3lxTE9QV1lXMndwOHBQUUtfOFgxRW1XZzZpYkg4NEw4b3c1UlB3TGxCNkVOT2x6aVFXZExPSDdOQ3ktSW91MUhUTmlxLV9jMU50RXRJQmpOZm5JX0psWF9qRnhFbmlHWFZ0QWlLUVJ1Mkp1ajcyNUtvNGc",
@@ -1781,7 +1780,8 @@
       "CBMiWkFVX3lxTFA1elpGWkNuODdEdXhyNGllZlRPbm8zNDBTTEk0cThhaXZ3X1d6LWtMTXdYNEZTSWZ0elNRNWNBUUhzN2Y1b01qYkZSQ3JvZVBYWVdNT2hnTUlkQQ",
       "CBMiWkFVX3lxTE0tbzZqR3U1RjRBV1lPd25hTl8yWkVjUzQtX0RJYS1sbWlWaU1kR2dQdDFuYTBsZmR2YU9QRzZiWTF1WVNUTjd2cWRyLU01UVZYV0E1Y25FQWx5Zw",
       "CBMiWkFVX3lxTE5WVGZoVUkzVGFWRHAxQXRkeTgzYU9TOGM4eHg2UEpyWDY5VmJ4NVF5VDVvWXNYVmRUb3VqUHN0cEFKUzlMT3FXS1dHSGVyS2hjU1I2WTVTOGo5UQ",
-      "CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw"
+      "CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw",
+      "CBMiWkFVX3lxTE5pSkpZMXA0aElGa2lVbXk3STV1emJGdThKNzlGczd3TnA5Ni13TUVVVTFMQWVXYjZ1cmRYaGRUQ1dPSE9id0tKeWFSM2RpU2ktcGhVeGlrVWJLZw"
     ]
   },
   "pending": {
@@ -2096,6 +2096,12 @@
         "source": "우아한형제들",
         "title": "잊을만 하면 돌아오는 정산 신병들",
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI로 배울수록 멍청해지는 중입니다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pSkpZMXA0aElGa2lVbXk3STV1emJGdThKNzlGczd3TnA5Ni13TUVVVTFMQWVXYjZ1cmRYaGRUQ1dPSE9id0tKeWFSM2RpU2ktcGhVeGlrVWJLZw?oc=5",
         "summary": ""
       }
     ],
