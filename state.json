@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38472",
-      "https://news.hada.io/topic?id=38473",
-      "https://news.hada.io/topic?id=38474",
-      "https://news.hada.io/topic?id=38475",
-      "https://news.hada.io/topic?id=38476",
       "https://news.hada.io/topic?id=38502",
       "https://news.hada.io/topic?id=38503",
       "https://news.hada.io/topic?id=38505",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39406",
       "https://news.hada.io/topic?id=39407",
       "https://news.hada.io/topic?id=39408",
-      "https://news.hada.io/topic?id=39409"
+      "https://news.hada.io/topic?id=39409",
+      "https://news.hada.io/topic?id=39419",
+      "https://news.hada.io/topic?id=39420",
+      "https://news.hada.io/topic?id=39423",
+      "https://news.hada.io/topic?id=39425",
+      "https://news.hada.io/topic?id=39426"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50783316",
-      "https://news.ycombinator.com/item?id=50783703",
-      "https://news.ycombinator.com/item?id=50784182",
-      "https://news.ycombinator.com/item?id=50784883",
-      "https://news.ycombinator.com/item?id=50785014",
       "https://news.ycombinator.com/item?id=50784058",
       "https://news.ycombinator.com/item?id=50785772",
       "https://news.ycombinator.com/item?id=50787332",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50945257",
       "https://news.ycombinator.com/item?id=50979538",
       "https://news.ycombinator.com/item?id=50983461",
-      "https://news.ycombinator.com/item?id=50984133"
+      "https://news.ycombinator.com/item?id=50984133",
+      "https://news.ycombinator.com/item?id=50982847",
+      "https://news.ycombinator.com/item?id=50984235",
+      "https://news.ycombinator.com/item?id=50984976",
+      "https://news.ycombinator.com/item?id=50988103",
+      "https://news.ycombinator.com/item?id=50988234"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -496,7 +496,9 @@
       "https://toss.tech/article/webrtc-video-verification",
       "https://toss.tech/article/securities-ml-platform",
       "https://toss.tech/article/paper-zero-1",
-      "https://toss.tech/article/paper-zero-2"
+      "https://toss.tech/article/paper-zero-2",
+      "https://toss.tech/article/dw-pipeline-automation",
+      "https://toss.tech/article/paper-zero-3"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -1583,7 +1585,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE9QV1lXMndwOHBQUUtfOFgxRW1XZzZpYkg4NEw4b3c1UlB3TGxCNkVOT2x6aVFXZExPSDdOQ3ktSW91MUhUTmlxLV9jMU50RXRJQmpOZm5JX0psWF9qRnhFbmlHWFZ0QWlLUVJ1Mkp1ajcyNUtvNGc",
       "CBMiWkFVX3lxTE0waXBhNFM1c3RSanh6eGZXcG9NbC1ueW4tT25fcXhGZWR0YnAzLWdTTjdrREZ3YzdodDFCUGN1NHR0U1pFWThSR2tOTmZnNHlTblRlVDNlVHM3UQ",
       "CBMiWkFVX3lxTE5CVlVFSU5Ua1R6eXYxNHNVOUpJRXFOR0U1WHFjbzNjV09jMlNIYUZjdGpjQnVxaERtWEQ4Y1RRZ1p2MEFYVjRMTFdCS0gyLTY0OTFVMHpha0ZYQQ",
       "CBMiWkFVX3lxTE5XYi1GekpFX2pUWEx5aFNQVXZ0MzJfX0dxWE9VSU5QQWcwQ0tCUkhSSllMZmJQWkpVTXFjcnJKSy1GTEtOLWM4eTR2U2ZhWUswaTczdFhQSEtTZw",
@@ -1782,11 +1783,31 @@
       "CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw",
       "CBMiWkFVX3lxTE5pSkpZMXA0aElGa2lVbXk3STV1emJGdThKNzlGczd3TnA5Ni13TUVVVTFMQWVXYjZ1cmRYaGRUQ1dPSE9id0tKeWFSM2RpU2ktcGhVeGlrVWJLZw",
       "CBMiWkFVX3lxTE5XOTZ5VjNqakJST0hCcFFtWUN6QlpPWkU5X196WU1JbU8wSHIzYzNIQVVHR2JRS3hVOGF3cWE2cXV4NllMOXJsWUxZWEppVHdJMlRNNFNsdDBIUQ",
-      "CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw"
+      "CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw",
+      "CBMiWkFVX3lxTE9lY1N2VFV1RWxjM2s1VFU0Y1BROVdjNVl1TmtGWjNmdlhVNWx6Ylo1YzdxdW54Z0ROWm5Mb0dIbGEzTmNRU1hQM3pXVWM0Q2N3NFIzdFo4NkRGQQ"
     ]
   },
   "pending": {
-    "weekly-tech": [],
+    "weekly-tech": [
+      {
+        "source": "토스테크",
+        "title": "사람 손을 덜 타는 데이터 파이프라인",
+        "link": "https://toss.tech/article/dw-pipeline-automation",
+        "summary": "원천이 바뀌고 클러스터가 늘어도 Source yml, Sensor, Airflow 설정을 사람 손 없이 맞춰 두기까지"
+      },
+      {
+        "source": "토스테크",
+        "title": "페이퍼 제로 #3: 팩스로 온 서류도 종이 없이, 받는 순간부터 화면에서 처리까지",
+        "link": "https://toss.tech/article/paper-zero-3",
+        "summary": "사람이 팩스함을 열어 서류를 찾던 일을, 팩스가 도착하는 순간 업무 시스템에 등록되도록 바꾸기"
+      },
+      {
+        "source": "요즘IT",
+        "title": "Claude 스프레드시트·화이트보드·데이터, 매달 하는 일에 써 보니",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lY1N2VFV1RWxjM2s1VFU0Y1BROVdjNVl1TmtGWjNmdlhVNWx6Ylo1YzdxdW54Z0ROWm5Mb0dIbGEzTmNRU1hQM3pXVWM0Q2N3NFIzdFo4NkRGQQ?oc=5",
+        "summary": ""
+      }
+    ],
     "weekly-finance": []
   }
 }
