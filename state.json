@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38450",
-      "https://news.hada.io/topic?id=38451",
-      "https://news.hada.io/topic?id=38452",
-      "https://news.hada.io/topic?id=38453",
-      "https://news.hada.io/topic?id=38454",
       "https://news.hada.io/topic?id=38472",
       "https://news.hada.io/topic?id=38473",
       "https://news.hada.io/topic?id=38474",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39400",
       "https://news.hada.io/topic?id=39402",
       "https://news.hada.io/topic?id=39403",
-      "https://news.hada.io/topic?id=39404"
+      "https://news.hada.io/topic?id=39404",
+      "https://news.hada.io/topic?id=39405",
+      "https://news.hada.io/topic?id=39406",
+      "https://news.hada.io/topic?id=39407",
+      "https://news.hada.io/topic?id=39408",
+      "https://news.hada.io/topic?id=39409"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50779630",
-      "https://news.ycombinator.com/item?id=50780145",
-      "https://news.ycombinator.com/item?id=50780204",
-      "https://news.ycombinator.com/item?id=50780836",
-      "https://news.ycombinator.com/item?id=50781297",
       "https://news.ycombinator.com/item?id=50783316",
       "https://news.ycombinator.com/item?id=50783703",
       "https://news.ycombinator.com/item?id=50784182",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50983207",
       "https://news.ycombinator.com/item?id=50983657",
       "https://news.ycombinator.com/item?id=50983734",
-      "https://news.ycombinator.com/item?id=50984048"
+      "https://news.ycombinator.com/item?id=50984048",
+      "https://news.ycombinator.com/item?id=50937697",
+      "https://news.ycombinator.com/item?id=50945257",
+      "https://news.ycombinator.com/item?id=50979538",
+      "https://news.ycombinator.com/item?id=50983461",
+      "https://news.ycombinator.com/item?id=50984133"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1786,344 +1786,7 @@
     ]
   },
   "pending": {
-    "weekly-tech": [
-      {
-        "source": "토스테크",
-        "title": "같은 파일을 몇 ms 차이로 열고 닫았을 뿐인데: 2년 묵은 NFS 타임아웃 추적기",
-        "link": "https://toss.tech/article/nfs-open-close-timeout",
-        "summary": "리눅스 커널과 NAS가 파일의 '열림'을 서로 다르게 기억하는 순간을 찾아내고, 락 하나로 타임아웃을 0건으로 만든 과정을 공유합니다."
-      },
-      {
-        "source": "요즘IT",
-        "title": "웹 접근성 명암비 기준, 꼭 지켜야 할까?",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45R25CYVNidnlDU0JNbnBSMWdEdlozbDZvU0VFMkFaaGFWTXplaGNyMVBSYXA1anRnN2ZlM1ZDTGdIWm5vc1B6bF90NmJyMk9RQk9wOEp4Z25JUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI로 쓴 글이 재미 없는 이유(책 4권으로 내 문체를 가르쳐보기)",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ZEU0dFhCRDFrYmlMeUhUallOV3ktWE1OS0tXa3dNdVZpWUF3Qm5DajhWMGVnd3FZM1ZfMDFIZ2lWWi1HU3BFRnVYUE5TanRwYTQ2SXYySHRtUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "토스테크",
-        "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
-        "link": "https://toss.tech/article/securities-llm-gateway",
-        "summary": "클라우드 LLM 호출을 직접 운영하는 게이트웨이 한 곳으로 모은 방법과, 게이트웨이와 클라우드 모델이 멈출 수 있다는 전제로 대비해 온 과정을 소개해요."
-      },
-      {
-        "source": "토스테크",
-        "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
-        "link": "https://toss.tech/article/webrtc-video-verification",
-        "summary": "방화벽으로 나뉜 은행 망에 오픈소스 미디어 서버를 올리고, 녹화한 영상을 한 건도 빠짐없이 남기기까지의 과정을 공유합니다."
-      },
-      {
-        "source": "카카오",
-        "title": "AI Native 조직으로 가는 길 ― 변화하기 위한 준비과정",
-        "link": "https://tech.kakao.com/posts/854",
-        "summary": "1. 개요 AI 기술 변화를 바라보는 IT 업계의 많은 직장인들은 지금도 고민이 많은 생활을 하고 있을 것이라고 생각합니다. 카카오에서 DBaaS를 구축하는 조직의 조직장 중 한 명으로서 저도 많은 고민이 있고, 현재를 살아가는 인간으로서도 많은 고민이 있습니다. 답을 찾았다고 생각했다가도 너무나 빠르게 변화하는 기술에 찾은 답이 맞는지 다시 고민이 되기도 합니다. 저를 비롯한 다른 많은 분들도 조직/사회/가족의 일원으로서 저와 비슷한 고민을 많이 하..."
-      },
-      {
-        "source": "카카오",
-        "title": "AI Native 조직으로 가는 길 ― 오늘의 문서가 내일 AI의 지식이 되기까지",
-        "link": "https://tech.kakao.com/posts/855",
-        "summary": "1. 개요 첫 번째 글에서는 DBaaS를 구축하는 조직이 AI Native DBaaS 구축을 위해 어떤 고민을 하고 어떤 선택을 했는지를 설명했습니다. 이제부터는 그 로드맵 위에 실제 어떤 일들을 진행했는지를 설명하려고 합니다. AI Native 조직으로 나가기 위해 업무 프로세스를 어떻게 변경하고 그 위에 Knowledge Base를 구축했는지 공유하고자 합니다. Knowledge Base를 구축하는 것은 다른 시스템을 구축하는 것과 많이 달랐습니다..."
-      },
-      {
-        "source": "NAVER D2",
-        "title": "선제 대응 3년 차 - 네이버가 양자내성암호로 전환해 온 과정",
-        "link": "https://d2.naver.com/helloworld/8385956",
-        "summary": "2026년 12월 초 미국 정부와 빅테크가 지금의 공개키 암호를 대체할 양자내성암호(Post-Quantum Cryptography, PQC)로의 전환을 서두르자는 발표를 잇달아 냈습니다. AI 기업들은 인터넷에서 사용되는 일부 암호의 수학적 약점을 발견해 미국 정부에 알렸다고 밝히기도 했습니다. 약점의 정체는 아직 밝혀지지 않았지만 결론은 같습니다. 양자내성암호로의 전환을 서둘러야 한다는 것입니다. 네이버는 이 발표들보다 열 달 넘게 앞선 2026년 1월부터 주요 서비스의 HTTPS 연결에…"
-      },
-      {
-        "source": "요즘IT",
-        "title": "Codex에 앱스토어 1위 게임 만들라 했더니, 진짜 1위 했다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14ZkFnUVo2aUpldnd0ajQwTEtqZFVJTHRlWUhsZEhSQkgtUGxVeU5nRGRaTm1JOWxVeUNQcEJxM2h4MTlONFh5QUVjekRfNHNOQU5sbEJScGJtZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "프로덕트 트렌드 리포트 1. 클럽하우스와 카카오 음(mm)",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FbTZoQVNtcUFETjQ4M3NKY3JLZ3I4MlcxR1phbTlhbVRaQThIOEwxZm1pUzJUa0p6anJ4Q0xvWFczSkZsTGFENi1kbnVJWnFzOVU5QWtMTU4?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI로 요구사항 비교해도 코드를 다시 여는 이유(일본 4년차 개발자)",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3amFxM2RCT2c5TUhmYkt3cmJ3YkdPX0VSN2JqMXdydTF2OXhlTWxBazJ5NDFtNWFRZlNfZzkzbHp3d1o4R3ZpdkdGbmZUSUJ2dzZqOTBFRklGQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "토스테크",
-        "title": "더 빠르고 안전하게: 토스증권 셀프서비스 ML 플랫폼 구축기",
-        "link": "https://toss.tech/article/securities-ml-platform",
-        "summary": "더 많은 메이커가 직접 실험하고 모델을 배포할 수 있도록, 토스증권이 셀프서비스 ML 플랫폼을 만든 과정을 소개합니다."
-      },
-      {
-        "source": "요즘IT",
-        "title": "하네스-루프 엔지니어링, PM은 어디까지 알아야 할까",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RRGxEUVZIblJCanRJVjFYRk9sN1d1U3lLQlVyX1VYT2pMU0dZejlFbjI3bjRfdi1HV3VEalVqWlRNN3NNR1I4azVJMmlUWkZiNllsbnlrSGNoQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "비개발자가 LLM 위키 만들어 콘텐츠 기획에 쓰기까지",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yQjdwY0hPcEQxSktCZ18ySGlSdG5GbkdDRG16S0dpbWJrcWZKZU5MdmE5WEc2X2owMDNOdFozX2Njdm1MWTZiNHdCU2JNMm1PVloteVRGVFdsZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "최근 3개월 흐름으로 읽는 2026 바이브 코딩 로드맵",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WM0xlX3dKRF9DSTFsa0R5M1EwQVZ4Q1FjZU5fMkFhVlE1SndIQXNyNTlPLXZoWEZ6aUJ0LWs3YVhTNmp4MnVYZ2Q3b3RLSFc0Z3ZPZGQ1OXhEdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI 코딩 세션 10개를 동시에 관리하는 개발 워크플로우",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Xa3FyUFk5T3psT2pIR0ZVR1lBeEFiU1lBZGtscFJiRTV6NW9YMkVzdEh0WUJLSWhHREp0Vk5aTmh6RExfQW5hQnVCZDR6T25NWDFsVHhxYnNfZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "스펙 주도 개발(SDD) 심층 탐구하기",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoWmpMMXlSYmdEYUxkZTJpX1N4R2JDdWZWdEZjVFZ0X21YbzFqSmtVb1o1Q0dGMHc3aTFVV0JpWUN3dXR5LWdBZ25Nakc3dUN0bjZFUnFZU3p0UQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "네이버에서 LLM 개발을 한다는 것",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLQUxFRmI2WjE3WU9wNzJQUnVzc2xGa29TczlqVDRIbnlQZnNjTnkxaExmZ0Jud1pEOGNTREtYdTJWVlI2MFN5VUpNdTVhV2Z3UjRDTzItSFVqdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "컴포넌트 스터디: 2바, 툴팁, 칩",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCWko3NWZOWTRlVjBCQTJGT3NQS1dra1hpYTA3bmxZeGthN3ctQlRualNNTUctNVg1aGRkemtfb3NrbWhKU1NoTWpzRXlxTXJjLUh6TmEyeVZwQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "NotebookLM 쓰셔야 합니다 여러분 지금 당장 롸잇나우",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZZktsb1ZLeTVtSngtT2JnT2NFd1BxNWhBR0ZsMEdqQW9JOG5oaDdOYnNaeWRHaWNTc2l0YkwwRklQampzTGt1TlFLRk9EejJNbzRfOTJGU2ljZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "프로덕트 매니저라는 직무는 왜 생긴 것일까?",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPVFlvME50M3dXSzFHMXdxMkNZSUM2M216RHlNd2h3a2J1Ym5laHF2eG0tWjAwdkY1c1drWkgyMUp5U3VfNWhMWFEwZFo1azJXd3MzM2hqRHludw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "Gemini가 구글을 먹어치우는 중입니다: 구글 I/O 2026 총정리",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KOWkzWUFoNTY4Zk1HbktIYzRhMlgzQW9nUEgtOFMxN2FVLXZQdXE3cTVmcF9QZW9EN1BKVHpFSkxVTTJxTDU4UWFXWmdUcGl0bi1lRGFyWVlCUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "IT 프로덕트 이야기들",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LbDNmUGRqaHpsU2R6bkZBN1lIaVpoZjFRMDN1N09Fa0dXWVZMdU5FTXJ2S2RzeEpmSmNGc2NULVRTenNVVTV1TVdCRUhObkxLR3ZVeU1TR3hJeTg?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "빠른 목업 제작을 위해 알아두면 좋은 서비스들",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqcFhfUGtsbFpmUXVXX0lFblZ5dGR4RHNNazRkZ2tGU2R6SDhqY29ROXFJUXd6ZTUweU5UVnFadlhGVmRRUVJMQWxPdDdWclFnNm9wajc0VEZYdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "주니어 개발자에서 미드레벨 개발자로 도약하기 위한 7단계",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJXzlmVEV4SlJOdXNpdnJPejNMQXBRWkNoU19FOTIzNWtzdkJRM180U0pPZFFCZktxeVNQRGltXzY4RU1KZmlMMlFTWWJ6N0h6LVVPSDJEWXRBdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "바쁜 디자이너 대신 화면 생성해 주는 ‘Galileo AI’",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRGNBb3k3N3dZTFRZbDBvclAzOWJCU09Gd1kwSzdwZ1BEcU95X0hkaHptYnVvYlltcGlqYjZCSWg5OXRfZmpRcnc2RXZSeWhCbHJ1RXR3WWpqUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "사용자의 ‘인게이지먼트’를 측정하는 방법",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12MnBiSHo0WUdMcUVoU0xTTjlZSUdvOHVPQmhBR09tN3Q3SElRWV9FbEY2Szg2NmRoVG1uNnEwb3RXU0NWa29MWktIX1pmRGtSbS1lMlhtV3JEdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "웹과 모바일을 함께 기획할 때 고려하면 좋은 것들",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UU0NWYVpMN05nT29XNWM3RFpOZEJWaUxEUnlDMk81cWNjMWw5bGR6dUk0all1Qm5wcmJ0RXllbUl5c25kSWlVaV9qMnhEeEVKb1pRNk9qNE84QQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "안녕하세요, UX Writing은 처음입니다만",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NWHBYcFdjYmN3dlBZTXBaVWFERTJwS2JCNlVDU1FBSlhPS2stRHRZcVBWaFJEVU9ZUzNHTTNna2Q2VVdmMzZaMnRUTkx6TEZQVmhaZzN2ampNdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "“파이썬은 느리다”에 대한 반론",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02RUE5cWVJaVJWZHVxNTRuMkVLY1B5QjBaTkNJanZfRWVEZzdwVGpuZFdOSjA1SVQwdlJ2bGZqaGcyQk9sNUxFbDdIWlFCVE5ZWm1LVlZRejU0Zw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI가 코드 짜는 시대, 내가 Rust를 고른 이유",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PSzA4MW1nV0RSRjhPbDJYckR4UV9lWmVMSG9Xc29FVHo0RVhKeF8xOEFMRkRuQ1lGeXUxU2owaEJoZ245QzlIR09xc3JsUWUwZUw0VFFKY2Y4Zw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "토스테크",
-        "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
-        "link": "https://toss.tech/article/paper-zero-1",
-        "summary": "지점 없는 은행에 매일 도착하는 종이 서류를, 시스템이 받아 읽고 사람은 확인하게 바꿨어요."
-      },
-      {
-        "source": "카카오",
-        "title": "지갑 속에 남는 행사, AI 에이전트와 만든 if(kakao)26 디지털카드",
-        "link": "https://tech.kakao.com/posts/856",
-        "summary": "카카오 참가자 플랫폼에서 if(kakao)26 디지털카드의 기획·운영·QA를 맡았던 jay.now입니다. 지난해 if(kakao)25에서 디지털카드는 현장에서 한 장 발급받는 체크인 겸 입장권이었습니다. 올해 if(kakao)26에서는 이것이 입장권부터 세션 참석, 네트워킹, 경품 교환까지, 행사의 모든 참여가 카카오톡 지갑에 남는 경험으로 확장됐습니다. 디지털카드는 여러 조직이 함께 만든 결과물입니다. 카드 플랫폼과 기획 지원은 지갑서비스 스쿼드가 맡..."
-      },
-      {
-        "source": "요즘IT",
-        "title": "1인 사업자 AI 구독 66달러를 36달러로 줄인 기준",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RTFWY3ZKNWh2d29nbURhSWhaVDlaemljNGxkR1J3SVYyV2hxUlFBaEF0WmxiMmN6TGRLaTk0aVg2bWxpUGFweFJpVUVUZ0Rxd1FhVkR2aGVqQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "앤트로픽·AWS·OpenAI는 FDE에게 무엇을 가르치나",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vRjFyTmhUR1RjOUlVVExzUlZKZ0FOeWY2cnl2SDFBVnJlLW5FYXJ4TVNrMmtvV1RMMXhHaXl4dEFTWVhjNHVvM0VSYU1HZTItUEFoRDNmbEVqUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "진짜 기업 현장의 AX는 어떨까? FDE 해커톤 ‘포워드톤’의 하루",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tOVBJemJVUGJ3YlNSa0NnTUZyM0dQeDZDNlhHdTlSTVRRNkZlR1JqYm1wLUZsbE5SUEVlTW93aklZM1dsVGc1Vi1Qell1NENmQnlILWJEdG9tZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "IT 기획 이야기들",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIc3dUZFdCeFBSWWdvVENpMGJqc2d0M2dNWndjcWRnRktLeUE4OUVJTjhYVUM3NVNobHViaVFzZC03MFNoUklxTWx4bmhOWE16NHFiNGd3SQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI 광고를 만들면서 직접 체험한 것들",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0U2TG9Pd0RQY2RnQVFWcGJ5N0wzYzFRRzNlcDZUV3RrQXZ5NjhjMnF2ejk5ZDZBcl80T3BuNzVBY3g5MFdDZERqeDA2a3NicURTX3dZZDh5Zw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "뱅크샐러드",
-        "title": "뱅크샐러드, 대출 비교 서비스 고객에 우대금리 제공…고객 금융 부담 완화",
-        "link": "https://corp.banksalad.com/blog/news/bs1505/",
-        "summary": "-뱅크샐러드 제휴 금융사와 협업…고객에 우대금리 혜택 제공-연 기준 3524만 원 이자 절감…실질적인 부담 완화 뱅크샐러드가 대출 비교 서비스를 이용 고객에게 우대금리를 제공한다. 제휴 금융사와 협업을 통해 고객의 실질적인 이자 부담을 낮추는 데 기여하고 있다. 뱅크샐러드는 올해 12…"
-      },
-      {
-        "source": "뱅크샐러드",
-        "title": "뱅크샐러드, 마이데이터로 금융 혜택 찾아주는 ‘2026 머니리포트’ 공개",
-        "link": "https://corp.banksalad.com/blog/news/bs1506/",
-        "summary": "-올해 금융 생활을 돌아본다…마이데이터로 자산・부채・소비 등 흐름 한눈에 -올해 할 일 최대 3건 제시…총 65가지의 유형으로 금융 생활 분류 뱅크샐러드(대표 김태훈)가 올해를 돌아보면서 내 돈 관리를 끝낼 수 있는 ‘2026 머니리포트’를 18일 출시한다. 2026 머니리포트는 마이…"
-      },
-      {
-        "source": "토스테크",
-        "title": "페이퍼 제로 #2: 개발 없이 만드는 접수 화면",
-        "link": "https://toss.tech/article/paper-zero-2",
-        "summary": "고객이 종이에 손으로 써서 내던 접수를 앱으로 옮기려고, 노코드 도구 '고객접수메이커'를 만들며 내린 결정을 소개해요."
-      },
-      {
-        "source": "우아한형제들",
-        "title": "별점 뒤에 숨겨진 리뷰의 온도, LLM으로 한 끗 차이가 다른 추천 만들기",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "우아한형제들",
-        "title": "배민 API GATEWAY – spring cloud zuul 적용기",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "피클부터 버드까지, 요즘 쏟아지는 AI 에이전트 6개 총정리",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jZHltUW9pcVF0NmhzVW9sUkZZdmRHM2dYdFYxakhQcEM5aXNndEF5dmhRU0tWU2ZZbmcydmtaZjYxTEJKU1dOVERVSl96bUprN1RaM1h6cXlsdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "디논 작가의 페이지",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PRVczMnJlbXlIS1E5ekwxeFBTSEtMNDVVYkJEU0ctYTVGdFVqa05hYnU4aXVSTEI5eXdPUEZDM0VXVUlkVm10OURUNW9lb19KSjNRZ0M5dnUzQVk5?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "3일 만에 만든 리센느 팬사이트, 회원 5,000명이 넘었습니다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRS10NWx4Ul9reGJHMzJnTE41UU8xc1pSSjVfYlg4SnhIcGllLU5RMXpQUUgtb2J0MkxDcTRJZ01pMHpPRXFPekRWWkZUa1hqWkVpSXVESFlRQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "우아한형제들",
-        "title": "배달의민족 주문접수 채널에 Flutter를 도입하며 고민한 것",
-        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "결제산업 완전분석: 3 당신이 카드를 긁으면 벌어지는 일들",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1elpGWkNuODdEdXhyNGllZlRPbm8zNDBTTEk0cThhaXZ3X1d6LWtMTXdYNEZTSWZ0elNRNWNBUUhzN2Y1b01qYkZSQ3JvZVBYWVdNT2hnTUlkQQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "사용자 ‘리텐션’을 측정하는 5가지 지표",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbzZqR3U1RjRBV1lPd25hTl8yWkVjUzQtX0RJYS1sbWlWaU1kR2dQdDFuYTBsZmR2YU9QRzZiWTF1WVNUTjd2cWRyLU01UVZYV0E1Y25FQWx5Zw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "20억 물류 자동화 제안서, PM이 다시 짠 순서",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WVGZoVUkzVGFWRHAxQXRkeTgzYU9TOGM4eHg2UEpyWDY5VmJ4NVF5VDVvWXNYVmRUb3VqUHN0cEFKUzlMT3FXS1dHSGVyS2hjU1I2WTVTOGo5UQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "보안 담당자가 SSO 밖 서비스 계정부터 챙겨야 하는 이유",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "우아한형제들",
-        "title": "잊을만 하면 돌아오는 정산 신병들",
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI로 배울수록 멍청해지는 중입니다",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pSkpZMXA0aElGa2lVbXk3STV1emJGdThKNzlGczd3TnA5Ni13TUVVVTFMQWVXYjZ1cmRYaGRUQ1dPSE9id0tKeWFSM2RpU2ktcGhVeGlrVWJLZw?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "요즘IT",
-        "title": "AI 에이전트는 왜 서로 통신해야 할까? A2A의 모든 것",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XOTZ5VjNqakJST0hCcFFtWUN6QlpPWkU5X196WU1JbU8wSHIzYzNIQVVHR2JRS3hVOGF3cWE2cXV4NllMOXJsWUxZWEppVHdJMlRNNFNsdDBIUQ?oc=5",
-        "summary": ""
-      },
-      {
-        "source": "당근",
-        "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
-        "link": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4",
-        "summary": "안녕하세요, 데이터가치화팀 레오(Leo.park)예요. 오늘은 데이터 품질이 무엇이고 왜 챙기기 어려운지, 모니터링 시스템을 어떻게 구축했는지, 더 나아가 에이전트를 활용해 쉽게 모니터링을 만들 수 있게 한 과정을 소개해 보려고 해요. 데이터 모니터링을 어떻게 시작해야 할지 고민 중이라면 도움이 될 거라고 생각해요. 지난 9월, iOS 앱 새 버전의 행동 이벤트가 12일 동안 누락되었던 사례를 이야기하면서 시작해 볼게요. 이벤트를 처리하는 파이프라인에서는 아무런 이상이나 오류가 발견되지 않아,…"
-      },
-      {
-        "source": "요즘IT",
-        "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw?oc=5",
-        "summary": ""
-      }
-    ],
+    "weekly-tech": [],
     "weekly-finance": []
   }
 }
