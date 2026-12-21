@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38435",
-      "https://news.hada.io/topic?id=38436",
-      "https://news.hada.io/topic?id=38437",
-      "https://news.hada.io/topic?id=38438",
-      "https://news.hada.io/topic?id=38440",
       "https://news.hada.io/topic?id=38450",
       "https://news.hada.io/topic?id=38451",
       "https://news.hada.io/topic?id=38452",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39371",
       "https://news.hada.io/topic?id=39372",
       "https://news.hada.io/topic?id=39373",
-      "https://news.hada.io/topic?id=39374"
+      "https://news.hada.io/topic?id=39374",
+      "https://news.hada.io/topic?id=39399",
+      "https://news.hada.io/topic?id=39400",
+      "https://news.hada.io/topic?id=39402",
+      "https://news.hada.io/topic?id=39403",
+      "https://news.hada.io/topic?id=39404"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50777628",
-      "https://news.ycombinator.com/item?id=50777765",
-      "https://news.ycombinator.com/item?id=50777949",
-      "https://news.ycombinator.com/item?id=50778049",
-      "https://news.ycombinator.com/item?id=50778105",
       "https://news.ycombinator.com/item?id=50779630",
       "https://news.ycombinator.com/item?id=50780145",
       "https://news.ycombinator.com/item?id=50780204",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50978800",
       "https://news.ycombinator.com/item?id=50979750",
       "https://news.ycombinator.com/item?id=50979897",
-      "https://news.ycombinator.com/item?id=50980867"
+      "https://news.ycombinator.com/item?id=50980867",
+      "https://news.ycombinator.com/item?id=50982994",
+      "https://news.ycombinator.com/item?id=50983207",
+      "https://news.ycombinator.com/item?id=50983657",
+      "https://news.ycombinator.com/item?id=50983734",
+      "https://news.ycombinator.com/item?id=50984048"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -874,7 +874,8 @@
       "https://medium.com/p/b134d4a80b01",
       "https://medium.com/p/6270d4afe060",
       "https://medium.com/p/ca60c01af1f1",
-      "https://medium.com/p/31b360e38489"
+      "https://medium.com/p/31b360e38489",
+      "https://medium.com/p/140fcdb302bc"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -1582,7 +1583,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE9jaG1LQndnVVhkOGFhNElsTGN4YWlhM3pxcms0UmQ3QXQxc0oxVVpEZXljX0xoaEMtOHVYUTQwZG11VmMtRmRZMHZTdExFLVBnMFI3cWNINEtWdw",
       "CBMidkFVX3lxTE9QV1lXMndwOHBQUUtfOFgxRW1XZzZpYkg4NEw4b3c1UlB3TGxCNkVOT2x6aVFXZExPSDdOQ3ktSW91MUhUTmlxLV9jMU50RXRJQmpOZm5JX0psWF9qRnhFbmlHWFZ0QWlLUVJ1Mkp1ajcyNUtvNGc",
       "CBMiWkFVX3lxTE0waXBhNFM1c3RSanh6eGZXcG9NbC1ueW4tT25fcXhGZWR0YnAzLWdTTjdrREZ3YzdodDFCUGN1NHR0U1pFWThSR2tOTmZnNHlTblRlVDNlVHM3UQ",
       "CBMiWkFVX3lxTE5CVlVFSU5Ua1R6eXYxNHNVOUpJRXFOR0U1WHFjbzNjV09jMlNIYUZjdGpjQnVxaERtWEQ4Y1RRZ1p2MEFYVjRMTFdCS0gyLTY0OTFVMHpha0ZYQQ",
@@ -1781,7 +1781,8 @@
       "CBMiWkFVX3lxTE5WVGZoVUkzVGFWRHAxQXRkeTgzYU9TOGM4eHg2UEpyWDY5VmJ4NVF5VDVvWXNYVmRUb3VqUHN0cEFKUzlMT3FXS1dHSGVyS2hjU1I2WTVTOGo5UQ",
       "CBMiWkFVX3lxTE9GMHJVOUMyZC1EVkJVQktJcHhwVXo3dktOTFA2dnZCdWczbkFnYm4xNlZUd0JuU0E0cTFMUDVmLWNRSHV0YjZCUlA4NjQ3YnRxVFgtMEp2Q0tEdw",
       "CBMiWkFVX3lxTE5pSkpZMXA0aElGa2lVbXk3STV1emJGdThKNzlGczd3TnA5Ni13TUVVVTFMQWVXYjZ1cmRYaGRUQ1dPSE9id0tKeWFSM2RpU2ktcGhVeGlrVWJLZw",
-      "CBMiWkFVX3lxTE5XOTZ5VjNqakJST0hCcFFtWUN6QlpPWkU5X196WU1JbU8wSHIzYzNIQVVHR2JRS3hVOGF3cWE2cXV4NllMOXJsWUxZWEppVHdJMlRNNFNsdDBIUQ"
+      "CBMiWkFVX3lxTE5XOTZ5VjNqakJST0hCcFFtWUN6QlpPWkU5X196WU1JbU8wSHIzYzNIQVVHR2JRS3hVOGF3cWE2cXV4NllMOXJsWUxZWEppVHdJMlRNNFNsdDBIUQ",
+      "CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw"
     ]
   },
   "pending": {
@@ -2108,6 +2109,18 @@
         "source": "요즘IT",
         "title": "AI 에이전트는 왜 서로 통신해야 할까? A2A의 모든 것",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XOTZ5VjNqakJST0hCcFFtWUN6QlpPWkU5X196WU1JbU8wSHIzYzNIQVVHR2JRS3hVOGF3cWE2cXV4NllMOXJsWUxZWEppVHdJMlRNNFNsdDBIUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "당근",
+        "title": "누구나 만들 수 있는 데이터 모니터링 시스템 구축기",
+        "link": "https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4",
+        "summary": "안녕하세요, 데이터가치화팀 레오(Leo.park)예요. 오늘은 데이터 품질이 무엇이고 왜 챙기기 어려운지, 모니터링 시스템을 어떻게 구축했는지, 더 나아가 에이전트를 활용해 쉽게 모니터링을 만들 수 있게 한 과정을 소개해 보려고 해요. 데이터 모니터링을 어떻게 시작해야 할지 고민 중이라면 도움이 될 거라고 생각해요. 지난 9월, iOS 앱 새 버전의 행동 이벤트가 12일 동안 누락되었던 사례를 이야기하면서 시작해 볼게요. 이벤트를 처리하는 파이프라인에서는 아무런 이상이나 오류가 발견되지 않아,…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "QA 1명인 팀, 클로드 코드로 테스트 시나리오 쓴 3개월",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw?oc=5",
         "summary": ""
       }
     ],
