@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38531",
-      "https://news.hada.io/topic?id=38532",
-      "https://news.hada.io/topic?id=38533",
-      "https://news.hada.io/topic?id=38534",
-      "https://news.hada.io/topic?id=38535",
       "https://news.hada.io/topic?id=38557",
       "https://news.hada.io/topic?id=38558",
       "https://news.hada.io/topic?id=38559",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39469",
       "https://news.hada.io/topic?id=39470",
       "https://news.hada.io/topic?id=39471",
-      "https://news.hada.io/topic?id=39472"
+      "https://news.hada.io/topic?id=39472",
+      "https://news.hada.io/topic?id=39491",
+      "https://news.hada.io/topic?id=39492",
+      "https://news.hada.io/topic?id=39494",
+      "https://news.hada.io/topic?id=39496",
+      "https://news.hada.io/topic?id=39497"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50787397",
-      "https://news.ycombinator.com/item?id=50787943",
-      "https://news.ycombinator.com/item?id=50788025",
-      "https://news.ycombinator.com/item?id=50790538",
-      "https://news.ycombinator.com/item?id=50790663",
       "https://news.ycombinator.com/item?id=50797973",
       "https://news.ycombinator.com/item?id=50798828",
       "https://news.ycombinator.com/item?id=50799662",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=50999318",
       "https://news.ycombinator.com/item?id=50999499",
       "https://news.ycombinator.com/item?id=50999634",
-      "https://news.ycombinator.com/item?id=51000756"
+      "https://news.ycombinator.com/item?id=51000756",
+      "https://news.ycombinator.com/item?id=51002442",
+      "https://news.ycombinator.com/item?id=51002896",
+      "https://news.ycombinator.com/item?id=51002983",
+      "https://news.ycombinator.com/item?id=51002999",
+      "https://news.ycombinator.com/item?id=51004044"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -498,7 +498,8 @@
       "https://toss.tech/article/paper-zero-1",
       "https://toss.tech/article/paper-zero-2",
       "https://toss.tech/article/dw-pipeline-automation",
-      "https://toss.tech/article/paper-zero-3"
+      "https://toss.tech/article/paper-zero-3",
+      "https://toss.tech/article/paper-zero-4"
     ],
     "https://tech.kakao.com/feed/": [
       "https://tech.kakao.com/posts/821",
@@ -975,7 +976,8 @@
       "https://hyperconnect.github.io/2026/01/12/how-to-relax-a-business-problem",
       "https://hyperconnect.github.io/2026/01/23/On-device-Face-Verification-Pipeline-Optimization",
       "https://hyperconnect.github.io/2026/04/22/llm-as-a-judge-for-explanation-quality",
-      "https://hyperconnect.github.io/2026/04/22/how-hyperconnect-built-llm-explanation-policy"
+      "https://hyperconnect.github.io/2026/04/22/how-hyperconnect-built-llm-explanation-policy",
+      "https://hyperconnect.github.io/2026/12/22/teaching-app-spec-to-llm-without-figma-and-prd"
     ],
     "https://www.bok.or.kr/portal/bbs/P0000600/news.rss?menuNo=200072": [
       "https://www.bok.or.kr/portal/bbs/P0000600/view.do?nttId=95827&menuNo=200072",
@@ -1825,6 +1827,18 @@
         "title": "AI로 누구나 화면을 만드는 지금, 토스는 디자이너를 어떻게 뽑았을까",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qQ1p5Q0VjRmMyUUM1dktZbTg2Q2xMWWpxWDhZbXJoNnhhbFlGQlVheFJZdUpmaHl2SG5SNlpLOUpNa21NX2ZvVGFkbVFsZ3VOa3U5SFdZWnBzUQ?oc=5",
         "summary": ""
+      },
+      {
+        "source": "토스테크",
+        "title": "페이퍼 제로 #4: 스캐너에 올리면 끝, 버튼 한 번으로 OCR까지",
+        "link": "https://toss.tech/article/paper-zero-4",
+        "summary": "스캔한 서류를 사람이 찾아 업무 시스템에 올리던 일을, 시작 버튼 한 번이면 OCR 접수까지 이어지게 바꿨어요."
+      },
+      {
+        "source": "하이퍼커넥트",
+        "title": "PRD와 Figma 없이 LLM에게 앱 스펙을 가르치는 법",
+        "link": "https://hyperconnect.github.io/2026/12/22/teaching-app-spec-to-llm-without-figma-and-prd.html",
+        "summary": "LLM 에이전트를 도입해 신규 테스트 구현 속도를 3.44배 높였습니다. 완전한 디자인 문서와 기획서 없이도 LLM에게 앱 스펙을 전달하고 안전장치 (guardrail)를 만든 경험을 소개합니다."
       }
     ],
     "weekly-finance": []
