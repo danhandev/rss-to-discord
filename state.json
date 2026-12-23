@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38710",
-      "https://news.hada.io/topic?id=38712",
-      "https://news.hada.io/topic?id=38713",
-      "https://news.hada.io/topic?id=38714",
-      "https://news.hada.io/topic?id=38715",
       "https://news.hada.io/topic?id=38767",
       "https://news.hada.io/topic?id=38768",
       "https://news.hada.io/topic?id=38769",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39566",
       "https://news.hada.io/topic?id=39567",
       "https://news.hada.io/topic?id=39568",
-      "https://news.hada.io/topic?id=39569"
+      "https://news.hada.io/topic?id=39569",
+      "https://news.hada.io/topic?id=39577",
+      "https://news.hada.io/topic?id=39578",
+      "https://news.hada.io/topic?id=39579",
+      "https://news.hada.io/topic?id=39580",
+      "https://news.hada.io/topic?id=39581"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50831338",
-      "https://news.ycombinator.com/item?id=50831621",
-      "https://news.ycombinator.com/item?id=50831834",
-      "https://news.ycombinator.com/item?id=50831882",
-      "https://news.ycombinator.com/item?id=50832741",
       "https://news.ycombinator.com/item?id=50843521",
       "https://news.ycombinator.com/item?id=50843712",
       "https://news.ycombinator.com/item?id=50843876",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51022690",
       "https://news.ycombinator.com/item?id=51022703",
       "https://news.ycombinator.com/item?id=51022963",
-      "https://news.ycombinator.com/item?id=51023701"
+      "https://news.ycombinator.com/item?id=51023701",
+      "https://news.ycombinator.com/item?id=51023153",
+      "https://news.ycombinator.com/item?id=51025260",
+      "https://news.ycombinator.com/item?id=51025885",
+      "https://news.ycombinator.com/item?id=51026332",
+      "https://news.ycombinator.com/item?id=51027707"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1591,7 +1591,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE1EM3NKU3V4NWc1TFdqd3dNcWR2TVJ5Y1dmRmtzaEotUnJvQjlZVFdja2xIX2tiT25zOE1VZm9QLTdjaFZKLVQtSnVYVVE5N0RvTG1iZWNnS0pNUQ",
       "CBMiWkFVX3lxTE5sUENZWXN2ZFg4aUVFd0plaWZoYnV1ZnBqeHBEOHpsT0lNaGtjUGlLa2d2eHhvLUUwYnBZbnZER3hmci1DV3FnZmV5amRpSzdnZVA2Y0poalkxZw",
       "CBMiWkFVX3lxTE9oem9CcUFJQUo5clRyWFEwUkxTbWszUEFwYzBtWTZlWlpGS1dVSnAtRU05V29kVDRnaWdUTnNIOXlHMk9Kb3FEY3BsV1AyVldIcUxWUWhhRGpRQQ",
       "CBMiWkFVX3lxTE55TTFvYzkwRnExQW95Rzh2QVNZUmNabDhnSHRWb2pFenlWWHliMi1feVZMUHVYWmpITFhWVU5VOWVaUzdHeFhIOGRsZ1oydEM0aS01blJsTWlVZw",
@@ -1790,7 +1789,8 @@
       "CBMiWkFVX3lxTE9KMHVDYkRmT24wWU12WTRfRERMZkVhR0RrOVdaWUhublVXNWpMVXYxdkRIMkRvVG9iYjZmeDl5Q204cGJvd0xtSHlyaFgyQ1lKaXlNWmtlMWZidw",
       "CBMiWkFVX3lxTE5hcy1HOFU5VUl4cDBrdEk1ZUpzc2I3ek5EeVBLTWhIdFVYU2ZjXzNuRGZ4NThnT0Z6elZTT3ZjSTJKZzI1ckRGMUFWN1RIakRCX1dDdHB2S1R3UQ",
       "CBMiWkFVX3lxTE9obFpseFBxTVItOVI3c0NYV2FFbnVyZ1JUTGpGdFJDU1BfdzdiYllIQUJTQURMa3VrcFpZcV84LWN4TGZ4NmhZN2V2dXlzS3UyNjJEekFDN0tmZw",
-      "CBMiWkFVX3lxTE04b1E2MlliYURWLU93bHJWWXpBc0hkb1JvTDFCQUEzU05Gam5xVnZ5UGJNdVI2eC0tRTVZckxVZDRtTTR0NU1LNjhzeDRVcVdGalR2aEpSZF9sQQ"
+      "CBMiWkFVX3lxTE04b1E2MlliYURWLU93bHJWWXpBc0hkb1JvTDFCQUEzU05Gam5xVnZ5UGJNdVI2eC0tRTVZckxVZDRtTTR0NU1LNjhzeDRVcVdGalR2aEpSZF9sQQ",
+      "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ"
     ]
   },
   "pending": {
@@ -1883,6 +1883,12 @@
         "source": "요즘IT",
         "title": "정부가 키우는 ‘K-FDE’ 2만 명, 어떤 일을 할까?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04b1E2MlliYURWLU93bHJWWXpBc0hkb1JvTDFCQUEzU05Gam5xVnZ5UGJNdVI2eC0tRTVZckxVZDRtTTR0NU1LNjhzeDRVcVdGalR2aEpSZF9sQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "한국에서 AI 에이전트를 돌리려면 먼저 넘어야 하는 산 네 개",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ?oc=5",
         "summary": ""
       }
     ],
