@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38597",
-      "https://news.hada.io/topic?id=38598",
-      "https://news.hada.io/topic?id=38600",
-      "https://news.hada.io/topic?id=38601",
-      "https://news.hada.io/topic?id=38603",
       "https://news.hada.io/topic?id=38625",
       "https://news.hada.io/topic?id=38627",
       "https://news.hada.io/topic?id=38628",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39513",
       "https://news.hada.io/topic?id=39514",
       "https://news.hada.io/topic?id=39515",
-      "https://news.hada.io/topic?id=39516"
+      "https://news.hada.io/topic?id=39516",
+      "https://news.hada.io/topic?id=39511",
+      "https://news.hada.io/topic?id=39517",
+      "https://news.hada.io/topic?id=39518",
+      "https://news.hada.io/topic?id=39519",
+      "https://news.hada.io/topic?id=39520"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50802424",
-      "https://news.ycombinator.com/item?id=50803168",
-      "https://news.ycombinator.com/item?id=50803268",
-      "https://news.ycombinator.com/item?id=50803387",
-      "https://news.ycombinator.com/item?id=50805617",
       "https://news.ycombinator.com/item?id=50811208",
       "https://news.ycombinator.com/item?id=50811663",
       "https://news.ycombinator.com/item?id=50813095",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51006486",
       "https://news.ycombinator.com/item?id=51006911",
       "https://news.ycombinator.com/item?id=51008586",
-      "https://news.ycombinator.com/item?id=51009951"
+      "https://news.ycombinator.com/item?id=51009951",
+      "https://news.ycombinator.com/item?id=51012173",
+      "https://news.ycombinator.com/item?id=51012335",
+      "https://news.ycombinator.com/item?id=51012951",
+      "https://news.ycombinator.com/item?id=51013015",
+      "https://news.ycombinator.com/item?id=51013474"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -426,7 +426,8 @@
       "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
       "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
       "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
-      "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026"
+      "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+      "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026"
     ],
     "https://toss.tech/rss.xml": [
       "https://toss.tech/article/tues",
@@ -1588,7 +1589,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5XYi1GekpFX2pUWEx5aFNQVXZ0MzJfX0dxWE9VSU5QQWcwQ0tCUkhSSllMZmJQWkpVTXFjcnJKSy1GTEtOLWM4eTR2U2ZhWUswaTczdFhQSEtTZw",
       "CBMiWkFVX3lxTFAzcWdVMHF4TmVDNXNIU0ZtTkw2dTZCY3dkcjBMTFpEUmtOVnlFZUZyQ1l1OGNyV1YxY09xY3JiU1N3eUhqSUFYTkNWZFlnQmxoQUlLMTBDejkyQQ",
       "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ",
       "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ",
@@ -1787,7 +1787,8 @@
       "CBMiWkFVX3lxTFAtT1phaUJha2swaWM0Q3ljNTB0OWZiYVBxWlFhLTJZLXc4QkZuMXMxWFdHanhOUWlwelg5QlhCX0N1THZ1dXR5b182RnJKcjVKMHVlVy1rY1hOZw",
       "CBMiWkFVX3lxTE9lY1N2VFV1RWxjM2s1VFU0Y1BROVdjNVl1TmtGWjNmdlhVNWx6Ylo1YzdxdW54Z0ROWm5Mb0dIbGEzTmNRU1hQM3pXVWM0Q2N3NFIzdFo4NkRGQQ",
       "CBMiWkFVX3lxTE5HeE5YVTI2ZnhIMTZBVXZVUHZGYnhfUjc2eENscDRScEtCSTA0M29aUFNuWXRTRFJfZmg3OXNlSUFMdGNwMjBWU2g0OV9SUWpDRVY3TVJuTWl6dw",
-      "CBMiWkFVX3lxTE1qQ1p5Q0VjRmMyUUM1dktZbTg2Q2xMWWpxWDhZbXJoNnhhbFlGQlVheFJZdUpmaHl2SG5SNlpLOUpNa21NX2ZvVGFkbVFsZ3VOa3U5SFdZWnBzUQ"
+      "CBMiWkFVX3lxTE1qQ1p5Q0VjRmMyUUM1dktZbTg2Q2xMWWpxWDhZbXJoNnhhbFlGQlVheFJZdUpmaHl2SG5SNlpLOUpNa21NX2ZvVGFkbVFsZ3VOa3U5SFdZWnBzUQ",
+      "CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ"
     ]
   },
   "pending": {
@@ -1839,6 +1840,12 @@
         "title": "PRD와 Figma 없이 LLM에게 앱 스펙을 가르치는 법",
         "link": "https://hyperconnect.github.io/2026/12/22/teaching-app-spec-to-llm-without-figma-and-prd.html",
         "summary": "LLM 에이전트를 도입해 신규 테스트 구현 속도를 3.44배 높였습니다. 완전한 디자인 문서와 기획서 없이도 LLM에게 앱 스펙을 전달하고 안전장치 (guardrail)를 만든 경험을 소개합니다."
+      },
+      {
+        "source": "요즘IT",
+        "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ?oc=5",
+        "summary": ""
       }
     ],
     "weekly-finance": []
