@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38625",
-      "https://news.hada.io/topic?id=38627",
-      "https://news.hada.io/topic?id=38628",
-      "https://news.hada.io/topic?id=38629",
-      "https://news.hada.io/topic?id=38631",
       "https://news.hada.io/topic?id=38667",
       "https://news.hada.io/topic?id=38668",
       "https://news.hada.io/topic?id=38669",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39517",
       "https://news.hada.io/topic?id=39518",
       "https://news.hada.io/topic?id=39519",
-      "https://news.hada.io/topic?id=39520"
+      "https://news.hada.io/topic?id=39520",
+      "https://news.hada.io/topic?id=39541",
+      "https://news.hada.io/topic?id=39542",
+      "https://news.hada.io/topic?id=39545",
+      "https://news.hada.io/topic?id=39547",
+      "https://news.hada.io/topic?id=39548"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50811208",
-      "https://news.ycombinator.com/item?id=50811663",
-      "https://news.ycombinator.com/item?id=50813095",
-      "https://news.ycombinator.com/item?id=50813672",
-      "https://news.ycombinator.com/item?id=50814491",
       "https://news.ycombinator.com/item?id=50812260",
       "https://news.ycombinator.com/item?id=50814250",
       "https://news.ycombinator.com/item?id=50818064",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51012335",
       "https://news.ycombinator.com/item?id=51012951",
       "https://news.ycombinator.com/item?id=51013015",
-      "https://news.ycombinator.com/item?id=51013474"
+      "https://news.ycombinator.com/item?id=51013474",
+      "https://news.ycombinator.com/item?id=51016173",
+      "https://news.ycombinator.com/item?id=51016411",
+      "https://news.ycombinator.com/item?id=51017091",
+      "https://news.ycombinator.com/item?id=51017768",
+      "https://news.ycombinator.com/item?id=51018472"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -880,7 +880,9 @@
       "https://medium.com/p/ca60c01af1f1",
       "https://medium.com/p/31b360e38489",
       "https://medium.com/p/140fcdb302bc",
-      "https://medium.com/p/3c5a65539c4a"
+      "https://medium.com/p/3c5a65539c4a",
+      "https://medium.com/p/cb4d2d5d89dd",
+      "https://medium.com/p/65cbe4e46db2"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -1589,7 +1591,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTFAzcWdVMHF4TmVDNXNIU0ZtTkw2dTZCY3dkcjBMTFpEUmtOVnlFZUZyQ1l1OGNyV1YxY09xY3JiU1N3eUhqSUFYTkNWZFlnQmxoQUlLMTBDejkyQQ",
       "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ",
       "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ",
       "CBMiWkFVX3lxTE9uejRxVm81bFp1eWZCZjUyaVVFaHRZdUw0NU05bVhlOXlPUmp1akdyNVllNTJXb0ZFMTlwdVJrbjdKSUZSb0JmZEZ6NXlmVzd3MVI4a0c5OTZWUQ",
@@ -1788,7 +1789,8 @@
       "CBMiWkFVX3lxTE9lY1N2VFV1RWxjM2s1VFU0Y1BROVdjNVl1TmtGWjNmdlhVNWx6Ylo1YzdxdW54Z0ROWm5Mb0dIbGEzTmNRU1hQM3pXVWM0Q2N3NFIzdFo4NkRGQQ",
       "CBMiWkFVX3lxTE5HeE5YVTI2ZnhIMTZBVXZVUHZGYnhfUjc2eENscDRScEtCSTA0M29aUFNuWXRTRFJfZmg3OXNlSUFMdGNwMjBWU2g0OV9SUWpDRVY3TVJuTWl6dw",
       "CBMiWkFVX3lxTE1qQ1p5Q0VjRmMyUUM1dktZbTg2Q2xMWWpxWDhZbXJoNnhhbFlGQlVheFJZdUpmaHl2SG5SNlpLOUpNa21NX2ZvVGFkbVFsZ3VOa3U5SFdZWnBzUQ",
-      "CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ"
+      "CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ",
+      "CBMiWkFVX3lxTE9KMHVDYkRmT24wWU12WTRfRERMZkVhR0RrOVdaWUhublVXNWpMVXYxdkRIMkRvVG9iYjZmeDl5Q204cGJvd0xtSHlyaFgyQ1lKaXlNWmtlMWZidw"
     ]
   },
   "pending": {
@@ -1845,6 +1847,24 @@
         "source": "요즘IT",
         "title": "디자이너 없이 클로드 코드와 'Mobbin MCP'로 앱 고친 후기",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oSk9Lb0VwdnFuZUNhYWhGc1B4SG5IV2N4ZjU5MGlCTHZ4SDl0UnRaU0d4SjdxWHF5WGxZQXE3MXBXTDdpcG1remRQbFFNa1hMTHVzcUxESjhsQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "당근",
+        "title": "DNS 응답부터 도메인 만료까지, 당근의 도메인 모니터링 구축",
+        "link": "https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd?source=rss----4505f82a2dbd---4",
+        "summary": "안녕하세요. 당근 SRE팀 클라우드 파트에서 일하는 Bobae(보배, 추세빈)예요. 저는 당근과 당근페이의 AWS / GCP 인프라를 운영하면서, 서비스에 문제가 생기면 빠르게 알아차릴 수 있도록 모니터링도 함께 챙기고 있어요. 지난 여름 karrotmarket.com이 간헐적으로 조회되지 않는 장애가 있었어요. DNS 조회가 실패한다는 사실은 알았지만 DNS 위임 중단 상태인 clientHold가 원인임을 파악하기까지는 장애가 제보된 뒤 약 두 시간이 걸렸어요. 이를 계기로 도메인 응답 과…"
+      },
+      {
+        "source": "당근",
+        "title": "Why Isn’t Our Domain Resolving? Building DNS and RDAP Monitoring at Karrot",
+        "link": "https://medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2?source=rss----4505f82a2dbd---4",
+        "summary": "Hi, I’m Bobae, and I work on the Cloud sub-team of the SRE team at Karrot. I operate and manage the AWS and GCP infrastructure for Karrot and Karrot Pay, and I also look after the monitoring that helps us notice quickly when something goes wrong with our services. This past…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "OpenCode는 왜 Tauri 대신 Electron을 선택했나",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KMHVDYkRmT24wWU12WTRfRERMZkVhR0RrOVdaWUhublVXNWpMVXYxdkRIMkRvVG9iYjZmeDl5Q204cGJvd0xtSHlyaFgyQ1lKaXlNWmtlMWZidw?oc=5",
         "summary": ""
       }
     ],
