@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38906",
-      "https://news.hada.io/topic?id=38909",
-      "https://news.hada.io/topic?id=38910",
-      "https://news.hada.io/topic?id=38911",
-      "https://news.hada.io/topic?id=38912",
       "https://news.hada.io/topic?id=38966",
       "https://news.hada.io/topic?id=38967",
       "https://news.hada.io/topic?id=38968",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39636",
       "https://news.hada.io/topic?id=39642",
       "https://news.hada.io/topic?id=39643",
-      "https://news.hada.io/topic?id=39644"
+      "https://news.hada.io/topic?id=39644",
+      "https://news.hada.io/topic?id=39658",
+      "https://news.hada.io/topic?id=39659",
+      "https://news.hada.io/topic?id=39660",
+      "https://news.hada.io/topic?id=39661",
+      "https://news.hada.io/topic?id=39663"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50872798",
-      "https://news.ycombinator.com/item?id=50872883",
-      "https://news.ycombinator.com/item?id=50873078",
-      "https://news.ycombinator.com/item?id=50874752",
-      "https://news.ycombinator.com/item?id=50875995",
       "https://news.ycombinator.com/item?id=50880426",
       "https://news.ycombinator.com/item?id=50881180",
       "https://news.ycombinator.com/item?id=50882876",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51032936",
       "https://news.ycombinator.com/item?id=51040075",
       "https://news.ycombinator.com/item?id=51041924",
-      "https://news.ycombinator.com/item?id=51042083"
+      "https://news.ycombinator.com/item?id=51042083",
+      "https://news.ycombinator.com/item?id=51035762",
+      "https://news.ycombinator.com/item?id=51041097",
+      "https://news.ycombinator.com/item?id=51042528",
+      "https://news.ycombinator.com/item?id=51043148",
+      "https://news.ycombinator.com/item?id=51043296"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1436,7 +1436,8 @@
       "CBMiTEFVX3lxTE9PNm15YjFsRzhsYTE0QllMejhQNUprcWlKZzlHalFOM2E4QWhNdFRzZ3h6VDNuYjM2Wll1bVNQaXMzTXVxYmJ3MDZpR3k",
       "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA",
       "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ",
-      "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw"
+      "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw",
+      "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1939,6 +1940,12 @@
         "title": "How We Monitor and Optimize 50,000 Spark Applications a Day",
         "link": "https://medium.com/daangn/how-we-monitor-and-optimize-50-000-spark-applications-a-day-8d8cce79f2e7?source=rss----4505f82a2dbd---4",
         "summary": "Hi, I’m Rami from the Data Value Creation team at Karrot! Since joining the team, I’ve spent most of my time developing and operating DT (Data Transfer) Platform , which uses Apache Spark to move data from Karrot’s various services into BigQuery. As I added support for new data…"
+      },
+      {
+        "source": "우아한형제들",
+        "title": "지우지 않고 버리기: DocumentDB 롤링 컬렉션 적용기",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo?oc=5",
+        "summary": ""
       }
     ],
     "weekly-finance": []
