@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=38966",
-      "https://news.hada.io/topic?id=38967",
-      "https://news.hada.io/topic?id=38968",
-      "https://news.hada.io/topic?id=38969",
-      "https://news.hada.io/topic?id=38970",
       "https://news.hada.io/topic?id=38971",
       "https://news.hada.io/topic?id=38972",
       "https://news.hada.io/topic?id=38973",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39659",
       "https://news.hada.io/topic?id=39660",
       "https://news.hada.io/topic?id=39661",
-      "https://news.hada.io/topic?id=39663"
+      "https://news.hada.io/topic?id=39663",
+      "https://news.hada.io/topic?id=39677",
+      "https://news.hada.io/topic?id=39678",
+      "https://news.hada.io/topic?id=39679",
+      "https://news.hada.io/topic?id=39681",
+      "https://news.hada.io/topic?id=39682"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50880426",
-      "https://news.ycombinator.com/item?id=50881180",
-      "https://news.ycombinator.com/item?id=50882876",
-      "https://news.ycombinator.com/item?id=50883369",
-      "https://news.ycombinator.com/item?id=50883914",
       "https://news.ycombinator.com/item?id=50880229",
       "https://news.ycombinator.com/item?id=50883376",
       "https://news.ycombinator.com/item?id=50888073",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51041097",
       "https://news.ycombinator.com/item?id=51042528",
       "https://news.ycombinator.com/item?id=51043148",
-      "https://news.ycombinator.com/item?id=51043296"
+      "https://news.ycombinator.com/item?id=51043296",
+      "https://news.ycombinator.com/item?id=51045612",
+      "https://news.ycombinator.com/item?id=51045657",
+      "https://news.ycombinator.com/item?id=51046210",
+      "https://news.ycombinator.com/item?id=51046440",
+      "https://news.ycombinator.com/item?id=51048515"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1599,7 +1599,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5sUENZWXN2ZFg4aUVFd0plaWZoYnV1ZnBqeHBEOHpsT0lNaGtjUGlLa2d2eHhvLUUwYnBZbnZER3hmci1DV3FnZmV5amRpSzdnZVA2Y0poalkxZw",
       "CBMiWkFVX3lxTE9oem9CcUFJQUo5clRyWFEwUkxTbWszUEFwYzBtWTZlWlpGS1dVSnAtRU05V29kVDRnaWdUTnNIOXlHMk9Kb3FEY3BsV1AyVldIcUxWUWhhRGpRQQ",
       "CBMiWkFVX3lxTE55TTFvYzkwRnExQW95Rzh2QVNZUmNabDhnSHRWb2pFenlWWHliMi1feVZMUHVYWmpITFhWVU5VOWVaUzdHeFhIOGRsZ1oydEM0aS01blJsTWlVZw",
       "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
@@ -1798,7 +1797,8 @@
       "CBMiWkFVX3lxTE5hcy1HOFU5VUl4cDBrdEk1ZUpzc2I3ek5EeVBLTWhIdFVYU2ZjXzNuRGZ4NThnT0Z6elZTT3ZjSTJKZzI1ckRGMUFWN1RIakRCX1dDdHB2S1R3UQ",
       "CBMiWkFVX3lxTE9obFpseFBxTVItOVI3c0NYV2FFbnVyZ1JUTGpGdFJDU1BfdzdiYllIQUJTQURMa3VrcFpZcV84LWN4TGZ4NmhZN2V2dXlzS3UyNjJEekFDN0tmZw",
       "CBMiWkFVX3lxTE04b1E2MlliYURWLU93bHJWWXpBc0hkb1JvTDFCQUEzU05Gam5xVnZ5UGJNdVI2eC0tRTVZckxVZDRtTTR0NU1LNjhzeDRVcVdGalR2aEpSZF9sQQ",
-      "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ"
+      "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ",
+      "CBMiWkFVX3lxTE9USThyeWwzTUZ1LXFVTmxNVk9taWJaRUpwQ05DU0JZNHVVVDlvcTZIVFRKdExZT2NjUEpmcC1EWTA4OEVaYXFLYnRvT20yTTJMcFdSR19jMC1Idw"
     ]
   },
   "pending": {
@@ -1945,6 +1945,12 @@
         "source": "우아한형제들",
         "title": "지우지 않고 버리기: DocumentDB 롤링 컬렉션 적용기",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "공공 SI 표준정의서, 이제는 클로드 코드에게 줍니다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9USThyeWwzTUZ1LXFVTmxNVk9taWJaRUpwQ05DU0JZNHVVVDlvcTZIVFRKdExZT2NjUEpmcC1EWTA4OEVaYXFLYnRvT20yTTJMcFdSR19jMC1Idw?oc=5",
         "summary": ""
       }
     ],
