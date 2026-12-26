@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39147",
-      "https://news.hada.io/topic?id=39148",
-      "https://news.hada.io/topic?id=39149",
-      "https://news.hada.io/topic?id=39150",
-      "https://news.hada.io/topic?id=39152",
       "https://news.hada.io/topic?id=39156",
       "https://news.hada.io/topic?id=39157",
       "https://news.hada.io/topic?id=39159",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39746",
       "https://news.hada.io/topic?id=39747",
       "https://news.hada.io/topic?id=39748",
-      "https://news.hada.io/topic?id=39749"
+      "https://news.hada.io/topic?id=39749",
+      "https://news.hada.io/topic?id=39751",
+      "https://news.hada.io/topic?id=39752",
+      "https://news.hada.io/topic?id=39753",
+      "https://news.hada.io/topic?id=39754",
+      "https://news.hada.io/topic?id=39755"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50926931",
-      "https://news.ycombinator.com/item?id=50927560",
-      "https://news.ycombinator.com/item?id=50927814",
-      "https://news.ycombinator.com/item?id=50927980",
-      "https://news.ycombinator.com/item?id=50928210",
       "https://news.ycombinator.com/item?id=50923985",
       "https://news.ycombinator.com/item?id=50925121",
       "https://news.ycombinator.com/item?id=50925648",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51061881",
       "https://news.ycombinator.com/item?id=51062125",
       "https://news.ycombinator.com/item?id=51062162",
-      "https://news.ycombinator.com/item?id=51062875"
+      "https://news.ycombinator.com/item?id=51062875",
+      "https://news.ycombinator.com/item?id=51059804",
+      "https://news.ycombinator.com/item?id=51060641",
+      "https://news.ycombinator.com/item?id=51061402",
+      "https://news.ycombinator.com/item?id=51061657",
+      "https://news.ycombinator.com/item?id=51063954"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1599,7 +1599,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
       "CBMiWkFVX3lxTE80VmluTkpnSHZNbms2aENYbnVfYzdpSG1BXzJBc3dnSlYtbDZDNmYxYlloV09sZTlTckJCcXc1QTZMbGE5dmZoX3RzWVRVQzlFLXNLeWVIZ0pHUQ",
       "CBMiWkFVX3lxTE1yRDlmdS1JdmJCT2NjM21zOHl1RXd6dVhoLXgxV3hpLUFHOVV4UHBNN1M3U1AwRmhUbWlDUEJudlk3dEFCOC1uQzVsYmpVTzVRZEdldUlaSHd6QQ",
       "CBMiWkFVX3lxTE1Vbm9tTjIzbGpRZmZJZlNmXzNZaGlDbnNHMUkyNUVnUXZ4MFJudm00cWNfaXVLQ21pRjU2ekR1SDdJRWpxdUREYm1UM2ZpcG9hV3VIUDRRRXIxQQ",
@@ -1798,7 +1797,8 @@
       "CBMiWkFVX3lxTFBBX3BoWmNvZ09aTUNCeHE0RGVDX29wY09uYUVYdHk1bnRpdjhVbmVSWVZvRVBjUkE5dHV1UzFHMWdxbGpEbDY2WWV2LUh1UUlBSE9JazJMd3ZGQQ",
       "CBMiWkFVX3lxTE9USThyeWwzTUZ1LXFVTmxNVk9taWJaRUpwQ05DU0JZNHVVVDlvcTZIVFRKdExZT2NjUEpmcC1EWTA4OEVaYXFLYnRvT20yTTJMcFdSR19jMC1Idw",
       "CBMiWkFVX3lxTFA0aXRpaUJKX3oyOXdDaXVVRGlCeTVPclNZeVpJZ2NFajFRcXNLYjlvMGhoRUVLVkpKTlVWMlJwOEZBZFJYN2tGSnhyeGU0Z1RrMjdzT2UxMWFudw",
-      "CBMiWkFVX3lxTE4xSW4yZ0dEaDVaSXRPVU1VdXFieGVwMkd4bFBoR2pBM0FVVF9ZLXJCdkM3bGRqZVVZbzBLVUdWcW8zN2JFQ0dpOGRvZkVHU1c2cWhnQWxISmZodw"
+      "CBMiWkFVX3lxTE4xSW4yZ0dEaDVaSXRPVU1VdXFieGVwMkd4bFBoR2pBM0FVVF9ZLXJCdkM3bGRqZVVZbzBLVUdWcW8zN2JFQ0dpOGRvZkVHU1c2cWhnQWxISmZodw",
+      "CBMiWkFVX3lxTE5CckZmTXNYblB2M3NDZTV2NTRYMEpINUdMdVcyMVZITTgzRjZ3bmc0ZGlZR0RiZHFFOFVWcHVkOE92Q2NiMUdmRk51MFJ5Vk9sdWZ6WTl0NUo1UQ"
     ]
   },
   "pending": {
@@ -1963,6 +1963,12 @@
         "source": "요즘IT",
         "title": "실제 카드를 재서 그리는 스켈레톤, skullet 도입기",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSW4yZ0dEaDVaSXRPVU1VdXFieGVwMkd4bFBoR2pBM0FVVF9ZLXJCdkM3bGRqZVVZbzBLVUdWcW8zN2JFQ0dpOGRvZkVHU1c2cWhnQWxISmZodw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "설치 수 1위 스킬도, '안전' 판정을 받은 스킬도 악성 코드였다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CckZmTXNYblB2M3NDZTV2NTRYMEpINUdMdVcyMVZITTgzRjZ3bmc0ZGlZR0RiZHFFOFVWcHVkOE92Q2NiMUdmRk51MFJ5Vk9sdWZ6WTl0NUo1UQ?oc=5",
         "summary": ""
       }
     ],
