@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39196",
-      "https://news.hada.io/topic?id=39197",
-      "https://news.hada.io/topic?id=39198",
-      "https://news.hada.io/topic?id=39199",
-      "https://news.hada.io/topic?id=39200",
       "https://news.hada.io/topic?id=39216",
       "https://news.hada.io/topic?id=39217",
       "https://news.hada.io/topic?id=39218",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39799",
       "https://news.hada.io/topic?id=39801",
       "https://news.hada.io/topic?id=39802",
-      "https://news.hada.io/topic?id=39803"
+      "https://news.hada.io/topic?id=39803",
+      "https://news.hada.io/topic?id=39815",
+      "https://news.hada.io/topic?id=39816",
+      "https://news.hada.io/topic?id=39817",
+      "https://news.hada.io/topic?id=39818",
+      "https://news.hada.io/topic?id=39819"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50936177",
-      "https://news.ycombinator.com/item?id=50936183",
-      "https://news.ycombinator.com/item?id=50936753",
-      "https://news.ycombinator.com/item?id=50940786",
-      "https://news.ycombinator.com/item?id=50942178",
       "https://news.ycombinator.com/item?id=50945268",
       "https://news.ycombinator.com/item?id=50945279",
       "https://news.ycombinator.com/item?id=50947153",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51073598",
       "https://news.ycombinator.com/item?id=51073734",
       "https://news.ycombinator.com/item?id=51074534",
-      "https://news.ycombinator.com/item?id=51074546"
+      "https://news.ycombinator.com/item?id=51074546",
+      "https://news.ycombinator.com/item?id=51074580",
+      "https://news.ycombinator.com/item?id=51075712",
+      "https://news.ycombinator.com/item?id=51075782",
+      "https://news.ycombinator.com/item?id=51076855",
+      "https://news.ycombinator.com/item?id=51077249"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1599,7 +1599,6 @@
       "https://tech.socar.kr/mobile/2026/12/08/interactive-live-activity"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMiWkFVX3lxTE1yRDlmdS1JdmJCT2NjM21zOHl1RXd6dVhoLXgxV3hpLUFHOVV4UHBNN1M3U1AwRmhUbWlDUEJudlk3dEFCOC1uQzVsYmpVTzVRZEdldUlaSHd6QQ",
       "CBMiWkFVX3lxTE1Vbm9tTjIzbGpRZmZJZlNmXzNZaGlDbnNHMUkyNUVnUXZ4MFJudm00cWNfaXVLQ21pRjU2ekR1SDdJRWpxdUREYm1UM2ZpcG9hV3VIUDRRRXIxQQ",
       "CBMidkFVX3lxTFBtY1phVWl5RldmNVo1UTlDM2dvZzlRdzBPaXJpNE1pUTBYd2wzcTBEMFJJWlh6eUVPWXBWejFHRVVfYmNVM0l0VURMaWpFZjVwcm8ta0dtWGZxUHNoY3Rna3dNRUw0TTRJVHdOLWltdW9ibkxlNWc",
       "CBMidkFVX3lxTE5nTDJfSWhpd3VKQzFkYzJCWXFWMjdjeUVKblUyZDVWRlZ6dFRyZkx2bWdBMjJtX21VRXZ4d09pZkJyTThXVkR1OUt3R3pkTEFzeWl5Yjhscm5vUVZRYlFYQjdCZHNpSE5zbXRRekQ0TzFXRE5fUkE",
@@ -1798,7 +1797,8 @@
       "CBMiWkFVX3lxTFA0aXRpaUJKX3oyOXdDaXVVRGlCeTVPclNZeVpJZ2NFajFRcXNLYjlvMGhoRUVLVkpKTlVWMlJwOEZBZFJYN2tGSnhyeGU0Z1RrMjdzT2UxMWFudw",
       "CBMiWkFVX3lxTE4xSW4yZ0dEaDVaSXRPVU1VdXFieGVwMkd4bFBoR2pBM0FVVF9ZLXJCdkM3bGRqZVVZbzBLVUdWcW8zN2JFQ0dpOGRvZkVHU1c2cWhnQWxISmZodw",
       "CBMiWkFVX3lxTE5CckZmTXNYblB2M3NDZTV2NTRYMEpINUdMdVcyMVZITTgzRjZ3bmc0ZGlZR0RiZHFFOFVWcHVkOE92Q2NiMUdmRk51MFJ5Vk9sdWZ6WTl0NUo1UQ",
-      "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw"
+      "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
+      "CBMiWkFVX3lxTE5scHlVQXF5YnR3ZDVaa3Q0Vm55UkhJUjNMby1vWDl2dTh1V1puR3pMazFLRUpUYUY2Nk4tYjFERjBxdk1BS3JiNWg5RzhSbVNhUGdQRElGOVJxdw"
     ]
   },
   "pending": {
@@ -1975,6 +1975,12 @@
         "source": "요즘IT",
         "title": "AI가 읽는 디자인 시스템에 필요한 것",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "이케아는 AI 시대 오프라인 UX를 어떻게 실험할까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5scHlVQXF5YnR3ZDVaa3Q0Vm55UkhJUjNMby1vWDl2dTh1V1puR3pMazFLRUpUYUY2Nk4tYjFERjBxdk1BS3JiNWg5RzhSbVNhUGdQRElGOVJxdw?oc=5",
         "summary": ""
       }
     ],
