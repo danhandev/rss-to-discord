@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39260",
-      "https://news.hada.io/topic?id=39261",
-      "https://news.hada.io/topic?id=39262",
-      "https://news.hada.io/topic?id=39263",
-      "https://news.hada.io/topic?id=39264",
       "https://news.hada.io/topic?id=39289",
       "https://news.hada.io/topic?id=39290",
       "https://news.hada.io/topic?id=39291",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39869",
       "https://news.hada.io/topic?id=39870",
       "https://news.hada.io/topic?id=39871",
-      "https://news.hada.io/topic?id=39872"
+      "https://news.hada.io/topic?id=39872",
+      "https://news.hada.io/topic?id=39894",
+      "https://news.hada.io/topic?id=39895",
+      "https://news.hada.io/topic?id=39896",
+      "https://news.hada.io/topic?id=39897",
+      "https://news.hada.io/topic?id=39898"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50957204",
-      "https://news.ycombinator.com/item?id=50957517",
-      "https://news.ycombinator.com/item?id=50957790",
-      "https://news.ycombinator.com/item?id=50957839",
-      "https://news.ycombinator.com/item?id=50958822",
       "https://news.ycombinator.com/item?id=50956647",
       "https://news.ycombinator.com/item?id=50957123",
       "https://news.ycombinator.com/item?id=50960211",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51085572",
       "https://news.ycombinator.com/item?id=51086611",
       "https://news.ycombinator.com/item?id=51086663",
-      "https://news.ycombinator.com/item?id=51087429"
+      "https://news.ycombinator.com/item?id=51087429",
+      "https://news.ycombinator.com/item?id=51093131",
+      "https://news.ycombinator.com/item?id=51093501",
+      "https://news.ycombinator.com/item?id=51093837",
+      "https://news.ycombinator.com/item?id=51093851",
+      "https://news.ycombinator.com/item?id=51093899"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1601,7 +1601,6 @@
       "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTFBtY1phVWl5RldmNVo1UTlDM2dvZzlRdzBPaXJpNE1pUTBYd2wzcTBEMFJJWlh6eUVPWXBWejFHRVVfYmNVM0l0VURMaWpFZjVwcm8ta0dtWGZxUHNoY3Rna3dNRUw0TTRJVHdOLWltdW9ibkxlNWc",
       "CBMidkFVX3lxTE5nTDJfSWhpd3VKQzFkYzJCWXFWMjdjeUVKblUyZDVWRlZ6dFRyZkx2bWdBMjJtX21VRXZ4d09pZkJyTThXVkR1OUt3R3pkTEFzeWl5Yjhscm5vUVZRYlFYQjdCZHNpSE5zbXRRekQ0TzFXRE5fUkE",
       "CBMidkFVX3lxTFA4TEl4SWRhblZyUFd1T2FUcnZiemdQSnM1YmlvYnJuWnRxMFoyNGp6RklpRHAyWXhJX0MxdUhWbXlwbnd6WHBZZVVtN3Z0RWN1WWEyUFJIREVaYlhseGNwaHF1TEVza2NMRFlKcm80Q0dCTHdRTlE",
       "CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc",
@@ -1800,7 +1799,8 @@
       "CBMiWkFVX3lxTE5CckZmTXNYblB2M3NDZTV2NTRYMEpINUdMdVcyMVZITTgzRjZ3bmc0ZGlZR0RiZHFFOFVWcHVkOE92Q2NiMUdmRk51MFJ5Vk9sdWZ6WTl0NUo1UQ",
       "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
       "CBMiWkFVX3lxTE5scHlVQXF5YnR3ZDVaa3Q0Vm55UkhJUjNMby1vWDl2dTh1V1puR3pMazFLRUpUYUY2Nk4tYjFERjBxdk1BS3JiNWg5RzhSbVNhUGdQRElGOVJxdw",
-      "CBMiWkFVX3lxTE50U1VYQmM0anFDQThLWk9vQzN5amU1bVZPTVNqVlpxS3Fyc2NSMkdlbXlxeE9rWnE5MkwzWHptZ1dFLUpUb1YyeHFpSURIT2JrLU1jVGVlMUFSQQ"
+      "CBMiWkFVX3lxTE50U1VYQmM0anFDQThLWk9vQzN5amU1bVZPTVNqVlpxS3Fyc2NSMkdlbXlxeE9rWnE5MkwzWHptZ1dFLUpUb1YyeHFpSURIT2JrLU1jVGVlMUFSQQ",
+      "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ"
     ]
   },
   "pending": {
@@ -1809,6 +1809,12 @@
         "source": "요즘IT",
         "title": "한국 출시 전부터 써본 Muse, 맡긴 일과 못 맡긴 일",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50U1VYQmM0anFDQThLWk9vQzN5amU1bVZPTVNqVlpxS3Fyc2NSMkdlbXlxeE9rWnE5MkwzWHptZ1dFLUpUb1YyeHFpSURIT2JrLU1jVGVlMUFSQQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "데이터 시각화 101: 2직관적인 데이터 시각화 만들기",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ?oc=5",
         "summary": ""
       }
     ],
