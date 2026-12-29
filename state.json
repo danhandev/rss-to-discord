@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39289",
-      "https://news.hada.io/topic?id=39290",
-      "https://news.hada.io/topic?id=39291",
-      "https://news.hada.io/topic?id=39292",
-      "https://news.hada.io/topic?id=39294",
       "https://news.hada.io/topic?id=39297",
       "https://news.hada.io/topic?id=39298",
       "https://news.hada.io/topic?id=39299",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39895",
       "https://news.hada.io/topic?id=39896",
       "https://news.hada.io/topic?id=39897",
-      "https://news.hada.io/topic?id=39898"
+      "https://news.hada.io/topic?id=39898",
+      "https://news.hada.io/topic?id=39925",
+      "https://news.hada.io/topic?id=39926",
+      "https://news.hada.io/topic?id=39927",
+      "https://news.hada.io/topic?id=39928",
+      "https://news.hada.io/topic?id=39932"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50956647",
-      "https://news.ycombinator.com/item?id=50957123",
-      "https://news.ycombinator.com/item?id=50960211",
-      "https://news.ycombinator.com/item?id=50960304",
-      "https://news.ycombinator.com/item?id=50960937",
       "https://news.ycombinator.com/item?id=50951802",
       "https://news.ycombinator.com/item?id=50956530",
       "https://news.ycombinator.com/item?id=50961089",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51093501",
       "https://news.ycombinator.com/item?id=51093837",
       "https://news.ycombinator.com/item?id=51093851",
-      "https://news.ycombinator.com/item?id=51093899"
+      "https://news.ycombinator.com/item?id=51093899",
+      "https://news.ycombinator.com/item?id=51095312",
+      "https://news.ycombinator.com/item?id=51097400",
+      "https://news.ycombinator.com/item?id=51097445",
+      "https://news.ycombinator.com/item?id=51097527",
+      "https://news.ycombinator.com/item?id=51098769"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1438,7 +1438,8 @@
       "CBMiS0FVX3lxTE50bENIOTZOX1VQSkpheG9DMG1XbHdNX09PRWN2OGo2bFQtcERkbVBHSmhCZzQ4MVk5VUh2SWc4a1JUTWl5RkY3VFhwOA",
       "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ",
       "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw",
-      "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo"
+      "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo",
+      "CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1601,8 +1602,6 @@
       "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE5nTDJfSWhpd3VKQzFkYzJCWXFWMjdjeUVKblUyZDVWRlZ6dFRyZkx2bWdBMjJtX21VRXZ4d09pZkJyTThXVkR1OUt3R3pkTEFzeWl5Yjhscm5vUVZRYlFYQjdCZHNpSE5zbXRRekQ0TzFXRE5fUkE",
-      "CBMidkFVX3lxTFA4TEl4SWRhblZyUFd1T2FUcnZiemdQSnM1YmlvYnJuWnRxMFoyNGp6RklpRHAyWXhJX0MxdUhWbXlwbnd6WHBZZVVtN3Z0RWN1WWEyUFJIREVaYlhseGNwaHF1TEVza2NMRFlKcm80Q0dCTHdRTlE",
       "CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc",
       "CBMidkFVX3lxTE5SSkltd3daZ2U5ZU9IYTBSaDlNdU9yZ3F0VWlEUTVCbnU5ZFg1ZGI2eENDLXY4ZXpVRnlEUWJZZkQyUllKS0tJYVF6NXViVHdHLTJmRzdwYWRETG1tNWIwRDAzbUJBSjFVM3hnY004LUV4VTBZYmc",
       "CBMidkFVX3lxTE1YQjN3R0RCeFVvN2tDbFVCc0RmTEU3SGEwWVgxX2xld1liRENEM1FYcWZ4Nk1sUEkxWExReHloVG4tQUdpSlN6TklKcG9zTEFrbUxrbGxoRW80ZjhFdmxnVkFUVGp5bUg0QklrNWROclF1a0JYMmc",
@@ -1800,7 +1799,9 @@
       "CBMiWkFVX3lxTE5aQlNqRDRJZzNRcjhnSW1EQ0ZaOW4zSlJhdVZYeV9obHNMX3M4bHRKc2xTSTZmWHBPcXkxbk53emlWZ1JQV1FyalRuYjRwR0F6a08tX3BFbWVydw",
       "CBMiWkFVX3lxTE5scHlVQXF5YnR3ZDVaa3Q0Vm55UkhJUjNMby1vWDl2dTh1V1puR3pMazFLRUpUYUY2Nk4tYjFERjBxdk1BS3JiNWg5RzhSbVNhUGdQRElGOVJxdw",
       "CBMiWkFVX3lxTE50U1VYQmM0anFDQThLWk9vQzN5amU1bVZPTVNqVlpxS3Fyc2NSMkdlbXlxeE9rWnE5MkwzWHptZ1dFLUpUb1YyeHFpSURIT2JrLU1jVGVlMUFSQQ",
-      "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ"
+      "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ",
+      "CBMiWkFVX3lxTE10ZTgzWXFrblNHY1dUN2FST2FVS01VMG5iSzY0TGRXaWVMSXI1eENrYUY1aEo0RGQxUE81M0s3VXlwRy1XUEhsMTYzcnF2aHpYMjJJaFlqV3YzUQ",
+      "CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw"
     ]
   },
   "pending": {
@@ -1815,6 +1816,24 @@
         "source": "요즘IT",
         "title": "데이터 시각화 101: 2직관적인 데이터 시각화 만들기",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "iOS Networking and Testing",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "Spring Boot와 Redis로 캐싱 구현하기",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10ZTgzWXFrblNHY1dUN2FST2FVS01VMG5iSzY0TGRXaWVMSXI1eENrYUY1aEo0RGQxUE81M0s3VXlwRy1XUEhsMTYzcnF2aHpYMjJJaFlqV3YzUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "AI 에이전트의 '완료' 보고를 믿지 않게 된 70일",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw?oc=5",
         "summary": ""
       }
     ],
