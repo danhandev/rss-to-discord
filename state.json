@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39321",
-      "https://news.hada.io/topic?id=39322",
-      "https://news.hada.io/topic?id=39323",
-      "https://news.hada.io/topic?id=39324",
-      "https://news.hada.io/topic?id=39325",
       "https://news.hada.io/topic?id=39331",
       "https://news.hada.io/topic?id=39332",
       "https://news.hada.io/topic?id=39333",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39961",
       "https://news.hada.io/topic?id=39962",
       "https://news.hada.io/topic?id=39963",
-      "https://news.hada.io/topic?id=39965"
+      "https://news.hada.io/topic?id=39965",
+      "https://news.hada.io/topic?id=39979",
+      "https://news.hada.io/topic?id=39980",
+      "https://news.hada.io/topic?id=39981",
+      "https://news.hada.io/topic?id=39983",
+      "https://news.hada.io/topic?id=39984"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50965782",
-      "https://news.ycombinator.com/item?id=50967977",
-      "https://news.ycombinator.com/item?id=50968279",
-      "https://news.ycombinator.com/item?id=50968353",
-      "https://news.ycombinator.com/item?id=50968901",
       "https://news.ycombinator.com/item?id=50955613",
       "https://news.ycombinator.com/item?id=50961166",
       "https://news.ycombinator.com/item?id=50965110",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51108394",
       "https://news.ycombinator.com/item?id=51109070",
       "https://news.ycombinator.com/item?id=51109304",
-      "https://news.ycombinator.com/item?id=51109767"
+      "https://news.ycombinator.com/item?id=51109767",
+      "https://news.ycombinator.com/item?id=51108351",
+      "https://news.ycombinator.com/item?id=51110347",
+      "https://news.ycombinator.com/item?id=51110905",
+      "https://news.ycombinator.com/item?id=51111927",
+      "https://news.ycombinator.com/item?id=51112813"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -851,7 +851,8 @@
       "https://techblog.lycorp.co.jp/ko/defcon-ctf-2026-finals",
       "https://techblog.lycorp.co.jp/ko/external-guardrails-for-ai-security",
       "https://techblog.lycorp.co.jp/ko/similar-text-filter-minhash-knn",
-      "https://techblog.lycorp.co.jp/ko/line-ai-evangelists"
+      "https://techblog.lycorp.co.jp/ko/line-ai-evangelists",
+      "https://techblog.lycorp.co.jp/ko/medallion-qa-test-data"
     ],
     "https://medium.com/feed/daangn": [
       "https://medium.com/p/0bc268f819c7",
@@ -1835,6 +1836,12 @@
         "title": "AI 에이전트의 '완료' 보고를 믿지 않게 된 70일",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw?oc=5",
         "summary": ""
+      },
+      {
+        "source": "LINE",
+        "title": "Medallion 아키텍처로 QA 데이터 파이프라인 만들기: 알림과 대시보드로 살펴보는 데이터 재사용",
+        "link": "https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
+        "summary": "들어가며안녕하세요. LINE Plus의 김유빈입니다. LINE 클라이언트 iOS의 DevOps 업무를 담당해 왔고, 지금은 플랫폼 QA를 위한 공통 파이프라인 환경을 구축하고 있습..."
       }
     ],
     "weekly-finance": []
