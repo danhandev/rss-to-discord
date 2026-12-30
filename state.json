@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39331",
-      "https://news.hada.io/topic?id=39332",
-      "https://news.hada.io/topic?id=39333",
-      "https://news.hada.io/topic?id=39334",
-      "https://news.hada.io/topic?id=39335",
       "https://news.hada.io/topic?id=39340",
       "https://news.hada.io/topic?id=39341",
       "https://news.hada.io/topic?id=39342",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=39980",
       "https://news.hada.io/topic?id=39981",
       "https://news.hada.io/topic?id=39983",
-      "https://news.hada.io/topic?id=39984"
+      "https://news.hada.io/topic?id=39984",
+      "https://news.hada.io/topic?id=40000",
+      "https://news.hada.io/topic?id=40001",
+      "https://news.hada.io/topic?id=40002",
+      "https://news.hada.io/topic?id=40006",
+      "https://news.hada.io/topic?id=40007"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50955613",
-      "https://news.ycombinator.com/item?id=50961166",
-      "https://news.ycombinator.com/item?id=50965110",
-      "https://news.ycombinator.com/item?id=50971112",
-      "https://news.ycombinator.com/item?id=50972693",
       "https://news.ycombinator.com/item?id=50951469",
       "https://news.ycombinator.com/item?id=50958165",
       "https://news.ycombinator.com/item?id=50969462",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51110347",
       "https://news.ycombinator.com/item?id=51110905",
       "https://news.ycombinator.com/item?id=51111927",
-      "https://news.ycombinator.com/item?id=51112813"
+      "https://news.ycombinator.com/item?id=51112813",
+      "https://news.ycombinator.com/item?id=51106581",
+      "https://news.ycombinator.com/item?id=51114459",
+      "https://news.ycombinator.com/item?id=51115249",
+      "https://news.ycombinator.com/item?id=51115843",
+      "https://news.ycombinator.com/item?id=51117176"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -891,7 +891,9 @@
       "https://medium.com/p/56851bab985a",
       "https://medium.com/p/e83cc2f9a32e",
       "https://medium.com/p/16ecf72037a4",
-      "https://medium.com/p/8d8cce79f2e7"
+      "https://medium.com/p/8d8cce79f2e7",
+      "https://medium.com/p/e16cd7abe752",
+      "https://medium.com/p/9f75b8105a8c"
     ],
     "https://medium.com/feed/coupang-engineering": [
       "https://medium.com/p/7d997644d14",
@@ -1440,7 +1442,8 @@
       "CBMiTEFVX3lxTE84MWJac0NHUzVBU2c5RXc5aDVpRFpjTVJTZnYwU3VKVVNibGR2RmlxeFFWYXVROVdITGphZ21BakhzejJrT1F1N015ejQ",
       "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw",
       "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo",
-      "CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ"
+      "CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ",
+      "CBMiS0FVX3lxTE5heWpOQ2pXRjBYVk11TEZ3ZnRERGRTNjJuNm1hTVctNjdJR2swcEFERUF2NGVXOFZjcTU4NzRDTXN3eDdDRXJ5RW5abw"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1603,9 +1606,6 @@
       "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE1ieUJENkxBbmpKWW13QVpjTVdWUUo1T0tsZzBwcmZzT0FJQVVEZWhoODFkRW5QNVA0R281WG10U2M3bXczSkM1aEg5Rmd5WVpxYmdkRTJ4Z0dOSUJDcWZSXzFZZENybDRLd2RnZW9lbnQzWjhnemc",
-      "CBMidkFVX3lxTE5SSkltd3daZ2U5ZU9IYTBSaDlNdU9yZ3F0VWlEUTVCbnU5ZFg1ZGI2eENDLXY4ZXpVRnlEUWJZZkQyUllKS0tJYVF6NXViVHdHLTJmRzdwYWRETG1tNWIwRDAzbUJBSjFVM3hnY004LUV4VTBZYmc",
-      "CBMidkFVX3lxTE1YQjN3R0RCeFVvN2tDbFVCc0RmTEU3SGEwWVgxX2xld1liRENEM1FYcWZ4Nk1sUEkxWExReHloVG4tQUdpSlN6TklKcG9zTEFrbUxrbGxoRW80ZjhFdmxnVkFUVGp5bUg0QklrNWROclF1a0JYMmc",
       "CBMidkFVX3lxTFBqLVNJUU9iT0JueHVONmJkNVZmbWxKX3NVdjZjVVFpM1p0ZmppZnFDZDh1bl94V2ZNeUMtRk5rcjBhOFNKV3BfbnBoelZfcExONzYtSUdYdmV6QWQ2SzNsSXVvR0RvVDZtS09kaHBqMEExbHpYdFE",
       "CBMidkFVX3lxTE94NzhSLV9UYmFyRzFucmNyTFZuOENOdjlkV083azI4NlJEN2xTZTk3Rm1uV0REOEtqQjNieU9sLS1JblV2MTZaMEV1MW5jVl83N05jWlVUTlFKRjhmdks2aTlXN09PWUcxcTJiWlJ6UUhWUmZhUmc",
       "CBMidkFVX3lxTE1DSjExcDlVUjFaSGFjYmZLU2xHcXdaU2M2WDNOX1ZHdno1SjJMQmtMeHRSYkRnQUROeDk5dVh2cUNUMHhuVkM2WHVkWjBFcGZUN0FZYW9zMXUwWnA3UzFrU2JkNS1JRFpmMFNYNktRNzhRb3VqNlE",
@@ -1802,7 +1802,10 @@
       "CBMiWkFVX3lxTE50U1VYQmM0anFDQThLWk9vQzN5amU1bVZPTVNqVlpxS3Fyc2NSMkdlbXlxeE9rWnE5MkwzWHptZ1dFLUpUb1YyeHFpSURIT2JrLU1jVGVlMUFSQQ",
       "CBMiWkFVX3lxTE9SRER3a2RPcmstSnAtUU8wV0VGc1VYRFRpNy1US1Atcm5NRHhiTHdOUU0teV9NVEY5TmJOSTNpWGhVbDBfakkxTF9YZ1hyMDN0MEo3S2R6NktwUQ",
       "CBMiWkFVX3lxTE10ZTgzWXFrblNHY1dUN2FST2FVS01VMG5iSzY0TGRXaWVMSXI1eENrYUY1aEo0RGQxUE81M0s3VXlwRy1XUEhsMTYzcnF2aHpYMjJJaFlqV3YzUQ",
-      "CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw"
+      "CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw",
+      "CBMiWkFVX3lxTE1BOGdGTGFlOGRGTHgyNVlsLXBsUlplMmxHS3gxekdUcGktNTlYcV85MXRzRGI3WlNaQ3owTFJWT0Z5YjBTcEpDTGlzSzV1aEVWVjZtTjlycHp1UQ",
+      "CBMiWkFVX3lxTE12TWdCRmthX3F5ck5ON1lhR0xCLWk3TEdzczJKSWZwby1hN2xjZVdTcWprLU5xS2dRRnB0X1NMMEM2V182RFB2Z0U5bFg3a2RkVGZLWDFCYkdzUQ",
+      "CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ"
     ]
   },
   "pending": {
@@ -1842,6 +1845,42 @@
         "title": "Medallion 아키텍처로 QA 데이터 파이프라인 만들기: 알림과 대시보드로 살펴보는 데이터 재사용",
         "link": "https://techblog.lycorp.co.jp/ko/medallion-qa-test-data",
         "summary": "들어가며안녕하세요. LINE Plus의 김유빈입니다. LINE 클라이언트 iOS의 DevOps 업무를 담당해 왔고, 지금은 플랫폼 QA를 위한 공통 파이프라인 환경을 구축하고 있습..."
+      },
+      {
+        "source": "우아한형제들",
+        "title": "프로젝트가 장난이야?!",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5heWpOQ2pXRjBYVk11TEZ3ZnRERGRTNjJuNm1hTVctNjdJR2swcEFERUF2NGVXOFZjcTU4NzRDTXN3eDdDRXJ5RW5abw?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "당근",
+        "title": "잘 돌고 있다면서요? 당근의 MySQL CDC 재구축기",
+        "link": "https://medium.com/daangn/%EC%9E%98-%EB%8F%8C%EA%B3%A0-%EC%9E%88%EB%8B%A4%EB%A9%B4%EC%84%9C%EC%9A%94-%EB%8B%B9%EA%B7%BC%EC%9D%98-mysql-cdc-%EC%9E%AC%EA%B5%AC%EC%B6%95%EA%B8%B0-e16cd7abe752?source=rss----4505f82a2dbd---4",
+        "summary": "AI Generated Image 안녕하세요, 당근 데이터 가치화 팀의 Software Engineer, Data 다니엘레예요. 작년에 MongoDB CDC 구축기 를 썼는데, 올해는 MySQL CDC를 Flink 기반으로 재구축했어요. 계기는 반복되던 장애였어요. 예를 들어 올해 9월에는 광고 DB에서 테이블 하나의 구조가 바뀌었는데, 그 변경을 따라가지 못한 MySQL CDC가 멈추면서 같은 DB의 다른 테이블까지 모두 갱신이 멈췄어요. CDC는 이 장애처럼 예상하지 못한 변수 하나로도 쉽게…"
+      },
+      {
+        "source": "당근",
+        "title": "“But the Job Is Running Fine”: Rebuilding MySQL CDC at Karrot",
+        "link": "https://medium.com/daangn/but-the-job-is-running-fine-rebuilding-mysql-cdc-at-karrot-9f75b8105a8c?source=rss----4505f82a2dbd---4",
+        "summary": "AI Generated Image Hi, I’m Daniele, a Software Engineer, Data on the Data Value team at Karrot. Last year I wrote about how we built CDC for MongoDB . This year we rebuilt our MySQL CDC pipeline on Flink. What pushed us to rebuild it was a string of recurring outages. In…"
+      },
+      {
+        "source": "요즘IT",
+        "title": "에이전트가 코드를 리뷰하면, 동료는 무엇을 리뷰할까?",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BOGdGTGFlOGRGTHgyNVlsLXBsUlplMmxHS3gxekdUcGktNTlYcV85MXRzRGI3WlNaQ3owTFJWT0Z5YjBTcEpDTGlzSzV1aEVWVjZtTjlycHp1UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "2026 FDE 연말 결산: 올해 가장 주목받은 직무",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TWdCRmthX3F5ck5ON1lhR0xCLWk3TEdzczJKSWZwby1hN2xjZVdTcWprLU5xS2dRRnB0X1NMMEM2V182RFB2Z0U5bFg3a2RkVGZLWDFCYkdzUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "클로드 코드로 야간 공장을 돌리고 배운 3가지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ?oc=5",
+        "summary": ""
       }
     ],
     "weekly-finance": []
