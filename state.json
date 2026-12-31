@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39362",
-      "https://news.hada.io/topic?id=39363",
-      "https://news.hada.io/topic?id=39364",
-      "https://news.hada.io/topic?id=39365",
-      "https://news.hada.io/topic?id=39366",
       "https://news.hada.io/topic?id=39369",
       "https://news.hada.io/topic?id=39371",
       "https://news.hada.io/topic?id=39372",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=40043",
       "https://news.hada.io/topic?id=40044",
       "https://news.hada.io/topic?id=40046",
-      "https://news.hada.io/topic?id=40047"
+      "https://news.hada.io/topic?id=40047",
+      "https://news.hada.io/topic?id=40066",
+      "https://news.hada.io/topic?id=40067",
+      "https://news.hada.io/topic?id=40068",
+      "https://news.hada.io/topic?id=40069",
+      "https://news.hada.io/topic?id=40071"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50950997",
-      "https://news.ycombinator.com/item?id=50952276",
-      "https://news.ycombinator.com/item?id=50975293",
-      "https://news.ycombinator.com/item?id=50977627",
-      "https://news.ycombinator.com/item?id=50978627",
       "https://news.ycombinator.com/item?id=50965179",
       "https://news.ycombinator.com/item?id=50978800",
       "https://news.ycombinator.com/item?id=50979750",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51125003",
       "https://news.ycombinator.com/item?id=51125212",
       "https://news.ycombinator.com/item?id=51125217",
-      "https://news.ycombinator.com/item?id=51125724"
+      "https://news.ycombinator.com/item?id=51125724",
+      "https://news.ycombinator.com/item?id=51129195",
+      "https://news.ycombinator.com/item?id=51129875",
+      "https://news.ycombinator.com/item?id=51130170",
+      "https://news.ycombinator.com/item?id=51130327",
+      "https://news.ycombinator.com/item?id=51130763"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1443,7 +1443,8 @@
       "CBMiS0FVX3lxTFBBLVZVcEpLdUxLYnQ2NF80bElFWG5tSzQxU1YxdTNaUURaWGFlUFA1RUpVZ2R6Y2lLRmtieENwcV9UWlJhZjJoTmtobw",
       "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo",
       "CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ",
-      "CBMiS0FVX3lxTE5heWpOQ2pXRjBYVk11TEZ3ZnRERGRTNjJuNm1hTVctNjdJR2swcEFERUF2NGVXOFZjcTU4NzRDTXN3eDdDRXJ5RW5abw"
+      "CBMiS0FVX3lxTE5heWpOQ2pXRjBYVk11TEZ3ZnRERGRTNjJuNm1hTVctNjdJR2swcEFERUF2NGVXOFZjcTU4NzRDTXN3eDdDRXJ5RW5abw",
+      "CBMiTEFVX3lxTFB4OTlOMjlkVVoxSDRUNVVqVlJmbGdxWEM0NHU0ekNhWG5EQ3NXNEZBMmZhWDdpcFoxcTl2TklkTXZFWmxFaVB6Qld1Q24"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1880,6 +1881,12 @@
         "source": "요즘IT",
         "title": "클로드 코드로 야간 공장을 돌리고 배운 3가지",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "기술블로그 세 번째 책 《요즘 우아한 백엔드 개발》 출간",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4OTlOMjlkVVoxSDRUNVVqVlJmbGdxWEM0NHU0ekNhWG5EQ3NXNEZBMmZhWDdpcFoxcTl2TklkTXZFWmxFaVB6Qld1Q24?oc=5",
         "summary": ""
       }
     ],
