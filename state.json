@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39419",
-      "https://news.hada.io/topic?id=39420",
-      "https://news.hada.io/topic?id=39423",
-      "https://news.hada.io/topic?id=39425",
-      "https://news.hada.io/topic?id=39426",
       "https://news.hada.io/topic?id=39449",
       "https://news.hada.io/topic?id=39450",
       "https://news.hada.io/topic?id=39451",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=40123",
       "https://news.hada.io/topic?id=40124",
       "https://news.hada.io/topic?id=40126",
-      "https://news.hada.io/topic?id=40128"
+      "https://news.hada.io/topic?id=40128",
+      "https://news.hada.io/topic?id=40147",
+      "https://news.hada.io/topic?id=40148",
+      "https://news.hada.io/topic?id=40149",
+      "https://news.hada.io/topic?id=40150",
+      "https://news.hada.io/topic?id=40151"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50982847",
-      "https://news.ycombinator.com/item?id=50984235",
-      "https://news.ycombinator.com/item?id=50984976",
-      "https://news.ycombinator.com/item?id=50988103",
-      "https://news.ycombinator.com/item?id=50988234",
       "https://news.ycombinator.com/item?id=50994007",
       "https://news.ycombinator.com/item?id=50994244",
       "https://news.ycombinator.com/item?id=50994725",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51139625",
       "https://news.ycombinator.com/item?id=51141224",
       "https://news.ycombinator.com/item?id=51143406",
-      "https://news.ycombinator.com/item?id=51143884"
+      "https://news.ycombinator.com/item?id=51143884",
+      "https://news.ycombinator.com/item?id=51144190",
+      "https://news.ycombinator.com/item?id=51145835",
+      "https://news.ycombinator.com/item?id=51146184",
+      "https://news.ycombinator.com/item?id=51147543",
+      "https://news.ycombinator.com/item?id=51147905"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1444,7 +1444,8 @@
       "CBMiTEFVX3lxTFB2U0xjQjFqZ0VNc0s0eFpBMTdxTkhaQjJaMDBkTTVGMnhGS3hxenF6U2l6YVoxVVRvWk1QZGhNVjFuVWE4bVBVaWZMOFo",
       "CBMiS0FVX3lxTE9pcDlIekdoajdBQzRvdTF6R1VIampLMHFLRlZMVnptem9ZRUcyZGgtSXVrdmNlQTdQWk8wZEJRWWxRaUh6VzdlUzd1TQ",
       "CBMiS0FVX3lxTE5heWpOQ2pXRjBYVk11TEZ3ZnRERGRTNjJuNm1hTVctNjdJR2swcEFERUF2NGVXOFZjcTU4NzRDTXN3eDdDRXJ5RW5abw",
-      "CBMiTEFVX3lxTFB4OTlOMjlkVVoxSDRUNVVqVlJmbGdxWEM0NHU0ekNhWG5EQ3NXNEZBMmZhWDdpcFoxcTl2TklkTXZFWmxFaVB6Qld1Q24"
+      "CBMiTEFVX3lxTFB4OTlOMjlkVVoxSDRUNVVqVlJmbGdxWEM0NHU0ekNhWG5EQ3NXNEZBMmZhWDdpcFoxcTl2TklkTXZFWmxFaVB6Qld1Q24",
+      "CBMiS0FVX3lxTFBONmJkSjhIOTlBa3VWeWx2SXk3ZGczbnhfTnQ2ek41SjBTNVlfTko1STZyeWxFTHF5cTlfVm9wbmVGM2dacjFJOUhvSQ"
     ],
     "https://helloworld.kurly.com/rss.xml": [
       "https://helloworld.kurly.com/blog/welcome-to-kurly/",
@@ -1893,6 +1894,12 @@
         "source": "요즘IT",
         "title": "개발자가 알아두면 좋은 기술 블로그 운영 팁 5가지",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmX3g2NUMxaFdGQTU2cDVaSHpTWTlKSE5DN1gxR3B3X3luTDJaVUl6aEJiRUpZYmo4dUlPakpFemxOb2o5aGdfTWE3RmRPMkN6Mi13R3Q3RWtOUQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "우아한형제들",
+        "title": "Legacy DB의 JPA Entity Mapping (Enum Converter 편)",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBONmJkSjhIOTlBa3VWeWx2SXk3ZGczbnhfTnQ2ek41SjBTNVlfTko1STZyeWxFTHF5cTlfVm9wbmVGM2dacjFJOUhvSQ?oc=5",
         "summary": ""
       }
     ],
