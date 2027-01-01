@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39449",
-      "https://news.hada.io/topic?id=39450",
-      "https://news.hada.io/topic?id=39451",
-      "https://news.hada.io/topic?id=39452",
-      "https://news.hada.io/topic?id=39453",
       "https://news.hada.io/topic?id=39468",
       "https://news.hada.io/topic?id=39469",
       "https://news.hada.io/topic?id=39470",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=40148",
       "https://news.hada.io/topic?id=40149",
       "https://news.hada.io/topic?id=40150",
-      "https://news.hada.io/topic?id=40151"
+      "https://news.hada.io/topic?id=40151",
+      "https://news.hada.io/topic?id=40156",
+      "https://news.hada.io/topic?id=40157",
+      "https://news.hada.io/topic?id=40158",
+      "https://news.hada.io/topic?id=40159",
+      "https://news.hada.io/topic?id=40160"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50994007",
-      "https://news.ycombinator.com/item?id=50994244",
-      "https://news.ycombinator.com/item?id=50994725",
-      "https://news.ycombinator.com/item?id=50995436",
-      "https://news.ycombinator.com/item?id=50995718",
       "https://news.ycombinator.com/item?id=50999227",
       "https://news.ycombinator.com/item?id=50999318",
       "https://news.ycombinator.com/item?id=50999499",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51145835",
       "https://news.ycombinator.com/item?id=51146184",
       "https://news.ycombinator.com/item?id=51147543",
-      "https://news.ycombinator.com/item?id=51147905"
+      "https://news.ycombinator.com/item?id=51147905",
+      "https://news.ycombinator.com/item?id=51147917",
+      "https://news.ycombinator.com/item?id=51148479",
+      "https://news.ycombinator.com/item?id=51148557",
+      "https://news.ycombinator.com/item?id=51148915",
+      "https://news.ycombinator.com/item?id=51150413"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
