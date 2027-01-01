@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39405",
-      "https://news.hada.io/topic?id=39406",
-      "https://news.hada.io/topic?id=39407",
-      "https://news.hada.io/topic?id=39408",
-      "https://news.hada.io/topic?id=39409",
       "https://news.hada.io/topic?id=39419",
       "https://news.hada.io/topic?id=39420",
       "https://news.hada.io/topic?id=39423",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=40100",
       "https://news.hada.io/topic?id=40101",
       "https://news.hada.io/topic?id=40102",
-      "https://news.hada.io/topic?id=40103"
+      "https://news.hada.io/topic?id=40103",
+      "https://news.hada.io/topic?id=40120",
+      "https://news.hada.io/topic?id=40123",
+      "https://news.hada.io/topic?id=40124",
+      "https://news.hada.io/topic?id=40126",
+      "https://news.hada.io/topic?id=40128"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=50937697",
-      "https://news.ycombinator.com/item?id=50945257",
-      "https://news.ycombinator.com/item?id=50979538",
-      "https://news.ycombinator.com/item?id=50983461",
-      "https://news.ycombinator.com/item?id=50984133",
       "https://news.ycombinator.com/item?id=50982847",
       "https://news.ycombinator.com/item?id=50984235",
       "https://news.ycombinator.com/item?id=50984976",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51138850",
       "https://news.ycombinator.com/item?id=51139409",
       "https://news.ycombinator.com/item?id=51139415",
-      "https://news.ycombinator.com/item?id=51139671"
+      "https://news.ycombinator.com/item?id=51139671",
+      "https://news.ycombinator.com/item?id=51138528",
+      "https://news.ycombinator.com/item?id=51139625",
+      "https://news.ycombinator.com/item?id=51141224",
+      "https://news.ycombinator.com/item?id=51143406",
+      "https://news.ycombinator.com/item?id=51143884"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1607,7 +1607,6 @@
       "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTFBqLVNJUU9iT0JueHVONmJkNVZmbWxKX3NVdjZjVVFpM1p0ZmppZnFDZDh1bl94V2ZNeUMtRk5rcjBhOFNKV3BfbnBoelZfcExONzYtSUdYdmV6QWQ2SzNsSXVvR0RvVDZtS09kaHBqMEExbHpYdFE",
       "CBMidkFVX3lxTE94NzhSLV9UYmFyRzFucmNyTFZuOENOdjlkV083azI4NlJEN2xTZTk3Rm1uV0REOEtqQjNieU9sLS1JblV2MTZaMEV1MW5jVl83N05jWlVUTlFKRjhmdks2aTlXN09PWUcxcTJiWlJ6UUhWUmZhUmc",
       "CBMidkFVX3lxTE1DSjExcDlVUjFaSGFjYmZLU2xHcXdaU2M2WDNOX1ZHdno1SjJMQmtMeHRSYkRnQUROeDk5dVh2cUNUMHhuVkM2WHVkWjBFcGZUN0FZYW9zMXUwWnA3UzFrU2JkNS1JRFpmMFNYNktRNzhRb3VqNlE",
       "CBMiWkFVX3lxTE5uSko5MUVGS0gyZ292OS1fQzFyaEQwNkVoM1kwdXc5dGREQzZBQUp1cDA0bW5yNk1qWlhtbllQQmozQ1Y3Y1A2c2FoM3h1WnppVGhZcHdpMEFpdw",
@@ -1806,7 +1805,8 @@
       "CBMiWkFVX3lxTE1oTnY0ekJEd016RWRmMWdVVVgyZWNOMlEyYzR2eS1Fc29OQ3dJTUh0LU1YMjgwOUl6d01XdjA1c2ZOc0NnZFE4eVg2REt6RFNrYnZLYy1VTHlCZw",
       "CBMiWkFVX3lxTE1BOGdGTGFlOGRGTHgyNVlsLXBsUlplMmxHS3gxekdUcGktNTlYcV85MXRzRGI3WlNaQ3owTFJWT0Z5YjBTcEpDTGlzSzV1aEVWVjZtTjlycHp1UQ",
       "CBMiWkFVX3lxTE12TWdCRmthX3F5ck5ON1lhR0xCLWk3TEdzczJKSWZwby1hN2xjZVdTcWprLU5xS2dRRnB0X1NMMEM2V182RFB2Z0U5bFg3a2RkVGZLWDFCYkdzUQ",
-      "CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ"
+      "CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ",
+      "CBMiWkFVX3lxTFBmX3g2NUMxaFdGQTU2cDVaSHpTWTlKSE5DN1gxR3B3X3luTDJaVUl6aEJiRUpZYmo4dUlPakpFemxOb2o5aGdfTWE3RmRPMkN6Mi13R3Q3RWtOUQ"
     ]
   },
   "pending": {
@@ -1887,6 +1887,12 @@
         "source": "우아한형제들",
         "title": "기술블로그 세 번째 책 《요즘 우아한 백엔드 개발》 출간",
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB4OTlOMjlkVVoxSDRUNVVqVlJmbGdxWEM0NHU0ekNhWG5EQ3NXNEZBMmZhWDdpcFoxcTl2TklkTXZFWmxFaVB6Qld1Q24?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "개발자가 알아두면 좋은 기술 블로그 운영 팁 5가지",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmX3g2NUMxaFdGQTU2cDVaSHpTWTlKSE5DN1gxR3B3X3luTDJaVUl6aEJiRUpZYmo4dUlPakpFemxOb2o5aGdfTWE3RmRPMkN6Mi13R3Q3RWtOUQ?oc=5",
         "summary": ""
       }
     ],
