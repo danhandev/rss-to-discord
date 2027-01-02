@@ -1,11 +1,6 @@
 {
   "seen": {
     "https://news.hada.io/rss/news": [
-      "https://news.hada.io/topic?id=39491",
-      "https://news.hada.io/topic?id=39492",
-      "https://news.hada.io/topic?id=39494",
-      "https://news.hada.io/topic?id=39496",
-      "https://news.hada.io/topic?id=39497",
       "https://news.hada.io/topic?id=39512",
       "https://news.hada.io/topic?id=39513",
       "https://news.hada.io/topic?id=39514",
@@ -200,14 +195,14 @@
       "https://news.hada.io/topic?id=40168",
       "https://news.hada.io/topic?id=40169",
       "https://news.hada.io/topic?id=40171",
-      "https://news.hada.io/topic?id=40173"
+      "https://news.hada.io/topic?id=40173",
+      "https://news.hada.io/topic?id=40184",
+      "https://news.hada.io/topic?id=40186",
+      "https://news.hada.io/topic?id=40187",
+      "https://news.hada.io/topic?id=40188",
+      "https://news.hada.io/topic?id=40189"
     ],
     "https://hnrss.org/frontpage?points=100": [
-      "https://news.ycombinator.com/item?id=51002442",
-      "https://news.ycombinator.com/item?id=51002896",
-      "https://news.ycombinator.com/item?id=51002983",
-      "https://news.ycombinator.com/item?id=51002999",
-      "https://news.ycombinator.com/item?id=51004044",
       "https://news.ycombinator.com/item?id=51006467",
       "https://news.ycombinator.com/item?id=51006486",
       "https://news.ycombinator.com/item?id=51006911",
@@ -402,7 +397,12 @@
       "https://news.ycombinator.com/item?id=51151577",
       "https://news.ycombinator.com/item?id=51152038",
       "https://news.ycombinator.com/item?id=51155182",
-      "https://news.ycombinator.com/item?id=51155532"
+      "https://news.ycombinator.com/item?id=51155532",
+      "https://news.ycombinator.com/item?id=51153027",
+      "https://news.ycombinator.com/item?id=51154827",
+      "https://news.ycombinator.com/item?id=51156201",
+      "https://news.ycombinator.com/item?id=51156787",
+      "https://news.ycombinator.com/item?id=51157653"
     ],
     "https://spring.io/blog.atom": [
       "https://spring.io/blog/2026/07/28/this-week-in-spring-july-28-2026",
@@ -1609,7 +1609,6 @@
       "https://tech.socar.kr/dev/2026/12/28/shadow-comparison-sidecar"
     ],
     "https://news.google.com/rss/search?q=site:yozm.wishket.com/magazine&hl=ko&gl=KR&ceid=KR:ko": [
-      "CBMidkFVX3lxTE1DSjExcDlVUjFaSGFjYmZLU2xHcXdaU2M2WDNOX1ZHdno1SjJMQmtMeHRSYkRnQUROeDk5dVh2cUNUMHhuVkM2WHVkWjBFcGZUN0FZYW9zMXUwWnA3UzFrU2JkNS1JRFpmMFNYNktRNzhRb3VqNlE",
       "CBMiWkFVX3lxTE5uSko5MUVGS0gyZ292OS1fQzFyaEQwNkVoM1kwdXc5dGREQzZBQUp1cDA0bW5yNk1qWlhtbllQQmozQ1Y3Y1A2c2FoM3h1WnppVGhZcHdpMEFpdw",
       "CBMiWkFVX3lxTE1YQkFmRlp6TWUyS19fVjJkYlh4bWRVZnVhRzVmVjFLSVREUVNfa1Z1dy1EY0RsOF9wV3lhZ3hjblFQUHZ3RE1EUDhCREpPWXZTeXg1LV9ieWUxQQ",
       "CBMiWkFVX3lxTE9uMzFWbVp5aHM4cEpiT054VzNnVlcxZE5fR08wNTVBRFBIQ3hVVklLVnhFOUNyeV8tbDVZV0NVOW9mVGJ0d1R2MW1Gdk1jOUEwUUFRbXZDUmt5dw",
@@ -1808,7 +1807,8 @@
       "CBMiWkFVX3lxTE12TWdCRmthX3F5ck5ON1lhR0xCLWk3TEdzczJKSWZwby1hN2xjZVdTcWprLU5xS2dRRnB0X1NMMEM2V182RFB2Z0U5bFg3a2RkVGZLWDFCYkdzUQ",
       "CBMiWkFVX3lxTFBMY1N4RFdlTGd4eEtEQmRiSGlJdjBpQmpaaTZfbFhCaUNDSnIzRWlzdmJ1d3ZzeGlHV0hBVFRyMXE4YVRPT3N4MVEwTjUtS1g1bnE5dnZ1ZjA5QQ",
       "CBMiWkFVX3lxTFBmX3g2NUMxaFdGQTU2cDVaSHpTWTlKSE5DN1gxR3B3X3luTDJaVUl6aEJiRUpZYmo4dUlPakpFemxOb2o5aGdfTWE3RmRPMkN6Mi13R3Q3RWtOUQ",
-      "CBMiWkFVX3lxTE9SbGxLOWY1cmJfS05mSzBveWFwQW1mdG9QTUVVamJTSUZzUDBMclkzbE8tRC01Y01mRUhZWDc4WVlhU29PR1JTSV9wYmhLSmJDNURMSnM3S1F6UQ"
+      "CBMiWkFVX3lxTE9SbGxLOWY1cmJfS05mSzBveWFwQW1mdG9QTUVVamJTSUZzUDBMclkzbE8tRC01Y01mRUhZWDc4WVlhU29PR1JTSV9wYmhLSmJDNURMSnM3S1F6UQ",
+      "CBMiWkFVX3lxTE9WTS1sejhhT1RqQU1mMUpRTU03WmZRN0FuQVVTTVlVMUJ1X01JVGtkeGVLS19ya2pjQTBoSEhIazZRVWhDNWtJSDFudW15R0FXQWNCZTc4SWw3UQ"
     ]
   },
   "pending": {
@@ -1913,6 +1913,12 @@
         "source": "요즘IT",
         "title": "노트북에서 돌리는 오픈 웨이트 모델, 쿠버네티스 운영도 가능할까?",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SbGxLOWY1cmJfS05mSzBveWFwQW1mdG9QTUVVamJTSUZzUDBMclkzbE8tRC01Y01mRUhZWDc4WVlhU29PR1JTSV9wYmhLSmJDNURMSnM3S1F6UQ?oc=5",
+        "summary": ""
+      },
+      {
+        "source": "요즘IT",
+        "title": "5성급 호텔이 AI에게 전화를 맡기기까지 (채널톡 FDE)",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTS1sejhhT1RqQU1mMUpRTU03WmZRN0FuQVVTTVlVMUJ1X01JVGtkeGVLS19ya2pjQTBoSEhIazZRVWhDNWtJSDFudW15R0FXQWNCZTc4SWw3UQ?oc=5",
         "summary": ""
       }
     ],
